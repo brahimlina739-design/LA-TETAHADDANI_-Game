@@ -72,9 +72,3 @@ window.TahaddiBank = [
     e: "طوكيو هي عاصمة اليابان."
   }
 ];
-window.TahaddiBank = window.TahaddiBank.concat(
-  batchGeneralEasy,
-  batchGeneralEasy2,
-  batchGeneralEasy3,
-  batchGeneralEasy4
-);
