@@ -524,3 +524,95 @@ tr:{q:"Kamerayla fotoğraf çekme sanatına ne denir?",o:["Heykel","Resim","Müz
 }
 }
 );
+window.TahaddiBank.push(
+{
+id:"gen-easy-091",c:"معلومات عامة",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم صغير الكلب؟",o:["مهر","هريرة","جرو","حمل"],e:"يسمى صغير الكلب جرواً."},
+en:{q:"What is a baby dog called?",o:["Foal","Kitten","Puppy","Lamb"],e:"A baby dog is called a puppy."},
+fr:{q:"Comment appelle-t-on le petit du chien ?",o:["Poulain","Chaton","Chiot","Agneau"],e:"Le petit du chien s'appelle un chiot."},
+es:{q:"¿Cómo se llama la cría de un perro?",o:["Potro","Gatito","Cachorro","Cordero"],e:"La cría de un perro se llama cachorro."},
+de:{q:"Wie nennt man einen jungen Hund?",o:["Fohlen","Kätzchen","Welpe","Lamm"],e:"Ein junger Hund heißt Welpe."},
+tr:{q:"Yavru köpeğe ne denir?",o:["Tay","Yavru kedi","Yavru köpek","Kuzu"],e:"Yavru köpeğe yavru köpek denir."}
+}
+},
+{
+id:"gen-easy-092",c:"معلومات عامة",level:"سهل",a:0,
+translations:{
+ar:{q:"أي شهر يأتي بعد شهر مارس؟",o:["أبريل","يونيو","فبراير","أغسطس"],e:"أبريل يأتي بعد مارس."},
+en:{q:"Which month comes after March?",o:["April","June","February","August"],e:"April comes after March."},
+fr:{q:"Quel mois vient après mars ?",o:["Avril","Juin","Février","Août"],e:"Avril vient après mars."},
+es:{q:"¿Qué mes viene después de marzo?",o:["Abril","Junio","Febrero","Agosto"],e:"Abril viene después de marzo."},
+de:{q:"Welcher Monat kommt nach März?",o:["April","Juni","Februar","August"],e:"April kommt nach März."},
+tr:{q:"Mart ayından sonra hangi ay gelir?",o:["Nisan","Haziran","Şubat","Ağustos"],e:"Mart ayından sonra Nisan gelir."}
+}
+},
+{
+id:"gen-easy-093",c:"معلومات عامة",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الأداة التي نستخدمها لفتح الباب المقفل؟",o:["ملعقة","قلم","فرشاة","مفتاح"],e:"يستخدم المفتاح لفتح الأقفال."},
+en:{q:"Which tool do we use to open a locked door?",o:["Spoon","Pen","Brush","Key"],e:"A key is used to open locks."},
+fr:{q:"Quel outil utilise-t-on pour ouvrir une porte verrouillée ?",o:["Cuillère","Stylo","Brosse","Clé"],e:"Une clé sert à ouvrir les serrures."},
+es:{q:"¿Qué herramienta usamos para abrir una puerta cerrada con llave?",o:["Cuchara","Bolígrafo","Cepillo","Llave"],e:"Una llave sirve para abrir cerraduras."},
+de:{q:"Welches Werkzeug benutzt man, um eine verschlossene Tür zu öffnen?",o:["Löffel","Stift","Bürste","Schlüssel"],e:"Ein Schlüssel öffnet Schlösser."},
+tr:{q:"Kilitli bir kapıyı açmak için hangi araç kullanılır?",o:["Kaşık","Kalem","Fırça","Anahtar"],e:"Kilitleri açmak için anahtar kullanılır."}
+}
+},
+{
+id:"gen-easy-094",c:"معلومات عامة",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اللون الناتج عن مزج الأزرق والأصفر؟",o:["البنفسجي","الأخضر","البرتقالي","الأحمر"],e:"مزج الأزرق والأصفر يعطي الأخضر في الألوان التقليدية."},
+en:{q:"What color do blue and yellow make when mixed?",o:["Purple","Green","Orange","Red"],e:"Mixing blue and yellow makes green in traditional paints."},
+fr:{q:"Quelle couleur obtient-on en mélangeant le bleu et le jaune ?",o:["Violet","Vert","Orange","Rouge"],e:"Le mélange du bleu et du jaune donne du vert."},
+es:{q:"¿Qué color se obtiene al mezclar azul y amarillo?",o:["Morado","Verde","Naranja","Rojo"],e:"Al mezclar azul y amarillo se obtiene verde."},
+de:{q:"Welche Farbe entsteht, wenn man Blau und Gelb mischt?",o:["Violett","Grün","Orange","Rot"],e:"Beim Mischen von Blau und Gelb entsteht Grün."},
+tr:{q:"Mavi ve sarı karıştırıldığında hangi renk oluşur?",o:["Mor","Yeşil","Turuncu","Kırmızı"],e:"Mavi ve sarı karışınca yeşil oluşur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"gen-easy-095",c:"معلومات عامة",level:"سهل",a:0,
+translations:{
+ar:{q:"كم عدد أصابع اليد الواحدة عادة؟",o:["خمسة","أربعة","ستة","ثلاثة"],e:"تحتوي اليد الواحدة عادة على خمسة أصابع."},
+en:{q:"How many fingers does one hand usually have?",o:["Five","Four","Six","Three"],e:"One hand usually has five fingers."},
+fr:{q:"Combien de doigts une main possède-t-elle généralement ?",o:["Cinq","Quatre","Six","Trois"],e:"Une main possède généralement cinq doigts."},
+es:{q:"¿Cuántos dedos tiene normalmente una mano?",o:["Cinco","Cuatro","Seis","Tres"],e:"Una mano normalmente tiene cinco dedos."},
+de:{q:"Wie viele Finger hat eine Hand normalerweise?",o:["Fünf","Vier","Sechs","Drei"],e:"Eine Hand hat normalerweise fünf Finger."},
+tr:{q:"Bir elde genellikle kaç parmak vardır?",o:["Beş","Dört","Altı","Üç"],e:"Bir elde genellikle beş parmak vardır."}
+}
+},
+{
+id:"gen-easy-096",c:"معلومات عامة",level:"سهل",a:2,
+translations:{
+ar:{q:"أي حيوان يُعرف بامتلاكه خرطوماً طويلاً؟",o:["الأسد","الحصان","الفيل","الزرافة"],e:"يمتلك الفيل خرطوماً طويلاً."},
+en:{q:"Which animal is known for having a long trunk?",o:["Lion","Horse","Elephant","Giraffe"],e:"The elephant has a long trunk."},
+fr:{q:"Quel animal est connu pour avoir une longue trompe ?",o:["Lion","Cheval","Éléphant","Girafe"],e:"L'éléphant possède une longue trompe."},
+es:{q:"¿Qué animal es conocido por tener una trompa larga?",o:["León","Caballo","Elefante","Jirafa"],e:"El elefante tiene una trompa larga."},
+de:{q:"Welches Tier ist für seinen langen Rüssel bekannt?",o:["Löwe","Pferd","Elefant","Giraffe"],e:"Der Elefant hat einen langen Rüssel."},
+tr:{q:"Uzun hortumuyla tanınan hayvan hangisidir?",o:["Aslan","At","Fil","Zürafa"],e:"Filin uzun bir hortumu vardır."}
+}
+},
+{
+id:"gen-easy-097",c:"معلومات عامة",level:"سهل",a:1,
+translations:{
+ar:{q:"كم عدد أيام الأسبوع؟",o:["خمسة","سبعة","ثمانية","عشرة"],e:"يتكون الأسبوع من سبعة أيام."},
+en:{q:"How many days are there in a week?",o:["Five","Seven","Eight","Ten"],e:"A week has seven days."},
+fr:{q:"Combien de jours y a-t-il dans une semaine ?",o:["Cinq","Sept","Huit","Dix"],e:"Une semaine compte sept jours."},
+es:{q:"¿Cuántos días tiene una semana?",o:["Cinco","Siete","Ocho","Diez"],e:"Una semana tiene siete días."},
+de:{q:"Wie viele Tage hat eine Woche?",o:["Fünf","Sieben","Acht","Zehn"],e:"Eine Woche hat sieben Tage."},
+tr:{q:"Bir haftada kaç gün vardır?",o:["Beş","Yedi","Sekiz","On"],e:"Bir hafta yedi gündür."}
+}
+},
+{
+id:"gen-easy-098",c:"معلومات عامة",level:"سهل",a:3,
+translations:{
+ar:{q:"ما المادة الموجودة في سن قلم الرصاص؟",o:["الحبر","الطلاء","الشمع","الغرافيت"],e:"يحتوي سن قلم الرصاص على الغرافيت."},
+en:{q:"What material is found in a pencil core?",o:["Ink","Paint","Wax","Graphite"],e:"A pencil core contains graphite."},
+fr:{q:"Quelle matière trouve-t-on dans la mine d'un crayon ?",o:["Encre","Peinture","Cire","Graphite"],e:"La mine d'un crayon contient du graphite."},
+es:{q:"¿Qué material se encuentra en la mina de un lápiz?",o:["Tinta","Pintura","Cera","Grafito"],e:"La mina de un lápiz contiene grafito."},
+de:{q:"Welches Material befindet sich in der Mine eines Bleistifts?",o:["Tinte","Farbe","Wachs","Graphit"],e:"Die Mine eines Bleistifts enthält Graphit."},
+tr:{q:"Kurşun kalemin ucunda hangi madde bulunur?",o:["Mürekkep","Boya","Mum","Grafit"],e:"Kurşun kalemin ucu grafit içerir."}
+}
+}
+);
