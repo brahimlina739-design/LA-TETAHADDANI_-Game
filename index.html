@@ -97,8 +97,50 @@ let questions=[],idx=0,selected=-1,score=0,correct=0,answered=false;
 let saved=JSON.parse(localStorage.getItem('aqalGame')||'{"points":0,"correct":0,"name":"بطل التحدي"}');
 function persist(){localStorage.setItem('aqalGame',JSON.stringify(saved));updateStats()}
 function updateStats(){['homePoints','rankPoints','profilePoints'].forEach(id=>document.getElementById(id).textContent=saved.points);document.getElementById('homeCorrect').textContent=saved.correct;document.getElementById('profileCorrect').textContent=saved.correct;document.getElementById('playerName').value=saved.name}
-function show(id){document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');updateStats();window.scrollTo(0,0)}
-function startGame(){let selectedCat=document.getElementById('category').selectedIndex;let c=selectedCat===0?'الكل':categoryMap.ar[selectedCat-1];let base=bank.filter(x=>c==='الكل'||x.c===c);questions=base.map((q)=>{let originalIndex=bank.indexOf(q);let tr=questionTranslations[currentLang];if(currentLang==='ar')return q;let row=tr[originalIndex];return {c:row[0],q:row[1],o:row[2],a:q.a,e:row[3]}});idx=0;score=0;correct=0;renderQuestion();show('quiz')}
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));document.getElementById(id)
+function startGame(){
+  const selectedCat = document.getElementById('category').selectedIndex;
+  const category = selectedCat === 0 ? 'الكل' : categoryMap.ar[selectedCat - 1];
+  const levelIndex = document.getElementById('level').selectedIndex;
+  const selectedLevel = ['سهل','متوسط','صعب'][levelIndex];
+  const base = bank.filter(q =>
+    (category === 'الكل' || q.c === category) &&
+    (q.level === selectedLevel || (!q.level && selectedLevel === 'سهل'))
+  );
+  questions = base.map(q => {
+    if (q.translations) {
+      const row = q.translations[currentLang] || q.translations.ar;
+      const categoryIndex = categoryMap.ar.indexOf(q.c);
+      return {
+        c: categoryMap[currentLang][categoryIndex],
+        q: row.q,
+        o: row.o,
+        a: q.a,
+        e: row.e
+      };
+    }
+    if (currentLang === 'ar') return q;
+    const originalIndex = bank.indexOf(q);
+    const row = questionTranslations[currentLang]?.[originalIndex];
+    if (!row) return q;
+    return {
+      c: row[0],
+      q: row[1],
+      o: row[2],
+      a: q.a,
+      e: row[3]
+    };
+  });
+  if (questions.length === 0) {
+    alert('لا توجد أسئلة لهذا المستوى حالياً.');
+    return;
+  }
+  idx = 0;
+  score = 0;
+  correct = 0;
+  renderQuestion();
+  show('quiz');
+}                
 function renderQuestion(){let q=questions[idx];selected=-1;answered=false;document.getElementById('qCategory').textContent=q.c;document.getElementById('qPoints').textContent=score+' نقطة';document.getElementById('qNumber').textContent=`${t('question')} ${idx+1} ${t('of')} ${questions.length}`;document.getElementById('qLevel').textContent=t('levelPrefix')+document.getElementById('level').selectedOptions[0].text;document.getElementById('bar').style.width=((idx+1)/questions.length*100)+'%';document.getElementById('question').textContent=q.q;document.getElementById('feedback').classList.add('hidden');document.getElementById('next').disabled=true;document.getElementById('next').textContent=t('confirm');document.getElementById('options').innerHTML='';q.o.forEach((v,i)=>{let b=document.createElement('button');b.className='option';b.textContent=['أ','ب','ج','د'][i]+' — '+v;b.onclick=()=>choose(i);document.getElementById('options').appendChild(b)})}
 function choose(i){if(answered)return;playSound('click');selected=i;document.querySelectorAll('.option').forEach((b,j)=>b.classList.toggle('selected',j===i));document.getElementById('next').disabled=false}
 function nextQuestion(){if(!answered){if(selected<0)return;answered=true;let q=questions[idx],ok=selected===q.a;if(ok){score+=10;correct++;}document.querySelectorAll('.option').forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add('correct');else if(j===selected)b.classList.add('wrong')});let f=document.getElementById('feedback');f.classList.remove('hidden');playSound(ok?'correct':'wrong');f.innerHTML=`<b style="color:${ok?'#69dfa6':'#ffaaaa'}">${ok?t('correct'):t('wrong')}</b><p>${q.e}</p>`;document.getElementById('qPoints').textContent=score+' نقطة';document.getElementById('next').textContent=idx===questions.length-1?t('showResult'):t('next');return}
