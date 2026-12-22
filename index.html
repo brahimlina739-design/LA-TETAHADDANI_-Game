@@ -97,7 +97,13 @@ let questions=[],idx=0,selected=-1,score=0,correct=0,answered=false;
 let saved=JSON.parse(localStorage.getItem('aqalGame')||'{"points":0,"correct":0,"name":"بطل التحدي"}');
 function persist(){localStorage.setItem('aqalGame',JSON.stringify(saved));updateStats()}
 function updateStats(){['homePoints','rankPoints','profilePoints'].forEach(id=>document.getElementById(id).textContent=saved.points);document.getElementById('homeCorrect').textContent=saved.correct;document.getElementById('profileCorrect').textContent=saved.correct;document.getElementById('playerName').value=saved.name}
-function show(id){document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));document.getElementById(id)
+function show(id){
+  document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));
+  const page = document.getElementById(id);
+  if(page) page.classList.remove('hidden');
+  if(id === 'categories') renderCategories();
+  if(id === 'home') updateStats();
+}
 function startGame(){
   const selectedCat = document.getElementById('category').selectedIndex;
   const category = selectedCat === 0 ? 'الكل' : categoryMap.ar[selectedCat - 1];
