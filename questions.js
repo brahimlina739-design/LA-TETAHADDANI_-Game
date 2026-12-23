@@ -730,3 +730,231 @@ tr:{q:"Buzdolabına koysan da acılığı değişmeyen şey nedir?",o:["Su","Sü
 }
 }
 );
+window.TahaddiBank.push(
+{
+id:"riddle-easy-011",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي يسافر حول العالم وهو ثابت في زاوية؟",o:["طابع البريد","الحقيبة","الطائرة","الخريطة"],e:"طابع البريد يبقى على زاوية الظرف ويسافر معه إلى أماكن بعيدة."},
+en:{q:"What travels around the world while staying in a corner?",o:["Postage stamp","Suitcase","Airplane","Map"],e:"A postage stamp stays in the corner of an envelope as it travels."},
+fr:{q:"Qu'est-ce qui fait le tour du monde tout en restant dans un coin ?",o:["Timbre","Valise","Avion","Carte"],e:"Le timbre reste dans un coin de l'enveloppe pendant son voyage."},
+es:{q:"¿Qué viaja por el mundo mientras permanece en una esquina?",o:["Sello postal","Maleta","Avión","Mapa"],e:"El sello permanece en una esquina del sobre mientras viaja."},
+de:{q:"Was reist um die Welt und bleibt dabei in einer Ecke?",o:["Briefmarke","Koffer","Flugzeug","Landkarte"],e:"Die Briefmarke bleibt in einer Ecke des Umschlags, während er reist."},
+tr:{q:"Bir köşede durduğu hâlde dünyayı dolaşan şey nedir?",o:["Posta pulu","Bavul","Uçak","Harita"],e:"Posta pulu, zarfın köşesinde durarak onunla birlikte yolculuk eder."}
+}
+},
+{
+id:"riddle-easy-012",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي يحتوي على مفاتيح كثيرة لكنه لا يفتح أي باب؟",o:["المفتاح الكبير","البيانو","الباب","الخزانة"],e:"البيانو يحتوي على مفاتيح موسيقية تُستخدم للعزف."},
+en:{q:"What has many keys but cannot open any door?",o:["Master key","Piano","Door","Cabinet"],e:"A piano has musical keys used to play notes."},
+fr:{q:"Qu'est-ce qui possède beaucoup de touches mais n'ouvre aucune porte ?",o:["Passe-partout","Piano","Porte","Armoire"],e:"Un piano possède des touches musicales pour jouer des notes."},
+es:{q:"¿Qué tiene muchas teclas pero no puede abrir ninguna puerta?",o:["Llave maestra","Piano","Puerta","Armario"],e:"El piano tiene teclas musicales para tocar notas."},
+de:{q:"Was hat viele Tasten, kann aber keine Tür öffnen?",o:["Generalschlüssel","Klavier","Tür","Schrank"],e:"Ein Klavier hat Tasten, mit denen man Musik spielt."},
+tr:{q:"Çok sayıda tuşu vardır ama hiçbir kapıyı açamaz; nedir?",o:["Maymuncuk","Piyano","Kapı","Dolap"],e:"Piyanonun müzik çalmak için kullanılan tuşları vardır."}
+}
+},
+{
+id:"riddle-easy-013",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الشيء الذي له أربع أرجل لكنه لا يستطيع المشي؟",o:["الحصان","القطة","الطاولة","الكلب"],e:"للطاولة أربع أرجل تحمل سطحها، لكنها لا تمشي."},
+en:{q:"What has four legs but cannot walk?",o:["Horse","Cat","Table","Dog"],e:"A table has four legs that support it, but it cannot walk."},
+fr:{q:"Qu'est-ce qui a quatre pieds mais ne peut pas marcher ?",o:["Cheval","Chat","Table","Chien"],e:"Une table a quatre pieds qui la soutiennent, mais elle ne marche pas."},
+es:{q:"¿Qué tiene cuatro patas pero no puede caminar?",o:["Caballo","Gato","Mesa","Perro"],e:"Una mesa tiene cuatro patas que la sostienen, pero no camina."},
+de:{q:"Was hat vier Beine, kann aber nicht laufen?",o:["Pferd","Katze","Tisch","Hund"],e:"Ein Tisch hat vier Beine, die ihn tragen, aber er kann nicht laufen."},
+tr:{q:"Dört ayağı vardır ama yürüyemez; nedir?",o:["At","Kedi","Masa","Köpek"],e:"Masanın onu taşıyan dört ayağı vardır ama yürüyemez."}
+}
+},
+{
+id:"riddle-easy-014",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي يمكنك أن تلتقطه لكن لا يمكنك أن ترميه؟",o:["الزكام","الكرة","الحجر","القلم"],e:"يمكن أن تلتقط الزكام من شخص آخر، لكنك لا تستطيع رميه."},
+en:{q:"What can you catch but cannot throw?",o:["A cold","A ball","A stone","A pen"],e:"You can catch a cold from someone, but you cannot throw it."},
+fr:{q:"Qu'est-ce qu'on peut attraper mais qu'on ne peut pas lancer ?",o:["Un rhume","Une balle","Une pierre","Un stylo"],e:"On peut attraper un rhume, mais on ne peut pas le lancer."},
+es:{q:"¿Qué puedes contraer pero no puedes lanzar?",o:["Un resfriado","Una pelota","Una piedra","Un bolígrafo"],e:"Puedes contraer un resfriado, pero no puedes lanzarlo."},
+de:{q:"Was kann man bekommen, aber nicht werfen?",o:["Eine Erkältung","Einen Ball","Einen Stein","Einen Stift"],e:"Man kann sich eine Erkältung einfangen, aber nicht werfen."},
+tr:{q:"Neyi kapabilirsin ama fırlatamazsın?",o:["Soğuk algınlığı","Top","Taş","Kalem"],e:"Soğuk algınlığına yakalanabilirsin ama onu fırlatamazsın."}
+}
+},
+{
+id:"riddle-easy-015",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الشيء الذي يكون أمامك دائماً ولا تستطيع رؤيته؟",o:["الأنف","الظل","اليد","المستقبل"],e:"المستقبل أمامنا في الزمن، لكننا لا نستطيع رؤيته مسبقاً."},
+en:{q:"What is always ahead of you but you cannot see it?",o:["Nose","Shadow","Hand","Future"],e:"The future lies ahead in time, but we cannot see it in advance."},
+fr:{q:"Qu'est-ce qui est toujours devant vous mais que vous ne pouvez pas voir ?",o:["Nez","Ombre","Main","Avenir"],e:"L'avenir est devant nous dans le temps, mais nous ne pouvons pas le voir à l'avance."},
+es:{q:"¿Qué está siempre delante de ti pero no puedes verlo?",o:["Nariz","Sombra","Mano","Futuro"],e:"El futuro está por delante en el tiempo, pero no podemos verlo antes de que llegue."},
+de:{q:"Was liegt immer vor dir, aber du kannst es nicht sehen?",o:["Nase","Schatten","Hand","Zukunft"],e:"Die Zukunft liegt zeitlich vor uns, aber wir können sie nicht im Voraus sehen."},
+tr:{q:"Her zaman önünde olan ama göremediğin şey nedir?",o:["Burun","Gölge","El","Gelecek"],e:"Gelecek zaman bakımından önümüzdedir ama onu önceden göremeyiz."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-easy-016",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي كلما مشى فقد جزءاً من ذيله؟",o:["القطار","إبرة الخياطة","الطائر","السيارة"],e:"إبرة الخياطة تترك الخيط خلفها أثناء مرورها في القماش."},
+en:{q:"What leaves a trail behind as it moves through cloth?",o:["Train","Sewing needle","Bird","Car"],e:"A sewing needle leaves thread behind as it passes through fabric."},
+fr:{q:"Qu'est-ce qui laisse un fil derrière lui en traversant un tissu ?",o:["Train","Aiguille à coudre","Oiseau","Voiture"],e:"L'aiguille à coudre laisse du fil derrière elle en traversant le tissu."},
+es:{q:"¿Qué deja un hilo detrás al atravesar una tela?",o:["Tren","Aguja de coser","Pájaro","Coche"],e:"La aguja de coser deja hilo detrás al pasar por la tela."},
+de:{q:"Was hinterlässt beim Durchgehen durch Stoff einen Faden?",o:["Zug","Nähnadel","Vogel","Auto"],e:"Eine Nähnadel zieht einen Faden hinter sich durch den Stoff."},
+tr:{q:"Kumaşın içinden geçerken arkasında ip bırakan şey nedir?",o:["Tren","Dikiş iğnesi","Kuş","Araba"],e:"Dikiş iğnesi kumaştan geçerken arkasında ip bırakır."}
+}
+},
+{
+id:"riddle-easy-017",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الشيء الذي له وجه ويدان لكنه بلا ذراعين؟",o:["الإنسان","الدمية","الساعة","التمثال"],e:"للساعة وجه وعقربان يشبهان اليدين."},
+en:{q:"What has a face and two hands but no arms?",o:["Person","Doll","Clock","Statue"],e:"A clock has a face and two hands."},
+fr:{q:"Qu'est-ce qui a un cadran et deux aiguilles mais pas de bras ?",o:["Personne","Poupée","Horloge","Statue"],e:"Une horloge a un cadran et deux aiguilles."},
+es:{q:"¿Qué tiene cara y dos manos pero no brazos?",o:["Persona","Muñeca","Reloj","Estatua"],e:"Un reloj tiene una esfera y dos manecillas."},
+de:{q:"Was hat ein Gesicht und zwei Zeiger, aber keine Arme?",o:["Mensch","Puppe","Uhr","Statue"],e:"Eine Uhr hat ein Zifferblatt und zwei Zeiger."},
+tr:{q:"Yüzü ve iki eli vardır ama kolları yoktur; nedir?",o:["İnsan","Oyuncak bebek","Saat","Heykel"],e:"Saatin bir kadranı ve iki akrebi/yelkovanı vardır."}
+}
+},
+{
+id:"riddle-easy-018",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي كلما غسلته اتّسخ؟",o:["ماء الغسيل","الصابون","المنشفة","الزجاج"],e:"الماء يتسخ عندما نستخدمه لغسل الأشياء."},
+en:{q:"What gets dirty while it is used to wash things?",o:["Washing water","Soap","Towel","Glass"],e:"Water becomes dirty as it is used to wash things."},
+fr:{q:"Qu'est-ce qui devient sale lorsqu'on l'utilise pour laver ?",o:["Eau de lavage","Savon","Serviette","Verre"],e:"L'eau se salit lorsqu'on l'utilise pour laver des objets."},
+es:{q:"¿Qué se ensucia mientras se usa para lavar?",o:["Agua de lavado","Jabón","Toalla","Vaso"],e:"El agua se ensucia al utilizarla para lavar objetos."},
+de:{q:"Was wird schmutzig, wenn man damit Dinge wäscht?",o:["Waschwasser","Seife","Handtuch","Glas"],e:"Das Wasser wird beim Waschen von Gegenständen schmutzig."},
+tr:{q:"Bir şeyleri yıkamak için kullanıldığında kirlenen şey nedir?",o:["Yıkama suyu","Sabun","Havlu","Bardak"],e:"Eşyaları yıkarken su kirlenir."}
+}
+},
+{
+id:"riddle-easy-019",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الشيء الذي له أوراق وليس نباتاً؟",o:["الشجرة","الزهرة","العشب","الكتاب"],e:"الكتاب يتكون من أوراق مكتوبة وليس نباتاً."},
+en:{q:"What has pages but is not a plant?",o:["Tree","Flower","Grass","Book"],e:"A book has pages, but it is not a plant."},
+fr:{q:"Qu'est-ce qui a des pages mais n'est pas une plante ?",o:["Arbre","Fleur","Herbe","Livre"],e:"Un livre possède des pages, mais ce n'est pas une plante."},
+es:{q:"¿Qué tiene páginas pero no es una planta?",o:["Árbol","Flor","Hierba","Libro"],e:"Un libro tiene páginas, pero no es una planta."},
+de:{q:"Was hat Seiten, ist aber keine Pflanze?",o:["Baum","Blume","Gras","Buch"],e:"Ein Buch hat Seiten, ist aber keine Pflanze."},
+tr:{q:"Bitki olmadığı hâlde yaprakları olan şey nedir?",o:["Ağaç","Çiçek","Çimen","Kitap"],e:"Kitabın sayfaları vardır ama bitki değildir."}
+}
+},
+{
+id:"riddle-easy-020",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي تستطيع كسره دون أن تلمسه؟",o:["الزجاج","الوعد","الحجر","الخشب"],e:"يمكن أن تكسر وعداً عندما لا تلتزم به، دون لمس شيء."},
+en:{q:"What can you break without touching it?",o:["Glass","A promise","Stone","Wood"],e:"You can break a promise by failing to keep it."},
+fr:{q:"Qu'est-ce qu'on peut briser sans le toucher ?",o:["Verre","Une promesse","Pierre","Bois"],e:"On peut briser une promesse en ne la respectant pas."},
+es:{q:"¿Qué puedes romper sin tocarlo?",o:["Vidrio","Una promesa","Piedra","Madera"],e:"Puedes romper una promesa si no la cumples."},
+de:{q:"Was kann man brechen, ohne es zu berühren?",o:["Glas","Ein Versprechen","Stein","Holz"],e:"Ein Versprechen bricht man, wenn man es nicht hält."},
+tr:{q:"Dokunmadan kırabileceğin şey nedir?",o:["Cam","Söz","Taş","Tahta"],e:"Verdiğin sözü tutmayarak onu bozabilirsin."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-easy-021",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الشيء الذي كلما اقتربت منه ابتعد عنك؟",o:["الباب","الظل","الأفق","الجدار"],e:"الأفق يبدو دائماً بعيداً مهما اقتربت منه."},
+en:{q:"What always seems to move farther away as you approach it?",o:["Door","Shadow","Horizon","Wall"],e:"The horizon always appears far away as you approach it."},
+fr:{q:"Qu'est-ce qui semble toujours s'éloigner quand on s'en approche ?",o:["Porte","Ombre","Horizon","Mur"],e:"L'horizon semble toujours loin lorsqu'on s'en approche."},
+es:{q:"¿Qué parece alejarse siempre cuando te acercas?",o:["Puerta","Sombra","Horizonte","Pared"],e:"El horizonte siempre parece estar lejos cuando te acercas."},
+de:{q:"Was scheint sich immer zu entfernen, wenn man sich ihm nähert?",o:["Tür","Schatten","Horizont","Wand"],e:"Der Horizont scheint immer weit entfernt zu bleiben."},
+tr:{q:"Yaklaştıkça uzaklaşıyormuş gibi görünen şey nedir?",o:["Kapı","Gölge","Ufuk","Duvar"],e:"Ufuk çizgisi ona yaklaştıkça yine uzak görünür."}
+}
+},
+{
+id:"riddle-easy-022",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي له عين ولا يستطيع الرؤية، ويُستخدم في الخياطة؟",o:["الإبرة","المقص","الخيط","الزر"],e:"عين الإبرة هي الفتحة التي يمر منها الخيط."},
+en:{q:"What has an eye but cannot see and is used for sewing?",o:["Needle","Scissors","Thread","Button"],e:"The eye of a needle is the hole through which thread passes."},
+fr:{q:"Qu'est-ce qui a un œil sans voir et sert à coudre ?",o:["Aiguille","Ciseaux","Fil","Bouton"],e:"Le chas de l'aiguille est le trou où passe le fil."},
+es:{q:"¿Qué tiene ojo pero no puede ver y se usa para coser?",o:["Aguja","Tijeras","Hilo","Botón"],e:"El ojo de la aguja es el agujero por donde pasa el hilo."},
+de:{q:"Was hat ein Auge, kann aber nicht sehen und wird zum Nähen benutzt?",o:["Nadel","Schere","Faden","Knopf"],e:"Das Nadelöhr ist das Loch, durch das der Faden geführt wird."},
+tr:{q:"Gözü vardır ama göremez ve dikiş için kullanılır; nedir?",o:["İğne","Makas","İplik","Düğme"],e:"İğnenin deliğinden iplik geçirilir."}
+}
+},
+{
+id:"riddle-easy-023",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الشيء الذي يملأ الغرفة لكنه لا يشغل حيزاً؟",o:["الأثاث","الماء","الدخان","الضوء"],e:"الضوء ينتشر في الغرفة من دون أن يشغل حيزاً مادياً مثل الأثاث."},
+en:{q:"What fills a room but takes up no physical space?",o:["Furniture","Water","Smoke","Light"],e:"Light spreads through a room without occupying space like furniture."},
+fr:{q:"Qu'est-ce qui remplit une pièce sans occuper d'espace matériel ?",o:["Meubles","Eau","Fumée","Lumière"],e:"La lumière se répand dans une pièce sans occuper un espace matériel comme les meubles."},
+es:{q:"¿Qué llena una habitación pero no ocupa espacio físico?",o:["Muebles","Agua","Humo","Luz"],e:"La luz se extiende por la habitación sin ocupar espacio como los muebles."},
+de:{q:"Was füllt einen Raum, nimmt aber keinen körperlichen Platz ein?",o:["Möbel","Wasser","Rauch","Licht"],e:"Licht breitet sich im Raum aus, ohne wie Möbel Platz einzunehmen."},
+tr:{q:"Bir odayı doldurur ama fiziksel yer kaplamaz; nedir?",o:["Mobilya","Su","Duman","Işık"],e:"Işık odaya yayılır ama mobilyalar gibi fiziksel yer kaplamaz."}
+}
+},
+{
+id:"riddle-easy-024",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي كلما أخذت منه تركت وراءك المزيد؟",o:["المال","الخطوات","الطعام","الماء"],e:"كلما مشيت وأخذت خطوات إلى الأمام تركت آثار خطوات خلفك."},
+en:{q:"What do you leave behind each time you take another one?",o:["Money","Footsteps","Food","Water"],e:"As you walk, each step leaves a footprint behind."},
+fr:{q:"Qu'est-ce que vous laissez derrière vous à chaque fois que vous en faites un ?",o:["Argent","Pas","Nourriture","Eau"],e:"En marchant, chaque pas laisse une trace derrière vous."},
+es:{q:"¿Qué dejas atrás cada vez que das uno?",o:["Dinero","Paso","Comida","Agua"],e:"Al caminar, cada paso deja una huella detrás de ti."},
+de:{q:"Was hinterlässt du jedes Mal, wenn du einen weiteren machst?",o:["Geld","Schritt","Essen","Wasser"],e:"Beim Gehen hinterlässt jeder Schritt eine Spur."},
+tr:{q:"Her yaptığında arkanda bir tane daha bıraktığın şey nedir?",o:["Para","Adım","Yemek","Su"],e:"Yürürken attığın her adım arkanda bir iz bırakır."}
+}
+},
+{
+id:"riddle-easy-025",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي له فروع كثيرة لكنه بلا أوراق أو ثمار؟",o:["البنك","الشجرة","النهر","الطريق"],e:"للبنك فروع في مدن وأماكن مختلفة."},
+en:{q:"What has many branches but no leaves or fruit?",o:["Bank","Tree","River","Road"],e:"A bank can have branches in different towns and places."},
+fr:{q:"Qu'est-ce qui a beaucoup de succursales mais ni feuilles ni fruits ?",o:["Banque","Arbre","Rivière","Route"],e:"Une banque peut avoir des succursales dans différentes villes."},
+es:{q:"¿Qué tiene muchas sucursales pero no hojas ni frutos?",o:["Banco","Árbol","Río","Carretera"],e:"Un banco puede tener sucursales en distintas ciudades."},
+de:{q:"Was hat viele Filialen, aber keine Blätter oder Früchte?",o:["Bank","Baum","Fluss","Straße"],e:"Eine Bank kann Filialen in verschiedenen Städten haben."},
+tr:{q:"Yaprakları ve meyveleri olmadan birçok şubesi olan şey nedir?",o:["Banka","Ağaç","Nehir","Yol"],e:"Bir bankanın farklı şehirlerde şubeleri olabilir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-easy-026",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي له رأس وذيل وليس له جسم؟",o:["السمكة","العملة المعدنية","الثعبان","السهم"],e:"العملة المعدنية لها وجه يُسمى الرأس ووجه آخر يُسمى الذيل."},
+en:{q:"What has a head and a tail but no body?",o:["Fish","Coin","Snake","Arrow"],e:"A coin has a head side and a tail side, but no body."},
+fr:{q:"Qu'est-ce qui a une tête et une queue, mais pas de corps ?",o:["Poisson","Pièce de monnaie","Serpent","Flèche"],e:"Une pièce possède un côté pile et un côté face, mais pas de corps."},
+es:{q:"¿Qué tiene cabeza y cola, pero no cuerpo?",o:["Pez","Moneda","Serpiente","Flecha"],e:"Una moneda tiene cara y cruz, pero no tiene cuerpo."},
+de:{q:"Was hat Kopf und Zahl, aber keinen Körper?",o:["Fisch","Münze","Schlange","Pfeil"],e:"Eine Münze hat eine Kopf- und eine Zahlseite, aber keinen Körper."},
+tr:{q:"Başı ve kuyruğu vardır ama gövdesi yoktur; nedir?",o:["Balık","Madeni para","Yılan","Ok"],e:"Madeni paranın iki yüzü vardır ama gövdesi yoktur."}
+}
+},
+{
+id:"riddle-easy-027",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الشيء الذي يمكن أن يصعد وينزل دون أن يتحرك من مكانه؟",o:["الطائرة","المصعد","درجة الحرارة","الكرة"],e:"درجة الحرارة قد ترتفع وتنخفض بينما يبقى مقياسها في مكانه."},
+en:{q:"What can go up and down without moving from its place?",o:["Airplane","Elevator","Temperature","Ball"],e:"Temperature can rise and fall while its measuring device stays in place."},
+fr:{q:"Qu'est-ce qui peut monter et descendre sans quitter sa place ?",o:["Avion","Ascenseur","Température","Balle"],e:"La température peut augmenter ou diminuer sans que le thermomètre bouge."},
+es:{q:"¿Qué puede subir y bajar sin moverse de su lugar?",o:["Avión","Ascensor","Temperatura","Pelota"],e:"La temperatura sube y baja aunque el termómetro permanezca en su sitio."},
+de:{q:"Was kann steigen und fallen, ohne seinen Platz zu verlassen?",o:["Flugzeug","Aufzug","Temperatur","Ball"],e:"Die Temperatur kann steigen und fallen, während das Thermometer stehen bleibt."},
+tr:{q:"Yerinden hareket etmeden yükselip alçalabilen şey nedir?",o:["Uçak","Asansör","Sıcaklık","Top"],e:"Sıcaklık yükselip düşerken termometre yerinde kalabilir."}
+}
+},
+{
+id:"riddle-easy-028",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي له لسان ولا يتكلم؟",o:["الحذاء","الإنسان","الببغاء","الهاتف"],e:"للحذاء جزء يسمى اللسان يقع تحت الأربطة."},
+en:{q:"What has a tongue but cannot speak?",o:["Shoe","Person","Parrot","Phone"],e:"A shoe has a part called a tongue beneah its laces."},
+fr:{q:"Qu'est-ce qui a une languette mais ne parle pas ?",o:["Chaussure","Personne","Perroquet","Téléphone"],e:"Une chaussure possède une languette sous les lacets."},
+es:{q:"¿Qué tiene lengüeta pero no puede hablar?",o:["Zapato","Persona","Loro","Teléfono"],e:"El zapato tiene una lengüeta debajo de los cordones."},
+de:{q:"Was hat eine Zunge, kann aber nicht sprechen?",o:["Schuh","Mensch","Papagei","Telefon"],e:"Ein Schuh hat eine Zunge unter den Schnürsenkeln."},
+tr:{q:"Dili vardır ama konuşamaz; nedir?",o:["Ayakkabı","İnsan","Papağan","Telefon"],e:"Ayakkabının bağcıklarının altında dil adı verilen bir parçası vardır."}
+}
+},
+{
+id:"riddle-easy-029",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الشيء الذي تملكه أنت لكن الآخرين يستخدمونه أكثر منك؟",o:["منزلك","قلمك","حقيبتك","اسمك"],e:"الآخرون ينادونك باسمك أكثر مما تنادي أنت نفسك به."},
+en:{q:"What belongs to you but other people use more than you do?",o:["Your house","Your pen","Your bag","Your name"],e:"Other people say your name more often than you say it yourself."},
+fr:{q:"Qu'est-ce qui vous appartient mais que les autres utilisent plus que vous ?",o:["Votre maison","Votre stylo","Votre sac","Votre nom"],e:"Les autres prononcent votre nom plus souvent que vous-même."},
+es:{q:"¿Qué te pertenece pero los demás usan más que tú?",o:["Tu casa","Tu bolígrafo","Tu bolso","Tu nombre"],e:"Los demás dicen tu nombre más veces que tú mismo."},
+de:{q:"Was gehört dir, wird aber von anderen häufiger benutzt als von dir?",o:["Dein Haus","Dein Stift","Deine Tasche","Dein Name"],e:"Andere sagen deinen Namen öfter, als du ihn selbst sagst."},
+tr:{q:"Sana ait olduğu hâlde başkalarının senden daha çok kullandığı şey nedir?",o:["Evin","Kalemin","Çantan","Adın"],e:"Başkaları senin adını senden daha sık söyler."}
+}
+},
+{
+id:"riddle-easy-030",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي إذا نطقت باسمه اختفى؟",o:["الضوء","الصمت","الظل","الصوت"],e:"عندما تتكلم ينتهي الصمت."},
+en:{q:"What disappears as soon as you say its name?",o:["Light","Silence","Shadow","Sound"],e:"As soon as you speak, the silence is broken."},
+fr:{q:"Qu'est-ce qui disparaît dès qu'on prononce son nom ?",o:["Lumière","Silence","Ombre","Son"],e:"Dès que vous parlez, le silence disparaît."},
+es:{q:"¿Qué desaparece en cuanto dices su nombre?",o:["Luz","Silencio","Sombra","Sonido"],e:"En cuanto hablas, el silencio desaparece."},
+de:{q:"Was verschwindet, sobald man seinen Namen ausspricht?",o:["Licht","Stille","Schatten","Geräusch"],e:"Sobald du sprichst, ist die Stille vorbei."},
+tr:{q:"Adını söylediğin anda ortadan kaybolan şey nedir?",o:["Işık","Sessizlik","Gölge","Ses"],e:"Konuştuğun anda sessizlik bozulur."}
+}
+}
+);
