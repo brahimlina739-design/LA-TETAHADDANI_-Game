@@ -616,3 +616,60 @@ tr:{q:"Kurşun kalemin ucunda hangi madde bulunur?",o:["Mürekkep","Boya","Mum",
 }
 }
 );
+window.TahaddiBank.push(
+{
+id:"riddle-easy-001",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي له عقارب ولا يلدغ؟",o:["العقرب","الساعة","الأفعى","النحلة"],e:"للساعة عقارب تشير إلى الوقت، لكنها لا تلدغ."},
+en:{q:"What has hands but cannot sting?",o:["Scorpion","Clock","Snake","Bee"],e:"A clock has hands that show the time, but it cannot sting."},
+fr:{q:"Qu'est-ce qui a des aiguilles mais ne pique pas ?",o:["Scorpion","Horloge","Serpent","Abeille"],e:"Une horloge a des aiguilles qui indiquent l'heure, mais elle ne pique pas."},
+es:{q:"¿Qué tiene manecillas pero no puede picar?",o:["Escorpión","Reloj","Serpiente","Abeja"],e:"Un reloj tiene manecillas que indican la hora, pero no puede picar."},
+de:{q:"Was hat Zeiger, kann aber nicht stechen?",o:["Skorpion","Uhr","Schlange","Biene"],e:"Eine Uhr hat Zeiger, die die Zeit anzeigen, kann aber nicht stechen."},
+tr:{q:"Akrep gibi iğneleri vardır ama sokamaz; nedir?",o:["Akrep","Saat","Yılan","Arı"],e:"Saatin zamanı gösteren akrep ve yelkovanı vardır, ancak sokamaz."}
+}
+},
+{
+id:"riddle-easy-002",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الشيء الذي له أسنان ولا يعض؟",o:["التمساح","الأسد","المشط","الذئب"],e:"للمشط أسنان تُستخدم لترتيب الشعر، لكنه لا يعض."},
+en:{q:"What has teeth but cannot bite?",o:["Crocodile","Lion","Comb","Wolf"],e:"A comb has teeth used to arrange hair, but it cannot bite."},
+fr:{q:"Qu'est-ce qui a des dents mais ne mord pas ?",o:["Crocodile","Lion","Peigne","Loup"],e:"Un peigne a des dents pour coiffer les cheveux, mais il ne mord pas."},
+es:{q:"¿Qué tiene dientes pero no puede morder?",o:["Cocodrilo","León","Peine","Lobo"],e:"Un peine tiene dientes para arreglar el cabello, pero no puede morder."},
+de:{q:"Was hat Zähne, kann aber nicht beißen?",o:["Krokodil","Löwe","Kamm","Wolf"],e:"Ein Kamm hat Zähne zum Kämmen, kann aber nicht beißen."},
+tr:{q:"Dişleri vardır ama ısırmaz; nedir?",o:["Timsah","Aslan","Tarak","Kurt"],e:"Tarağın saçları düzeltmek için dişleri vardır, ancak ısırmaz."}
+}
+},
+{
+id:"riddle-easy-003",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي يجفف غيره ويصبح مبللاً؟",o:["المنشفة","الصابون","المروحة","المرآة"],e:"المنشفة تمتص الماء من الأشياء فتبتل هي."},
+en:{q:"What gets wet while drying something else?",o:["Towel","Soap","Fan","Mirror"],e:"A towel absorbs water from other things and becomes wet."},
+fr:{q:"Qu'est-ce qui devient mouillé en séchant autre chose ?",o:["Serviette","Savon","Ventilateur","Miroir"],e:"Une serviette absorbe l'eau des objets et devient mouillée."},
+es:{q:"¿Qué se moja mientras seca otra cosa?",o:["Toalla","Jabón","Ventilador","Espejo"],e:"La toalla absorbe el agua de otras cosas y se moja."},
+de:{q:"Was wird nass, während es etwas anderes trocknet?",o:["Handtuch","Seife","Ventilator","Spiegel"],e:"Ein Handtuch nimmt Wasser von anderen Dingen auf und wird dabei nass."},
+tr:{q:"Başka bir şeyi kuruturken kendisi ıslanan şey nedir?",o:["Havlu","Sabun","Vantilatör","Ayna"],e:"Havlu diğer eşyalardaki suyu emer ve kendisi ıslanır."}
+}
+},
+{
+id:"riddle-easy-004",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الشيء الذي له رقبة وليس له رأس؟",o:["الإنسان","الزرافة","الطائر","الزجاجة"],e:"للزجاجة عنق، لكنها لا تملك رأساً."},
+en:{q:"What has a neck but no head?",o:["Human","Giraffe","Bird","Bottle"],e:"A bottle has a neck but no head."},
+fr:{q:"Qu'est-ce qui a un col mais pas de tête ?",o:["Humain","Girafe","Oiseau","Bouteille"],e:"Une bouteille a un col, mais pas de tête."},
+es:{q:"¿Qué tiene cuello pero no cabeza?",o:["Humano","Jirafa","Pájaro","Botella"],e:"Una botella tiene cuello, pero no cabeza."},
+de:{q:"Was hat einen Hals, aber keinen Kopf?",o:["Mensch","Giraffe","Vogel","Flasche"],e:"Eine Flasche hat einen Flaschenhals, aber keinen Kopf."},
+tr:{q:"Boynu vardır ama başı yoktur; nedir?",o:["İnsan","Zürafa","Kuş","Şişe"],e:"Şişenin boynu vardır ama başı yoktur."}
+}
+},
+{
+id:"riddle-easy-005",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي يحتوي على مدن بلا بيوت وأنهار بلا ماء؟",o:["الكتاب","الخريطة","الصورة","المرآة"],e:"الخريطة تعرض المدن والأنهار كرموز ورسوم، لا كأماكن حقيقية."},
+en:{q:"What has cities without houses and rivers without water?",o:["Book","Map","Picture","Mirror"],e:"A map shows cities and rivers as symbols, not as real places."},
+fr:{q:"Qu'est-ce qui contient des villes sans maisons et des rivières sans eau ?",o:["Livre","Carte","Image","Miroir"],e:"Une carte représente les villes et les rivières par des symboles."},
+es:{q:"¿Qué tiene ciudades sin casas y ríos sin agua?",o:["Libro","Mapa","Imagen","Espejo"],e:"Un mapa muestra ciudades y ríos mediante símbolos, no lugares reales."},
+de:{q:"Was hat Städte ohne Häuser und Flüsse ohne Wasser?",o:["Buch","Karte","Bild","Spiegel"],e:"Eine Karte zeigt Städte und Flüsse als Zeichen, nicht als echte Orte."},
+tr:{q:"Evleri olmayan şehirleri ve suyu olmayan nehirleri olan şey nedir?",o:["Kitap","Harita","Resim","Ayna"],e:"Harita şehirleri ve nehirleri gerçek yerler olarak değil, sembollerle gösterir."}
+}
+}
+);
