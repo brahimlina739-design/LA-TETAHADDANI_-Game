@@ -673,3 +673,60 @@ tr:{q:"Evleri olmayan şehirleri ve suyu olmayan nehirleri olan şey nedir?",o:[
 }
 }
 );
+window.TahaddiBank.push(
+{
+id:"riddle-easy-006",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الشيء الذي كلما زاد نقص؟",o:["المال","العمر","العمر المتبقي","الطول"],e:"كلما مرّ الوقت نقص ما تبقى من العمر."},
+en:{q:"What gets smaller as it increases?",o:["Money","Age","Remaining lifetime","Height"],e:"As time passes, the amount of life remaining decreases."},
+fr:{q:"Qu'est-ce qui diminue à mesure qu'il augmente ?",o:["Argent","Âge","Temps de vie restant","Taille"],e:"Avec le temps, la durée de vie restante diminue."},
+es:{q:"¿Qué disminuye a medida que aumenta?",o:["Dinero","Edad","Tiempo de vida restante","Altura"],e:"A medida que pasa el tiempo, disminuye la vida que queda."},
+de:{q:"Was wird weniger, je mehr es zunimmt?",o:["Geld","Alter","Verbleibende Lebenszeit","Größe"],e:"Mit der Zeit wird die verbleibende Lebenszeit kürzer."},
+tr:{q:"Arttıkça azalan şey nedir?",o:["Para","Yaş","Kalan ömür","Boy"],e:"Zaman geçtikçe kalan yaşam süresi azalır."}
+}
+},
+{
+id:"riddle-easy-007",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي نراه في الليل ثلاث مرات وفي النهار مرة واحدة؟",o:["حرف اللام","حرف النون","حرف الراء","حرف الياء"],e:"حرف اللام يظهر ثلاث مرات في كلمة الليل ومرة في كلمة النهار."},
+en:{q:"Which letter appears three times in 'little' and once in 'day'?",o:["L","T","D","A"],e:"The letter L appears three times in 'little' and once in 'day' is not correct; this riddle is about the Arabic words الليل والنهار."},
+fr:{q:"Quelle lettre apparaît trois fois dans « الليل » et une fois dans « النهار » ?",o:["L","N","R","Y"],e:"Il s'agit de la lettre arabe ل dans les mots الليل et النهار."},
+es:{q:"¿Qué letra aparece tres veces en «الليل» y una vez en «النهار»?",o:["L","N","R","Y"],e:"Se trata de la letra árabe ل en las palabras الليل y النهار."},
+de:{q:"Welcher Buchstabe erscheint dreimal in „الليل“ und einmal in „النهار“?",o:["L","N","R","Y"],e:"Gemeint ist der arabische Buchstabe ل in den Wörtern الليل und النهار."},
+tr:{q:"الليل kelimesinde üç, النهار kelimesinde bir kez bulunan harf hangisidir?",o:["ل","ن","ر","ي"],e:"Cevap, الليل ve النهار kelimelerindeki Arapça ل harfidir."}
+}
+},
+{
+id:"riddle-easy-008",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الشيء الذي يسمع بلا أذن ويتكلم بلا لسان؟",o:["الكتاب","الهاتف","الساعة","الصدى"],e:"الصدى يعيد الصوت الذي يسمعه من دون أذن أو لسان."},
+en:{q:"What hears without ears and speaks without a tongue?",o:["Book","Phone","Clock","Echo"],e:"An echo repeats a sound without having ears or a tongue."},
+fr:{q:"Qu'est-ce qui entend sans oreilles et parle sans langue ?",o:["Livre","Téléphone","Horloge","Écho"],e:"L'écho répète un son sans avoir d'oreilles ni de langue."},
+es:{q:"¿Qué escucha sin oídos y habla sin lengua?",o:["Libro","Teléfono","Reloj","Eco"],e:"El eco repite un sonido sin tener oídos ni lengua."},
+de:{q:"Was hört ohne Ohren und spricht ohne Zunge?",o:["Buch","Telefon","Uhr","Echo"],e:"Ein Echo wiederholt einen Ton, ohne Ohren oder Zunge zu haben."},
+tr:{q:"Kulakları olmadan duyan, dili olmadan konuşan şey nedir?",o:["Kitap","Telefon","Saat","Yankı"],e:"Yankı, kulakları veya dili olmadan sesi tekrarlar."}
+}
+},
+{
+id:"riddle-easy-009",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"لديك عود ثقاب واحد ودخلت غرفة فيها شمعة ومدفأة ومصباح زيت، ماذا تشعل أولاً؟",o:["الشمعة","عود الثقاب","المدفأة","مصباح الزيت"],e:"يجب أن تشعل عود الثقاب أولاً."},
+en:{q:"You have one match and enter a room with a candle, fireplace, and oil lamp. What do you light first?",o:["Candle","The match","Fireplace","Oil lamp"],e:"You must light the match first."},
+fr:{q:"Vous avez une seule allumette et entrez dans une pièce avec une bougie, une cheminée et une lampe à huile. Que devez-vous allumer d'abord ?",o:["Bougie","Allumette","Cheminée","Lampe à huile"],e:"Il faut d'abord allumer l'allumette."},
+es:{q:"Tienes una cerilla y entras en una habitación con una vela, una chimenea y una lámpara de aceite. ¿Qué enciendes primero?",o:["Vela","Cerilla","Chimenea","Lámpara de aceite"],e:"Primero debes encender la cerilla."},
+de:{q:"Du hast ein Streichholz und betrittst einen Raum mit Kerze, Kamin und Öllampe. Was zündest du zuerst an?",o:["Kerze","Streichholz","Kamin","Öllampe"],e:"Zuerst musst du das Streichholz anzünden."},
+tr:{q:"Bir kibritin var. Mum, şömine ve gaz lambası olan bir odaya giriyorsun. Önce neyi yakarsın?",o:["Mum","Kibriti","Şömineyi","Gaz lambasını"],e:"Önce kibriti yakmalısın."}
+}
+},
+{
+id:"riddle-easy-010",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الشيء الذي إذا وضعته في الثلاجة لا يبرد؟",o:["الماء","الحليب","الفلفل الحار","العصير"],e:"الفلفل الحار يبقى حاراً بمعنى الطعم اللاذع حتى لو برد."},
+en:{q:"What does not become less hot in taste when put in a refrigerator?",o:["Water","Milk","Hot pepper","Juice"],e:"Hot pepper remains spicy even when chilled."},
+fr:{q:"Quel aliment reste piquant même lorsqu'on le met au réfrigérateur ?",o:["Eau","Lait","Piment","Jus"],e:"Le piment reste piquant même lorsqu'il est refroidi."},
+es:{q:"¿Qué alimento sigue siendo picante aunque lo pongas en el refrigerador?",o:["Agua","Leche","Chile picante","Jugo"],e:"El chile sigue siendo picante aunque esté frío."},
+de:{q:"Welches Lebensmittel bleibt scharf, auch wenn es im Kühlschrank liegt?",o:["Wasser","Milch","Chilischote","Saft"],e:"Eine Chilischote bleibt scharf, auch wenn sie gekühlt wird."},
+tr:{q:"Buzdolabına koysan da acılığı değişmeyen şey nedir?",o:["Su","Süt","Acı biber","Meyve suyu"],e:"Acı biber soğutulsa da acı tadını korur."}
+}
+}
+);
