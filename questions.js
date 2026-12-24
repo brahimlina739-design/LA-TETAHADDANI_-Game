@@ -1063,7 +1063,7 @@ tr:{q:"Bir odanın dört köşesi var ve her köşede bir kedi oturuyor. Kaç ke
 {
 id:"riddle-easy-040",c:"ألغاز وذكاء",level:"سهل",a:2,
 translations:{
-ar:{q:"إذا كان اليوم الاثنين، فما اليوم الذي يأتي بعد 10 أيام؟",o:["الأربعاء","الخميس","الخميس","الجمعة"],e:"بعد سبعة أيام نصل إلى الاثنين، وبعد ثلاثة أيام إضافية نصل إلى الخميس."},
+ar:{q:"إذا كان اليوم الاثنين، فما اليوم الذي يأتي بعد 10 أيام؟",o:["الثلاثاء","الأربعاء","الخميس","الجمعة"],e:"بعد سبعة أيام نصل إلى الاثنين، وبعد ثلاثة أيام إضافية نصل إلى الخميس."},
 en:{q:"If today is Monday, what day will it be in 10 days?",o:["Wednesday","Thursday","Thursday","Friday"],e:"Seven days later it is Monday again; three more days make it Thursday."},
 fr:{q:"Si nous sommes lundi aujourd'hui, quel jour sera-t-il dans 10 jours ?",o:["Mercredi","Jeudi","Jeudi","Vendredi"],e:"Après sept jours, ce sera lundi, puis trois jours plus tard, jeudi."},
 es:{q:"Si hoy es lunes, ¿qué día será dentro de 10 días?",o:["Miércoles","Jueves","Jueves","Viernes"],e:"Después de siete días será lunes otra vez; tres días más tarde será jueves."},
