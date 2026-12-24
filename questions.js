@@ -960,6 +960,212 @@ tr:{q:"Adını söylediğin anda ortadan kaybolan şey nedir?",o:["Işık","Sess
 );
 window.TahaddiBank.push(
 {
+id:"riddle-easy-031",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي له أوراق وليس نباتاً، وله جلد وليس حيواناً؟",o:["الشجرة","الكتاب","الحقيبة","الوسادة"],e:"الكتاب له أوراق وصفحات وغلاف يُسمّى أحياناً جلداً."},
+en:{q:"What has leaves but is not a plant, and a cover but is not an animal?",o:["A tree","A book","A bag","A pillow"],e:"A book has pages, sometimes called leaves, and a cover."},
+fr:{q:"Qu'est-ce qui a des feuilles sans être une plante et une couverture sans être un animal ?",o:["Un arbre","Un livre","Un sac","Un oreiller"],e:"Un livre possède des pages et une couverture."},
+es:{q:"¿Qué tiene hojas sin ser una planta y una cubierta sin ser un animal?",o:["Un árbol","Un libro","Una bolsa","Una almohada"],e:"Un libro tiene páginas y una cubierta."},
+de:{q:"Was hat Blätter, ist aber keine Pflanze, und einen Einband, ist aber kein Tier?",o:["Ein Baum","Ein Buch","Eine Tasche","Ein Kissen"],e:"Ein Buch hat Seiten und einen Einband."},
+tr:{q:"Bitki olmadığı hâlde yaprakları, hayvan olmadığı hâlde bir kapağı olan şey nedir?",o:["Ağaç","Kitap","Çanta","Yastık"],e:"Kitabın sayfaları ve bir kapağı vardır."}
+}
+},
+{
+id:"riddle-easy-032",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الشيء الذي تستطيع كسره من دون أن تلمسه؟",o:["الزجاج","الحجر","الوعد","القلم"],e:"يمكنك كسر الوعد عندما لا تلتزم بما وعدت به."},
+en:{q:"What can you break without touching it?",o:["Glass","A stone","A promise","A pencil"],e:"You can break a promise by failing to keep your word."},
+fr:{q:"Qu'est-ce qu'on peut briser sans le toucher ?",o:["Du verre","Une pierre","Une promesse","Un crayon"],e:"On peut briser une promesse en ne respectant pas sa parole."},
+es:{q:"¿Qué puedes romper sin tocarlo?",o:["El vidrio","Una piedra","Una promesa","Un lápiz"],e:"Puedes romper una promesa cuando no cumples tu palabra."},
+de:{q:"Was kann man brechen, ohne es zu berühren?",o:["Glas","Einen Stein","Ein Versprechen","Einen Bleistift"],e:"Man kann ein Versprechen brechen, wenn man sein Wort nicht hält."},
+tr:{q:"Dokunmadan neyi bozabilirsin?",o:["Camı","Taşı","Bir sözü","Kalemi"],e:"Verdiğin sözü tutmayarak sözünü bozabilirsin."}
+}
+},
+{
+id:"riddle-easy-033",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الشيء الذي يزداد بللاً كلما جفّف غيره؟",o:["المنشفة","الصابون","المروحة","المرآة"],e:"المنشفة تمتص الماء من الأشياء فتزداد بللاً أثناء تجفيفها."},
+en:{q:"What gets wetter as it dries something else?",o:["A towel","Soap","A fan","A mirror"],e:"A towel absorbs water from other things and becomes wetter while drying them."},
+fr:{q:"Qu'est-ce qui devient plus mouillé en séchant les autres ?",o:["Une serviette","Du savon","Un ventilateur","Un miroir"],e:"Une serviette absorbe l'eau des objets et devient plus mouillée en les séchant."},
+es:{q:"¿Qué se moja más cuanto más seca a los demás?",o:["Una toalla","Jabón","Un ventilador","Un espejo"],e:"La toalla absorbe el agua de otros objetos y se moja mientras los seca."},
+de:{q:"Was wird nasser, während es andere Dinge trocknet?",o:["Ein Handtuch","Seife","Ein Ventilator","Ein Spiegel"],e:"Ein Handtuch nimmt Wasser von anderen Dingen auf und wird dabei selbst nasser."},
+tr:{q:"Başkalarını kuruttukça kendisi daha çok ıslanan şey nedir?",o:["Havlu","Sabun","Vantilatör","Ayna"],e:"Havlu, eşyaların üzerindeki suyu emerek onları kuruturken kendisi ıslanır."}
+}
+},
+{
+id:"riddle-easy-034",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الشيء الذي له أسنان كثيرة لكنه لا يأكل؟",o:["الأسد","التمساح","السمكة","المشط"],e:"للمشط أسنان تُستخدم لترتيب الشعر، لكنه لا يأكل."},
+en:{q:"What has many teeth but cannot eat?",o:["A lion","A crocodile","A fish","A comb"],e:"A comb has teeth used to arrange hair, but it cannot eat."},
+fr:{q:"Qu'est-ce qui a beaucoup de dents mais ne mange pas ?",o:["Un lion","Un crocodile","Un poisson","Un peigne"],e:"Un peigne a des dents qui servent à arranger les cheveux, mais il ne mange pas."},
+es:{q:"¿Qué tiene muchos dientes pero no puede comer?",o:["Un león","Un cocodrilo","Un pez","Un peine"],e:"Un peine tiene dientes que sirven para arreglar el cabello, pero no puede comer."},
+de:{q:"Was hat viele Zähne, kann aber nicht essen?",o:["Ein Löwe","Ein Krokodil","Ein Fisch","Ein Kamm"],e:"Ein Kamm hat Zinken zum Ordnen der Haare, kann aber nicht essen."},
+tr:{q:"Çok sayıda dişi olduğu hâlde yemek yiyemeyen şey nedir?",o:["Aslan","Timsah","Balık","Tarak"],e:"Tarağın saçları düzeltmek için kullanılan dişleri vardır ama yemek yiyemez."}
+}
+},
+{
+id:"riddle-easy-035",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الشيء الذي يملأ الغرفة لكنه لا يشغل حيزاً؟",o:["الأثاث","الضوء","الماء","الدخان"],e:"الضوء ينتشر في الغرفة وينيرها دون أن يشغل حيزاً مادياً مثل الأثاث."},
+en:{q:"What fills a room but takes up no physical space?",o:["Furniture","Light","Water","Smoke"],e:"Light spreads through a room and illuminates it without occupying physical space like furniture."},
+fr:{q:"Qu'est-ce qui remplit une pièce sans occuper d'espace matériel ?",o:["Les meubles","La lumière","L'eau","La fumée"],e:"La lumière se diffuse dans une pièce et l'éclaire sans occuper un espace matériel comme les meubles."},
+es:{q:"¿Qué llena una habitación sin ocupar espacio físico?",o:["Los muebles","La luz","El agua","El humo"],e:"La luz se extiende por una habitación y la ilumina sin ocupar espacio físico como los muebles."},
+de:{q:"Was füllt einen Raum, nimmt aber keinen materiellen Platz ein?",o:["Möbel","Licht","Wasser","Rauch"],e:"Licht breitet sich im Raum aus und erhellt ihn, ohne materiellen Platz wie Möbel einzunehmen."},
+tr:{q:"Bir odayı doldurduğu hâlde fiziksel yer kaplamayan şey nedir?",o:["Mobilya","Işık","Su","Duman"],e:"Işık odaya yayılıp onu aydınlatır ancak mobilyalar gibi fiziksel yer kaplamaz."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-easy-036",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"لديك 3 تفاحات وأخذتَ منها تفاحتين، كم تفاحة أصبحت معك؟",o:["واحدة","ثلاث","اثنتان","خمس"],e:"أخذت تفاحتين، إذن أصبحت معك تفاحتان."},
+en:{q:"You have 3 apples and take 2. How many apples do you have?",o:["One","Three","Two","Five"],e:"You took two apples, so you have two."},
+fr:{q:"Tu as 3 pommes et tu en prends 2. Combien de pommes as-tu ?",o:["Une","Trois","Deux","Cinq"],e:"Tu as pris deux pommes, donc tu en as deux."},
+es:{q:"Tienes 3 manzanas y tomas 2. ¿Cuántas manzanas tienes?",o:["Una","Tres","Dos","Cinco"],e:"Tomaste dos manzanas, así que tienes dos."},
+de:{q:"Du hast 3 Äpfel und nimmst 2 davon. Wie viele Äpfel hast du?",o:["Einen","Drei","Zwei","Fünf"],e:"Du hast zwei Äpfel genommen, also hast du zwei."},
+tr:{q:"3 elman var ve bunlardan 2 tanesini alıyorsun. Kaç elman olur?",o:["Bir","Üç","İki","Beş"],e:"İki elma aldın, yani iki elman var."}
+}
+},
+{
+id:"riddle-easy-037",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"إذا تجاوزتَ الشخص الذي في المركز الثاني في سباق، ففي أي مركز تصبح؟",o:["الأول","الثاني","الثالث","الرابع"],e:"تأخذ مركز الشخص الذي تجاوزته، وهو المركز الثاني."},
+en:{q:"If you overtake the person in second place in a race, what place are you in?",o:["First","Second","Third","Fourth"],e:"You take the place of the person you passed: second place."},
+fr:{q:"Si tu dépasses la personne en deuxième position dans une course, quelle place occupes-tu ?",o:["Première","Deuxième","Troisième","Quatrième"],e:"Tu prends la place de la personne dépassée : la deuxième."},
+es:{q:"Si adelantas a la persona que va en segundo lugar en una carrera, ¿en qué puesto quedas?",o:["Primero","Segundo","Tercero","Cuarto"],e:"Ocupas el lugar de la persona que adelantaste: el segundo."},
+de:{q:"Wenn du die Person auf dem zweiten Platz überholst, welchen Platz hast du dann?",o:["Den ersten","Den zweiten","Den dritten","Den vierten"],e:"Du nimmst den Platz der überholten Person ein: den zweiten."},
+tr:{q:"Bir yarışta ikinci sıradaki kişiyi geçersen kaçıncı sıraya yerleşirsin?",o:["Birinci","İkinci","Üçüncü","Dördüncü"],e:"Geçtiğin kişinin yerini alırsın: ikinci sırayı."}
+}
+},
+{
+id:"riddle-easy-038",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"ما العدد الذي إذا ضربته في نفسه ثم أضفت إليه نفسه كان الناتج 12؟",o:["3","4","5","6"],e:"3 × 3 = 9، ثم 9 + 3 = 12."},
+en:{q:"What number, when multiplied by itself and then added to itself, gives 12?",o:["3","4","5","6"],e:"3 × 3 = 9, and 9 + 3 = 12."},
+fr:{q:"Quel nombre, multiplié par lui-même puis ajouté à lui-même, donne 12 ?",o:["3","4","5","6"],e:"3 × 3 = 9, puis 9 + 3 = 12."},
+es:{q:"¿Qué número, multiplicado por sí mismo y luego sumado a sí mismo, da 12?",o:["3","4","5","6"],e:"3 × 3 = 9 y luego 9 + 3 = 12."},
+de:{q:"Welche Zahl ergibt 12, wenn man sie mit sich selbst multipliziert und anschließend zu sich selbst addiert?",o:["3","4","5","6"],e:"3 × 3 = 9 und 9 + 3 = 12."},
+tr:{q:"Hangi sayı kendisiyle çarpılıp sonra kendisine eklenirse 12 eder?",o:["3","4","5","6"],e:"3 × 3 = 9, ardından 9 + 3 = 12."}
+}
+},
+{
+id:"riddle-easy-039",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"في غرفة أربع زوايا، وفي كل زاوية قطة. كم قطة في الغرفة؟",o:["اثنتان","ثلاث","خمس","أربع"],e:"هناك قطة واحدة في كل زاوية، أي أربع قطط."},
+en:{q:"A room has four corners, with one cat in each corner. How many cats are there?",o:["Two","Three","Five","Four"],e:"There is one cat in each of the four corners."},
+fr:{q:"Une pièce a quatre coins et un chat se trouve dans chaque coin. Combien y a-t-il de chats ?",o:["Deux","Trois","Cinq","Quatre"],e:"Il y a un chat dans chacun des quatre coins."},
+es:{q:"Una habitación tiene cuatro esquinas y hay un gato en cada una. ¿Cuántos gatos hay?",o:["Dos","Tres","Cinco","Cuatro"],e:"Hay un gato en cada una de las cuatro esquinas."},
+de:{q:"Ein Zimmer hat vier Ecken. In jeder Ecke sitzt eine Katze. Wie viele Katzen sind es?",o:["Zwei","Drei","Fünf","Vier"],e:"In jeder der vier Ecken sitzt eine Katze."},
+tr:{q:"Bir odanın dört köşesi var ve her köşede bir kedi oturuyor. Kaç kedi vardır?",o:["İki","Üç","Beş","Dört"],e:"Dört köşenin her birinde bir kedi vardır."}
+}
+},
+{
+id:"riddle-easy-040",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"إذا كان اليوم الاثنين، فما اليوم الذي يأتي بعد 10 أيام؟",o:["الأربعاء","الخميس","الخميس","الجمعة"],e:"بعد سبعة أيام نصل إلى الاثنين، وبعد ثلاثة أيام إضافية نصل إلى الخميس."},
+en:{q:"If today is Monday, what day will it be in 10 days?",o:["Wednesday","Thursday","Thursday","Friday"],e:"Seven days later it is Monday again; three more days make it Thursday."},
+fr:{q:"Si nous sommes lundi aujourd'hui, quel jour sera-t-il dans 10 jours ?",o:["Mercredi","Jeudi","Jeudi","Vendredi"],e:"Après sept jours, ce sera lundi, puis trois jours plus tard, jeudi."},
+es:{q:"Si hoy es lunes, ¿qué día será dentro de 10 días?",o:["Miércoles","Jueves","Jueves","Viernes"],e:"Después de siete días será lunes otra vez; tres días más tarde será jueves."},
+de:{q:"Wenn heute Montag ist, welcher Tag ist in 10 Tagen?",o:["Mittwoch","Donnerstag","Donnerstag","Freitag"],e:"Nach sieben Tagen ist wieder Montag; drei weitere Tage später ist Donnerstag."},
+tr:{q:"Bugün pazartesi ise 10 gün sonra hangi gün olur?",o:["Çarşamba","Perşembe","Perşembe","Cuma"],e:"Yedi gün sonra yine pazartesi olur; üç gün daha eklenince perşembe olur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-easy-041",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"لدى مزارع 10 خراف، هربت جميعها ما عدا 4. كم خروفاً بقي؟",o:["6","4","10","14"],e:"جميعها هربت ما عدا أربعة، إذن بقيت أربعة."},
+en:{q:"A farmer has 10 sheep. All run away except 4. How many remain?",o:["6","4","10","14"],e:"All except four ran away, so four remain."},
+fr:{q:"Un fermier a 10 moutons. Tous s'enfuient sauf 4. Combien en reste-t-il ?",o:["6","4","10","14"],e:"Tous sont partis sauf quatre, donc il en reste quatre."},
+es:{q:"Un granjero tiene 10 ovejas. Todas se escapan excepto 4. ¿Cuántas quedan?",o:["6","4","10","14"],e:"Todas escaparon excepto cuatro, así que quedan cuatro."},
+de:{q:"Ein Bauer hat 10 Schafe. Alle laufen weg außer 4. Wie viele bleiben übrig?",o:["6","4","10","14"],e:"Alle außer vier sind weggelaufen, also bleiben vier übrig."},
+tr:{q:"Bir çiftçinin 10 koyunu var. Dördü dışında hepsi kaçıyor. Kaç koyun kalır?",o:["6","4","10","14"],e:"Dördü dışında hepsi kaçtığı için dört koyun kalır."}
+}
+},
+{
+id:"riddle-easy-042",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"ما العدد التالي في هذه السلسلة: 2، 4، 6، 8، ...؟",o:["9","11","10","12"],e:"نضيف 2 في كل مرة، لذلك العدد التالي هو 10."},
+en:{q:"What is the next number in this sequence: 2, 4, 6, 8, ...?",o:["9","11","10","12"],e:"We add 2 each time, so the next number is 10."},
+fr:{q:"Quel est le nombre suivant dans cette suite : 2, 4, 6, 8, ... ?",o:["9","11","10","12"],e:"On ajoute 2 à chaque fois, donc le nombre suivant est 10."},
+es:{q:"¿Cuál es el siguiente número de esta serie: 2, 4, 6, 8, ...?",o:["9","11","10","12"],e:"Se suma 2 cada vez, por lo que el siguiente número es 10."},
+de:{q:"Welche Zahl kommt als Nächstes in dieser Reihe: 2, 4, 6, 8, ...?",o:["9","11","10","12"],e:"Jedes Mal wird 2 addiert, daher ist die nächste Zahl 10."},
+tr:{q:"Bu dizide sıradaki sayı nedir: 2, 4, 6, 8, ...?",o:["9","11","10","12"],e:"Her seferinde 2 eklenir, bu yüzden sıradaki sayı 10'dur."}
+}
+},
+{
+id:"riddle-easy-043",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"أي شهر يحتوي دائماً على 28 يوماً على الأقل؟",o:["كل الأشهر","فبراير فقط","يناير فقط","أبريل فقط"],e:"كل شهر يحتوي على 28 يوماً على الأقل."},
+en:{q:"Which month always has at least 28 days?",o:["Every month","February only","January only","April only"],e:"Every month has at least 28 days."},
+fr:{q:"Quel mois compte toujours au moins 28 jours ?",o:["Tous les mois","Février seulement","Janvier seulement","Avril seulement"],e:"Tous les mois comptent au moins 28 jours."},
+es:{q:"¿Qué mes tiene siempre al menos 28 días?",o:["Todos los meses","Solo febrero","Solo enero","Solo abril"],e:"Todos los meses tienen al menos 28 días."},
+de:{q:"Welcher Monat hat immer mindestens 28 Tage?",o:["Jeder Monat","Nur Februar","Nur Januar","Nur April"],e:"Jeder Monat hat mindestens 28 Tage."},
+tr:{q:"Hangi ayda her zaman en az 28 gün vardır?",o:["Bütün aylarda","Yalnızca şubatta","Yalnızca ocakta","Yalnızca nisanda"],e:"Bütün aylarda en az 28 gün vardır."}
+}
+},
+{
+id:"riddle-easy-044",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"إذا كان لديك 5 شموع مشتعلة وأطفأت شمعتين، فكم شمعة ستبقى لديك في النهاية إذا احترقت البقية؟",o:["5","3","2","2"],e:"الشمعتان اللتان أطفأتهما هما اللتان ستبقيان، أما البقية فتحترق."},
+en:{q:"You have 5 burning candles and blow out 2. How many will remain at the end if the others burn away?",o:["5","3","1","2"],e:"The two candles you extinguished remain; the others burn away."},
+fr:{q:"Tu as 5 bougies allumées et tu en éteins 2. Combien restera-t-il à la fin si les autres se consument ?",o:["5","3","1","2"],e:"Les deux bougies éteintes resteront ; les autres se consumeront."},
+es:{q:"Tienes 5 velas encendidas y apagas 2. ¿Cuántas quedarán al final si las demás se consumen?",o:["5","3","1","2"],e:"Las dos velas apagadas quedarán; las demás se consumirán."},
+de:{q:"Du hast 5 brennende Kerzen und löschst 2. Wie viele bleiben am Ende übrig, wenn die anderen abbrennen?",o:["5","3","1","2"],e:"Die zwei gelöschten Kerzen bleiben übrig; die anderen brennen ab."},
+tr:{q:"Yanan 5 mumun var ve 2 tanesini söndürüyorsun. Diğerleri tamamen yanarsa sonunda kaç mum kalır?",o:["5","3","1","2"],e:"Söndürdüğün iki mum kalır; diğerleri yanıp biter."}
+}
+},
+{
+id:"riddle-easy-045",c:"ألغاز وذكاء",level:"سهل",a:1,
+translations:{
+ar:{q:"إذا كان نصف العدد 18، فما العدد كاملاً؟",o:["9","36","27","18"],e:"العدد الكامل يساوي ضعف النصف: 18 × 2 = 36."},
+en:{q:"If half of a number is 18, what is the whole number?",o:["9","36","27","18"],e:"The whole number is twice the half: 18 × 2 = 36."},
+fr:{q:"Si la moitié d'un nombre est 18, quel est ce nombre ?",o:["9","36","27","18"],e:"Le nombre entier est le double de sa moitié : 18 × 2 = 36."},
+es:{q:"Si la mitad de un número es 18, ¿cuál es el número completo?",o:["9","36","27","18"],e:"El número completo es el doble de su mitad: 18 × 2 = 36."},
+de:{q:"Wenn die Hälfte einer Zahl 18 ist, wie lautet die ganze Zahl?",o:["9","36","27","18"],e:"Die ganze Zahl ist das Doppelte der Hälfte: 18 × 2 = 36."},
+tr:{q:"Bir sayının yarısı 18 ise sayının tamamı kaçtır?",o:["9","36","27","18"],e:"Sayının tamamı yarısının iki katıdır: 18 × 2 = 36."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-easy-046",c:"ألغاز وذكاء",level:"سهل",a:2,
+translations:{
+ar:{q:"معك 20 قطعة نقدية، أعطيت صديقك 7 وأخذت منه 3. كم قطعة أصبحت معك؟",o:["10","13","16","17"],e:"20 - 7 + 3 = 16 قطعة."},
+en:{q:"You have 20 coins, give 7 to a friend, and receive 3 from them. How many do you have?",o:["10","13","16","17"],e:"20 - 7 + 3 = 16 coins."},
+fr:{q:"Tu as 20 pièces, tu en donnes 7 à un ami et il t'en rend 3. Combien t'en reste-t-il ?",o:["10","13","16","17"],e:"20 - 7 + 3 = 16 pièces."},
+es:{q:"Tienes 20 monedas, das 7 a un amigo y recibes 3 de él. ¿Cuántas tienes ahora?",o:["10","13","16","17"],e:"20 - 7 + 3 = 16 monedas."},
+de:{q:"Du hast 20 Münzen, gibst einem Freund 7 und bekommst 3 von ihm zurück. Wie viele hast du jetzt?",o:["10","13","16","17"],e:"20 - 7 + 3 = 16 Münzen."},
+tr:{q:"20 madeni paran var, arkadaşına 7 tane verip ondan 3 tane alıyorsun. Kaç paran olur?",o:["10","13","16","17"],e:"20 - 7 + 3 = 16 madeni para."}
+}
+},
+{
+id:"riddle-easy-047",c:"ألغاز وذكاء",level:"سهل",a:0,
+translations:{
+ar:{q:"أي عدد إذا أضفت إليه صفرًا بقي كما هو؟",o:["أي عدد","العدد واحد فقط","الصفر فقط","الأعداد الزوجية فقط"],e:"إضافة الصفر إلى أي عدد لا تغيّر قيمته."},
+en:{q:"Which number stays the same when you add zero to it?",o:["Any number","Only one","Only zero","Only even numbers"],e:"Adding zero to any number does not change its value."},
+fr:{q:"Quel nombre reste inchangé lorsqu'on lui ajoute zéro ?",o:["N'importe quel nombre","Seulement un","Seulement zéro","Seulement les nombres pairs"],e:"Ajouter zéro à un nombre ne change pas sa valeur."},
+es:{q:"¿Qué número permanece igual cuando le sumas cero?",o:["Cualquier número","Solo el uno","Solo el cero","Solo los números pares"],e:"Sumar cero a cualquier número no cambia su valor."},
+de:{q:"Welche Zahl bleibt gleich, wenn man null zu ihr addiert?",o:["Jede Zahl","Nur die Eins","Nur die Null","Nur gerade Zahlen"],e:"Wenn man zu einer Zahl null addiert, ändert sich ihr Wert nicht."},
+tr:{q:"Hangi sayıya sıfır eklenirse değeri değişmez?",o:["Herhangi bir sayı","Yalnızca bir","Yalnızca sıfır","Yalnızca çift sayılar"],e:"Herhangi bir sayıya sıfır eklemek değerini değiştirmez."}
+}
+},
+{
+id:"riddle-easy-048",c:"ألغاز وذكاء",level:"سهل",a:3,
+translations:{
+ar:{q:"في سلة 6 برتقالات، أخذت 6 أشخاص برتقالة لكل واحد، ومع ذلك بقيت برتقالة في السلة. كيف؟",o:["كانت هناك برتقالة مخفية","أعاد أحدهم برتقالته","أخذوا برتقالتين معاً","أخذ الشخص الأخير البرتقالة مع السلة"],e:"الشخص الأخير أخذ البرتقالة وهي داخل السلة، فبقيت البرتقالة في السلة معه."},
+en:{q:"There are 6 oranges in a basket. Six people each take one, yet one orange remains in the basket. How?",o:["An orange was hidden","Someone returned an orange","Two people took one together","The last person took the orange with the basket"],e:"The last person took the orange while it was still inside the basket."},
+fr:{q:"Il y a 6 oranges dans un panier. Six personnes en prennent chacune une, mais une orange reste dans le panier. Comment ?",o:["Une orange était cachée","Quelqu'un a rendu son orange","Deux personnes en ont pris une ensemble","La dernière personne a pris l'orange avec le panier"],e:"La dernière personne a pris l'orange alors qu'elle était encore dans le panier."},
+es:{q:"Hay 6 naranjas en una cesta. Seis personas toman una cada una, pero queda una naranja en la cesta. ¿Cómo?",o:["Había una naranja escondida","Alguien devolvió una naranja","Dos personas tomaron una juntas","La última persona tomó la naranja con la cesta"],e:"La última persona tomó la naranja mientras todavía estaba dentro de la cesta."},
+de:{q:"In einem Korb liegen 6 Orangen. Sechs Personen nehmen jeweils eine, trotzdem bleibt eine Orange im Korb. Wie?",o:["Eine Orange war versteckt","Jemand legte eine zurück","Zwei Personen nahmen gemeinsam eine","Die letzte Person nahm die Orange samt Korb"],e:"Die letzte Person nahm die Orange, während sie noch im Korb lag."},
+tr:{q:"Bir sepette 6 portakal var. Altı kişi birer portakal alıyor ama sepette yine bir portakal kalıyor. Nasıl?",o:["Bir portakal gizliydi","Biri portakalını geri koydu","İki kişi birlikte bir portakal aldı","Son kişi portakalı sepetle birlikte aldı"],e:"Son kişi portakalı hâlâ sepetin içindeyken sepetle birlikte aldı."}
+}
+}
+);
+window.TahaddiBank.push(
+{
 id:"history-easy-001",c:"تاريخ وحضارات",level:"سهل",a:1,
 translations:{
 ar:{q:"ما الحضارة القديمة التي بنت الأهرامات في الجيزة؟",o:["الرومانية","المصرية القديمة","الإغريقية","الفارسية"],e:"بنى المصريون القدماء أهرامات الجيزة."},
@@ -1411,6 +1617,98 @@ fr:{q:"Quel était le nom du célèbre navire qui a coulé lors de son voyage in
 es:{q:"¿Cómo se llamaba el famoso barco que se hundió en su viaje inaugural en 1912?",o:["Titanic","Mayflower","Santa María","Beagle"],e:"El Titanic se hundió durante su viaje inaugural por el océano Atlántico en 1912."},
 de:{q:"Wie hieß das berühmte Schiff, das 1912 auf seiner Jungfernfahrt sank?",o:["Titanic","Mayflower","Santa Maria","Beagle"],e:"Die Titanic sank 1912 während ihrer Jungfernfahrt über den Atlantik."},
 tr:{q:"1912 yılında ilk yolculuğunda batan ünlü geminin adı neydi?",o:["Titanik","Mayflower","Santa Maria","Beagle"],e:"Titanik, 1912 yılında Atlantik Okyanusu'ndaki ilk yolculuğu sırasında battı."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-041",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"في أي عام سقط جدار برلين؟",o:["1961","1985","1989","1995"],e:"سقط جدار برلين عام 1989، وكان ذلك رمزاً مهماً لنهاية الحرب الباردة."},
+en:{q:"In which year did the Berlin Wall fall?",o:["1961","1985","1989","1995"],e:"The Berlin Wall fell in 1989, becoming an important symbol of the end of the Cold War."},
+fr:{q:"En quelle année le mur de Berlin est-il tombé ?",o:["1961","1985","1989","1995"],e:"Le mur de Berlin est tombé en 1989, devenant un symbole important de la fin de la guerre froide."},
+es:{q:"¿En qué año cayó el Muro de Berlín?",o:["1961","1985","1989","1995"],e:"El Muro de Berlín cayó en 1989 y se convirtió en un símbolo importante del fin de la Guerra Fría."},
+de:{q:"In welchem Jahr fiel die Berliner Mauer?",o:["1961","1985","1989","1995"],e:"Die Berliner Mauer fiel 1989 und wurde zu einem wichtigen Symbol für das Ende des Kalten Krieges."},
+tr:{q:"Berlin Duvarı hangi yılda yıkıldı?",o:["1961","1985","1989","1995"],e:"Berlin Duvarı 1989 yılında yıkıldı ve Soğuk Savaş'ın sona ermesinin önemli bir simgesi oldu."}
+}
+},
+{
+id:"history-easy-042",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"من هو المستكشف الذي وصل إلى الأمريكتين عام 1492 في رحلة برعاية إسبانيا؟",o:["فاسكو دا غاما","كريستوفر كولومبوس","ماجلان","جيمس كوك"],e:"وصل كريستوفر كولومبوس إلى جزر في منطقة الكاريبي عام 1492، وكانت القارتان مأهولتين بالسكان الأصليين قبل ذلك بآلاف السنين."},
+en:{q:"Which explorer reached the Americas in 1492 on a voyage sponsored by Spain?",o:["Vasco da Gama","Christopher Columbus","Magellan","James Cook"],e:"Christopher Columbus reached islands in the Caribbean in 1492; the Americas had been inhabited by Indigenous peoples for thousands of years."},
+fr:{q:"Quel explorateur a atteint les Amériques en 1492 lors d'un voyage financé par l'Espagne ?",o:["Vasco de Gama","Christophe Colomb","Magellan","James Cook"],e:"Christophe Colomb a atteint des îles des Caraïbes en 1492 ; les Amériques étaient habitées par des peuples autochtones depuis des milliers d'années."},
+es:{q:"¿Qué explorador llegó a América en 1492 en un viaje patrocinado por España?",o:["Vasco da Gama","Cristóbal Colón","Magallanes","James Cook"],e:"Cristóbal Colón llegó a islas del Caribe en 1492; América ya estaba habitada por pueblos indígenas desde hacía miles de años."},
+de:{q:"Welcher Entdecker erreichte 1492 auf einer von Spanien finanzierten Reise Amerika?",o:["Vasco da Gama","Christoph Kolumbus","Magellan","James Cook"],e:"Christoph Kolumbus erreichte 1492 Inseln in der Karibik; Amerika war bereits seit Tausenden von Jahren von indigenen Völkern bewohnt."},
+tr:{q:"1492 yılında İspanya'nın desteğiyle yaptığı yolculukta Amerika'ya ulaşan kâşif kimdi?",o:["Vasco da Gama","Kristof Kolomb","Macellan","James Cook"],e:"Kristof Kolomb 1492'de Karayipler'deki adalara ulaştı; Amerika kıtalarında binlerce yıldır yerli halklar yaşıyordu."}
+}
+},
+{
+id:"history-easy-043",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم الوثيقة الإنجليزية الشهيرة التي صدرت عام 1215 وحدّت من سلطة الملك؟",o:["الماغنا كارتا","إعلان الاستقلال","وثيقة الحقوق","معاهدة فرساي"],e:"صدرت الماغنا كارتا في إنجلترا عام 1215، وأصبحت من الوثائق المهمة في تاريخ القانون الدستوري."},
+en:{q:"What was the famous English document issued in 1215 that limited the king's power?",o:["Magna Carta","Declaration of Independence","Bill of Rights","Treaty of Versailles"],e:"Magna Carta was issued in England in 1215 and became an important document in constitutional history."},
+fr:{q:"Quel célèbre document anglais publié en 1215 a limité le pouvoir du roi ?",o:["La Magna Carta","La Déclaration d'indépendance","La Déclaration des droits","Le traité de Versailles"],e:"La Magna Carta fut publiée en Angleterre en 1215 et devint un document important de l'histoire constitutionnelle."},
+es:{q:"¿Qué famoso documento inglés de 1215 limitó el poder del rey?",o:["La Carta Magna","La Declaración de Independencia","La Declaración de Derechos","El Tratado de Versalles"],e:"La Carta Magna fue emitida en Inglaterra en 1215 y se convirtió en un documento importante de la historia constitucional."},
+de:{q:"Welches berühmte englische Dokument aus dem Jahr 1215 begrenzte die Macht des Königs?",o:["Magna Carta","Unabhängigkeitserklärung","Bill of Rights","Vertrag von Versailles"],e:"Die Magna Carta wurde 1215 in England ausgestellt und wurde zu einem wichtigen Dokument der Verfassungsgeschichte."},
+tr:{q:"1215 yılında yayımlanarak kralın yetkilerini sınırlayan ünlü İngiliz belgesi hangisidir?",o:["Magna Carta","Bağımsızlık Bildirgesi","Haklar Bildirgesi","Versay Antlaşması"],e:"Magna Carta 1215 yılında İngiltere'de yayımlandı ve anayasa tarihi açısından önemli bir belge oldu."}
+}
+},
+{
+id:"history-easy-044",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"أي حضارة قديمة اشتهرت ببناء مدينة قرطاج في شمال أفريقيا؟",o:["الإغريق","الرومان","الفرس","الفينيقيون"],e:"أسس مستوطنون فينيقيون من مدينة صور قرطاج في شمال أفريقيا."},
+en:{q:"Which ancient civilization was known for founding the city of Carthage in North Africa?",o:["The Greeks","The Romans","The Persians","The Phoenicians"],e:"Phoenician settlers from the city of Tyre founded Carthage in North Africa."},
+fr:{q:"Quelle civilisation antique est connue pour avoir fondé la ville de Carthage en Afrique du Nord ?",o:["Les Grecs","Les Romains","Les Perses","Les Phéniciens"],e:"Des colons phéniciens venus de Tyr ont fondé Carthage en Afrique du Nord."},
+es:{q:"¿Qué civilización antigua fundó la ciudad de Cartago en el norte de África?",o:["Los griegos","Los romanos","Los persas","Los fenicios"],e:"Colonos fenicios procedentes de Tiro fundaron Cartago en el norte de África."},
+de:{q:"Welche antike Zivilisation gründete die Stadt Karthago in Nordafrika?",o:["Die Griechen","Die Römer","Die Perser","Die Phönizier"],e:"Phönizische Siedler aus der Stadt Tyros gründeten Karthago in Nordafrika."},
+tr:{q:"Kuzey Afrika'daki Kartaca şehrini hangi eski uygarlık kurdu?",o:["Yunanlılar","Romalılar","Persler","Fenikeliler"],e:"Sur kentinden gelen Fenikeli yerleşimciler Kuzey Afrika'da Kartaca'yı kurdu."}
+}
+},
+{
+id:"history-easy-045",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم الرحالة الإيطالي الذي اشتهر برحلته إلى الصين في العصور الوسطى؟",o:["كريستوفر كولومبوس","ماركو بولو","فاسكو دا غاما","أمريغو فسبوتشي"],e:"اشتهر ماركو بولو بروايات رحلاته إلى آسيا والصين في القرن الثالث عشر."},
+en:{q:"Which Italian traveler was famous for his journey to China in the Middle Ages?",o:["Christopher Columbus","Marco Polo","Vasco da Gama","Amerigo Vespucci"],e:"Marco Polo became famous for his accounts of travels to Asia and China in the 13th century."},
+fr:{q:"Quel voyageur italien était célèbre pour son voyage en Chine au Moyen Âge ?",o:["Christophe Colomb","Marco Polo","Vasco de Gama","Amerigo Vespucci"],e:"Marco Polo est devenu célèbre grâce à ses récits de voyages en Asie et en Chine au XIIIe siècle."},
+es:{q:"¿Qué viajero italiano fue famoso por su viaje a China durante la Edad Media?",o:["Cristóbal Colón","Marco Polo","Vasco da Gama","Américo Vespucio"],e:"Marco Polo se hizo famoso por sus relatos de viajes por Asia y China en el siglo XIII."},
+de:{q:"Welcher italienische Reisende war für seine Reise nach China im Mittelalter bekannt?",o:["Christoph Kolumbus","Marco Polo","Vasco da Gama","Amerigo Vespucci"],e:"Marco Polo wurde durch seine Berichte über Reisen nach Asien und China im 13. Jahrhundert bekannt."},
+tr:{q:"Orta Çağ'da Çin'e yaptığı yolculukla tanınan İtalyan gezgin kimdi?",o:["Kristof Kolomb","Marco Polo","Vasco da Gama","Amerigo Vespucci"],e:"Marco Polo, 13. yüzyılda Asya ve Çin'e yaptığı yolculukları anlattığı eserleriyle tanındı."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-046",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"في أي عام أُعلن استقلال الولايات المتحدة الأمريكية؟",o:["1492","1770","1776","1812"],e:"أُعلن استقلال الولايات المتحدة في 4 يوليو 1776."},
+en:{q:"In which year was the independence of the United States declared?",o:["1492","1770","1776","1812"],e:"The United States declared its independence on July 4, 1776."},
+fr:{q:"En quelle année l'indépendance des États-Unis a-t-elle été déclarée ?",o:["1492","1770","1776","1812"],e:"L'indépendance des États-Unis a été déclarée le 4 juillet 1776."},
+es:{q:"¿En qué año se declaró la independencia de Estados Unidos?",o:["1492","1770","1776","1812"],e:"La independencia de Estados Unidos fue declarada el 4 de julio de 1776."},
+de:{q:"In welchem Jahr wurde die Unabhängigkeit der Vereinigten Staaten erklärt?",o:["1492","1770","1776","1812"],e:"Die Unabhängigkeit der Vereinigten Staaten wurde am 4. Juli 1776 erklärt."},
+tr:{q:"Amerika Birleşik Devletleri'nin bağımsızlığı hangi yılda ilan edildi?",o:["1492","1770","1776","1812"],e:"Amerika Birleşik Devletleri'nin bağımsızlığı 4 Temmuz 1776'da ilan edildi."}
+}
+},
+{
+id:"history-easy-047",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم الحضارة القديمة التي اشتهرت بمدينة بومبي في إيطاليا؟",o:["الحضارة الرومانية","الحضارة المصرية","الحضارة الفارسية","الحضارة الصينية"],e:"كانت بومبي مدينة رومانية قديمة دُفنت تحت الرماد البركاني بعد ثوران جبل فيزوف عام 79 ميلادية."},
+en:{q:"Which ancient civilization was associated with the city of Pompeii in Italy?",o:["Roman civilization","Egyptian civilization","Persian civilization","Chinese civilization"],e:"Pompeii was an ancient Roman city buried under volcanic ash after Mount Vesuvius erupted in 79 CE."},
+fr:{q:"Quelle civilisation antique était associée à la ville de Pompéi en Italie ?",o:["La civilisation romaine","La civilisation égyptienne","La civilisation perse","La civilisation chinoise"],e:"Pompéi était une ancienne ville romaine ensevelie sous les cendres après l'éruption du Vésuve en 79 apr. J.-C."},
+es:{q:"¿Qué antigua civilización estaba relacionada con la ciudad de Pompeya en Italia?",o:["La civilización romana","La civilización egipcia","La civilización persa","La civilización china"],e:"Pompeya era una antigua ciudad romana que quedó sepultada por cenizas volcánicas tras la erupción del Vesubio en el año 79 d. C."},
+de:{q:"Welche antike Zivilisation war mit der Stadt Pompeji in Italien verbunden?",o:["Die römische Zivilisation","Die ägyptische Zivilisation","Die persische Zivilisation","Die chinesische Zivilisation"],e:"Pompeji war eine antike römische Stadt, die nach dem Ausbruch des Vesuvs im Jahr 79 n. Chr. unter Vulkanasche begraben wurde."},
+tr:{q:"İtalya'daki Pompeii şehri hangi eski uygarlıkla ilişkiliydi?",o:["Roma uygarlığı","Mısır uygarlığı","Pers uygarlığı","Çin uygarlığı"],e:"Pompeii, MS 79 yılında Vezüv Yanardağı'nın patlamasından sonra volkanik kül altında kalan antik bir Roma şehriydi."}
+}
+},
+{
+id:"history-easy-048",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"من هو القائد الذي وحّد قبائل المغول وأسس الإمبراطورية المغولية؟",o:["قوبلاي خان","جنكيز خان","تيمورلنك","أوغداي خان"],e:"وحّد جنكيز خان القبائل المغولية وأسس الإمبراطورية المغولية في أوائل القرن الثالث عشر."},
+en:{q:"Which leader united the Mongol tribes and founded the Mongol Empire?",o:["Kublai Khan","Genghis Khan","Timur","Ögedei Khan"],e:"Genghis Khan united the Mongol tribes and founded the Mongol Empire in the early 13th century."},
+fr:{q:"Quel chef a unifié les tribus mongoles et fondé l'Empire mongol ?",o:["Kubilai Khan","Gengis Khan","Tamerlan","Ögedeï Khan"],e:"Gengis Khan a unifié les tribus mongoles et fondé l'Empire mongol au début du XIIIe siècle."},
+es:{q:"¿Qué líder unificó las tribus mongolas y fundó el Imperio mongol?",o:["Kublai Kan","Gengis Kan","Tamerlán","Ögedei Kan"],e:"Gengis Kan unificó las tribus mongolas y fundó el Imperio mongol a comienzos del siglo XIII."},
+de:{q:"Welcher Herrscher vereinte die mongolischen Stämme und gründete das Mongolische Reich?",o:["Kublai Khan","Dschingis Khan","Timur","Ögedei Khan"],e:"Dschingis Khan vereinte die mongolischen Stämme und gründete Anfang des 13. Jahrhunderts das Mongolische Reich."},
+tr:{q:"Moğol kabilelerini birleştirerek Moğol İmparatorluğu'nu kuran lider kimdi?",o:["Kubilay Han","Cengiz Han","Timur","Ögeday Han"],e:"Cengiz Han, Moğol kabilelerini birleştirerek 13. yüzyılın başlarında Moğol İmparatorluğu'nu kurdu."}
 }
 }
 );
