@@ -958,3 +958,459 @@ tr:{q:"Adını söylediğin anda ortadan kaybolan şey nedir?",o:["Işık","Sess
 }
 }
 );
+window.TahaddiBank.push(
+{
+id:"history-easy-001",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الحضارة القديمة التي بنت الأهرامات في الجيزة؟",o:["الرومانية","المصرية القديمة","الإغريقية","الفارسية"],e:"بنى المصريون القدماء أهرامات الجيزة."},
+en:{q:"Which ancient civilization built the pyramids of Giza?",o:["Roman","Ancient Egyptian","Greek","Persian"],e:"The ancient Egyptians built the pyramids of Giza."},
+fr:{q:"Quelle civilisation antique a construit les pyramides de Gizeh ?",o:["Romaine","Égyptienne antique","Grecque","Perse"],e:"Les anciens Égyptiens ont construit les pyramides de Gizeh."},
+es:{q:"¿Qué civilización antigua construyó las pirámides de Guiza?",o:["Romana","Egipcia antigua","Griega","Persa"],e:"Los antiguos egipcios construyeron las pirámides de Guiza."},
+de:{q:"Welche antike Zivilisation erbaute die Pyramiden von Gizeh?",o:["Römische","Altägyptische","Griechische","Persische"],e:"Die alten Ägypter erbauten die Pyramiden von Gizeh."},
+tr:{q:"Gize Piramitlerini hangi eski uygarlık inşa etti?",o:["Roma","Antik Mısır","Yunan","Pers"],e:"Gize Piramitlerini Eski Mısırlılar inşa etti."}
+}
+},
+{
+id:"history-easy-002",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"في أي دولة تقع مدينة بابل الأثرية؟",o:["العراق","مصر","اليونان","إيطاليا"],e:"تقع بابل الأثرية في العراق."},
+en:{q:"In which country is the ancient city of Babylon located?",o:["Iraq","Egypt","Greece","Italy"],e:"Ancient Babylon is located in Iraq."},
+fr:{q:"Dans quel pays se trouve l'ancienne ville de Babylone ?",o:["Irak","Égypte","Grèce","Italie"],e:"L'ancienne Babylone se trouve en Irak."},
+es:{q:"¿En qué país se encuentra la antigua ciudad de Babilonia?",o:["Irak","Egipto","Grecia","Italia"],e:"La antigua Babilonia se encuentra en Irak."},
+de:{q:"In welchem Land liegt die antike Stadt Babylon?",o:["Irak","Ägypten","Griechenland","Italien"],e:"Das antike Babylon liegt im Irak."},
+tr:{q:"Antik Babil şehri hangi ülkededir?",o:["Irak","Mısır","Yunanistan","İtalya"],e:"Antik Babil şehri Irak'tadır."}
+}
+},
+{
+id:"history-easy-003",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"من كان أول إمبراطور روماني؟",o:["يوليوس قيصر","نيرون","أغسطس","قسطنطين"],e:"أغسطس هو أول إمبراطور روماني."},
+en:{q:"Who was the first Roman emperor?",o:["Julius Caesar","Nero","Augustus","Constantine"],e:"Augustus was the first Roman emperor."},
+fr:{q:"Qui fut le premier empereur romain ?",o:["Jules César","Néron","Auguste","Constantin"],e:"Auguste fut le premier empereur romain."},
+es:{q:"¿Quién fue el primer emperador romano?",o:["Julio César","Nerón","Augusto","Constantino"],e:"Augusto fue el primer emperador romano."},
+de:{q:"Wer war der erste römische Kaiser?",o:["Julius Cäsar","Nero","Augustus","Konstantin"],e:"Augustus war der erste römische Kaiser."},
+tr:{q:"İlk Roma imparatoru kimdi?",o:["Jül Sezar","Neron","Augustus","Konstantin"],e:"Augustus ilk Roma imparatoruydu."}
+}
+},
+{
+id:"history-easy-004",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم الكتابة المصورة التي استخدمها المصريون القدماء؟",o:["المسمارية","الهيروغليفية","اللاتينية","السنسكريتية"],e:"استخدم المصريون القدماء الكتابة الهيروغليفية."},
+en:{q:"What is the name of the picture-based writing used by ancient Egyptians?",o:["Cuneiform","Hieroglyphics","Latin","Sanskrit"],e:"Ancient Egyptians used hieroglyphic writing."},
+fr:{q:"Comment s'appelle l'écriture en images utilisée par les anciens Égyptiens ?",o:["Cunéiforme","Hiéroglyphes","Latin","Sanskrit"],e:"Les anciens Égyptiens utilisaient les hiéroglyphes."},
+es:{q:"¿Cómo se llama la escritura con imágenes usada por los antiguos egipcios?",o:["Cuneiforme","Jeroglífica","Latina","Sánscrita"],e:"Los antiguos egipcios utilizaban la escritura jeroglífica."},
+de:{q:"Wie heißt die Bilderschrift der alten Ägypter?",o:["Keilschrift","Hieroglyphen","Latein","Sanskrit"],e:"Die alten Ägypter verwendeten Hieroglyphen."},
+tr:{q:"Eski Mısırlıların kullandığı resimli yazının adı nedir?",o:["Çivi yazısı","Hiyeroglif","Latince","Sanskritçe"],e:"Eski Mısırlılar hiyeroglif yazısını kullanıyordu."}
+}
+},
+{
+id:"history-easy-005",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"أي شعب قديم اشتهر ببناء مدينة البتراء؟",o:["الفينيقيون","الإغريق","الفرس","الأنباط"],e:"اشتهر الأنباط ببناء مدينة البتراء وتطويرها."},
+en:{q:"Which ancient people are famous for building the city of Petra?",o:["Phoenicians","Greeks","Persians","Nabataeans"],e:"The Nabataeans are famous for building and developing Petra."},
+fr:{q:"Quel peuple antique est célèbre pour avoir construit la ville de Pétra ?",o:["Phéniciens","Grecs","Perses","Nabatéens"],e:"Les Nabatéens sont célèbres pour avoir construit et développé Pétra."},
+es:{q:"¿Qué pueblo antiguo es famoso por construir la ciudad de Petra?",o:["Fenicios","Griegos","Persas","Nabateos"],e:"Los nabateos son famosos por construir y desarrollar Petra."},
+de:{q:"Welches antike Volk ist für den Bau der Stadt Petra bekannt?",o:["Phönizier","Griechen","Perser","Nabatäer"],e:"Die Nabatäer sind für den Bau und die Entwicklung Petras bekannt."},
+tr:{q:"Petra şehrini inşa etmesiyle tanınan eski halk hangisidir?",o:["Fenikeliler","Yunanlar","Persler","Nebatiler"],e:"Nebatiler Petra'yı inşa etmeleri ve geliştirmeleriyle tanınır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-006",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"أين نشأت الألعاب الأولمبية القديمة؟",o:["اليونان","مصر","روما","الصين"],e:"نشأت الألعاب الأولمبية القديمة في مدينة أولمبيا باليونان."},
+en:{q:"Where did the ancient Olympic Games originate?",o:["Greece","Egypt","Rome","China"],e:"The ancient Olympic Games began in Olympia, Greece."},
+fr:{q:"Où les Jeux olympiques antiques sont-ils nés ?",o:["Grèce","Égypte","Rome","Chine"],e:"Les Jeux olympiques antiques ont commencé à Olympie, en Grèce."},
+es:{q:"¿Dónde se originaron los antiguos Juegos Olímpicos?",o:["Grecia","Egipto","Roma","China"],e:"Los antiguos Juegos Olímpicos comenzaron en Olimpia, Grecia."},
+de:{q:"Wo entstanden die antiken Olympischen Spiele?",o:["Griechenland","Ägypten","Rom","China"],e:"Die antiken Olympischen Spiele begannen in Olympia in Griechenland."},
+tr:{q:"Antik Olimpiyat Oyunları nerede doğdu?",o:["Yunanistan","Mısır","Roma","Çin"],e:"Antik Olimpiyat Oyunları Yunanistan'ın Olimpiya kentinde başladı."}
+}
+},
+{
+id:"history-easy-007",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم المدينة الرومانية التي دمرها بركان فيزوف؟",o:["أثينا","قرطاج","بومبي","الإسكندرية"],e:"دُمرت مدينة بومبي بسبب ثوران بركان فيزوف سنة 79 ميلادية."},
+en:{q:"Which Roman city was destroyed by Mount Vesuvius?",o:["Athens","Carthage","Pompeii","Alexandria"],e:"Pompeii was destroyed by the eruption of Mount Vesuvius in 79 CE."},
+fr:{q:"Quelle ville romaine a été détruite par le Vésuve ?",o:["Athènes","Carthage","Pompéi","Alexandrie"],e:"Pompéi fut détruite par l'éruption du Vésuve en 79 après J.-C."},
+es:{q:"¿Qué ciudad romana fue destruida por el Vesubio?",o:["Atenas","Cartago","Pompeya","Alejandría"],e:"Pompeya fue destruida por la erupción del Vesubio en el año 79 d. C."},
+de:{q:"Welche römische Stadt wurde durch den Vesuv zerstört?",o:["Athen","Karthago","Pompeji","Alexandria"],e:"Pompeji wurde 79 n. Chr. durch den Ausbruch des Vesuvs zerstört."},
+tr:{q:"Vezüv Yanardağı tarafından yok edilen Roma şehri hangisidir?",o:["Atina","Kartaca","Pompeii","İskenderiye"],e:"Pompeii, MS 79 yılında Vezüv'ün patlamasıyla yok oldu."}
+}
+},
+{
+id:"history-easy-008",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"من هو القائد المقدوني الذي أسس إمبراطورية واسعة وصلت إلى مصر والهند؟",o:["يوليوس قيصر","الإسكندر الأكبر","نابليون","هانيبال"],e:"قاد الإسكندر الأكبر حملات واسعة وأسّس إمبراطورية امتدت عبر مناطق عديدة."},
+en:{q:"Which Macedonian leader built a vast empire reaching Egypt and India?",o:["Julius Caesar","Alexander the Great","Napoleon","Hannibal"],e:"Alexander the Great led major campaigns and built a vast empire."},
+fr:{q:"Quel chef macédonien a créé un vaste empire allant jusqu'à l'Égypte et l'Inde ?",o:["Jules César","Alexandre le Grand","Napoléon","Hannibal"],e:"Alexandre le Grand a mené de grandes campagnes et fondé un vaste empire."},
+es:{q:"¿Qué líder macedonio creó un gran imperio que llegó hasta Egipto y la India?",o:["Julio César","Alejandro Magno","Napoleón","Aníbal"],e:"Alejandro Magno dirigió grandes campañas y fundó un vasto imperio."},
+de:{q:"Welcher makedonische Herrscher schuf ein großes Reich bis nach Ägypten und Indien?",o:["Julius Cäsar","Alexander der Große","Napoleon","Hannibal"],e:"Alexander der Große führte große Feldzüge und gründete ein weitreichendes Reich."},
+tr:{q:"Mısır ve Hindistan'a kadar uzanan büyük bir imparatorluk kuran Makedonyalı lider kimdir?",o:["Jül Sezar","Büyük İskender","Napolyon","Hannibal"],e:"Büyük İskender geniş seferler düzenleyerek büyük bir imparatorluk kurdu."}
+}
+},
+{
+id:"history-easy-009",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"أي حضارة قديمة ارتبطت بمدينة قرطاج؟",o:["الفرعونية","السومرية","الفارسية","الفينيقية"],e:"أسس الفينيقيون قرطاج في شمال أفريقيا."},
+en:{q:"Which ancient civilization was associated with the city of Carthage?",o:["Egyptian","Sumerian","Persian","Phoenician"],e:"The Phoenicians founded Carthage in North Africa."},
+fr:{q:"Quelle civilisation antique était liée à la ville de Carthage ?",o:["Égyptienne","Sumérienne","Perse","Phénicienne"],e:"Les Phéniciens ont fondé Carthage en Afrique du Nord."},
+es:{q:"¿Qué civilización antigua estuvo vinculada a la ciudad de Cartago?",o:["Egipcia","Sumeria","Persa","Fenicia"],e:"Los fenicios fundaron Cartago en el norte de África."},
+de:{q:"Welche antike Zivilisation war mit der Stadt Karthago verbunden?",o:["Ägyptische","Sumerische","Persische","Phönizische"],e:"Die Phönizier gründeten Karthago in Nordafrika."},
+tr:{q:"Kartaca şehri hangi eski uygarlıkla ilişkilidir?",o:["Mısır","Sümer","Pers","Fenike"],e:"Fenikeliler Kuzey Afrika'da Kartaca'yı kurdu."}
+}
+},
+{
+id:"history-easy-010",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم الطريق التجاري القديم الذي ربط الصين بمناطق غرب آسيا وأوروبا؟",o:["طريق الحرير","طريق البخور","طريق التوابل","طريق الذهب"],e:"ربط طريق الحرير الصين بمناطق واسعة من آسيا وأوروبا عبر التجارة."},
+en:{q:"What ancient trade route connected China with parts of western Asia and Europe?",o:["Silk Road","Incense Route","Spice Route","Gold Route"],e:"The Silk Road connected China with wide regions of Asia and Europe through trade."},
+fr:{q:"Quelle ancienne route commerciale reliait la Chine à l'Asie occidentale et à l'Europe ?",o:["Route de la soie","Route de l'encens","Route des épices","Route de l'or"],e:"La Route de la soie reliait la Chine à de vastes régions d'Asie et d'Europe."},
+es:{q:"¿Qué antigua ruta comercial conectaba China con partes de Asia occidental y Europa?",o:["Ruta de la Seda","Ruta del Incienso","Ruta de las Especias","Ruta del Oro"],e:"La Ruta de la Seda conectaba China con amplias regiones de Asia y Europa."},
+de:{q:"Welche alte Handelsroute verband China mit Teilen Westasiens und Europas?",o:["Seidenstraße","Weihrauchstraße","Gewürzstraße","Goldstraße"],e:"Die Seidenstraße verband China durch Handel mit weiten Teilen Asiens und Europas."},
+tr:{q:"Çin'i Batı Asya ve Avrupa'nın bazı bölgelerine bağlayan eski ticaret yolu hangisidir?",o:["İpek Yolu","Tütsü Yolu","Baharat Yolu","Altın Yolu"],e:"İpek Yolu, Çin'i Asya ve Avrupa'nın geniş bölgelerine ticaret yoluyla bağladı."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-011",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم الملكة المصرية الشهيرة التي حكمت مصر في العصر البطلمي؟",o:["نفرتيتي","حتشبسوت","كليوباترا السابعة","تي"],e:"كليوباترا السابعة كانت آخر حكام الأسرة البطلمية في مصر."},
+en:{q:"What was the name of the famous Egyptian queen who ruled during the Ptolemaic era?",o:["Nefertiti","Hatshepsut","Cleopatra VII","Tiye"],e:"Cleopatra VII was the last ruler of Egypt's Ptolemaic dynasty."},
+fr:{q:"Comment s'appelait la célèbre reine qui régna sur l'Égypte à l'époque ptolémaïque ?",o:["Néfertiti","Hatchepsout","Cléopâtre VII","Tiyi"],e:"Cléopâtre VII fut la dernière souveraine de la dynastie ptolémaïque."},
+es:{q:"¿Cómo se llamaba la famosa reina que gobernó Egipto durante la época ptolemaica?",o:["Nefertiti","Hatshepsut","Cleopatra VII","Tiy"],e:"Cleopatra VII fue la última gobernante de la dinastía ptolemaica de Egipto."},
+de:{q:"Wie hieß die berühmte Königin, die Ägypten in der ptolemäischen Zeit regierte?",o:["Nofretete","Hatschepsut","Kleopatra VII.","Teje"],e:"Kleopatra VII. war die letzte Herrscherin der ptolemäischen Dynastie Ägyptens."},
+tr:{q:"Ptolemaios döneminde Mısır'ı yöneten ünlü kraliçenin adı neydi?",o:["Nefertiti","Hatşepsut","VII. Kleopatra","Tiy"],e:"VII. Kleopatra, Mısır'daki Ptolemaios Hanedanı'nın son hükümdarıydı."}
+}
+},
+{
+id:"history-easy-012",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"أي شعب قديم اشتهر بصناعة الأصباغ الأرجوانية والتجارة البحرية؟",o:["الفينيقيون","المغول","الفرس","المايا"],e:"اشتهر الفينيقيون بالتجارة البحرية وصناعة الصبغة الأرجوانية."},
+en:{q:"Which ancient people were famous for purple dye production and sea trade?",o:["Phoenicians","Mongols","Persians","Mayans"],e:"The Phoenicians were famous for maritime trade and purple dye."},
+fr:{q:"Quel peuple antique était célèbre pour la teinture pourpre et le commerce maritime ?",o:["Phéniciens","Mongols","Perses","Mayas"],e:"Les Phéniciens étaient célèbres pour le commerce maritime et la teinture pourpre."},
+es:{q:"¿Qué pueblo antiguo destacó por fabricar tinte púrpura y comerciar por mar?",o:["Fenicios","Mongoles","Persas","Mayas"],e:"Los fenicios destacaron por el comercio marítimo y el tinte púrpura."},
+de:{q:"Welches antike Volk war für Purpurfarbstoff und Seehandel bekannt?",o:["Phönizier","Mongolen","Perser","Maya"],e:"Die Phönizier waren für Seehandel und Purpurfarbstoff bekannt."},
+tr:{q:"Mor boya üretimi ve deniz ticaretiyle tanınan eski halk hangisidir?",o:["Fenikeliler","Moğollar","Persler","Mayalar"],e:"Fenikeliler deniz ticareti ve mor boyayla tanınıyordu."}
+}
+},
+{
+id:"history-easy-013",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"في أي دولة تقع مدينة ماتشو بيتشو الأثرية؟",o:["المكسيك","بيرو","البرازيل","تشيلي"],e:"تقع ماتشو بيتشو في جبال الأنديز في بيرو."},
+en:{q:"In which country is the ancient site of Machu Picchu located?",o:["Mexico","Peru","Brazil","Chile"],e:"Machu Picchu is located in the Andes Mountains of Peru."},
+fr:{q:"Dans quel pays se trouve le site antique du Machu Picchu ?",o:["Mexique","Pérou","Brésil","Chili"],e:"Le Machu Picchu se trouve dans les Andes au Pérou."},
+es:{q:"¿En qué país se encuentra el antiguo sitio de Machu Picchu?",o:["México","Perú","Brasil","Chile"],e:"Machu Picchu se encuentra en los Andes de Perú."},
+de:{q:"In welchem Land befindet sich die historische Stätte Machu Picchu?",o:["Mexiko","Peru","Brasilien","Chile"],e:"Machu Picchu liegt in den Anden Perus."},
+tr:{q:"Antik Machu Picchu alanı hangi ülkededir?",o:["Meksika","Peru","Brezilya","Şili"],e:"Machu Picchu, Peru'daki And Dağları'nda bulunur."}
+}
+},
+{
+id:"history-easy-014",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الحضارة التي بنت مدينة تشيتشن إيتزا في المكسيك؟",o:["الرومانية","المصرية","الفارسية","المايا"],e:"بنى شعب المايا مدينة تشيتشن إيتزا في شبه جزيرة يوكاتان."},
+en:{q:"Which civilization built the city of Chichen Itza in Mexico?",o:["Roman","Egyptian","Persian","Maya"],e:"The Maya built Chichen Itza on the Yucatan Peninsula."},
+fr:{q:"Quelle civilisation a construit la ville de Chichén Itzá au Mexique ?",o:["Romaine","Égyptienne","Perse","Maya"],e:"Les Mayas ont construit Chichén Itzá dans la péninsule du Yucatán."},
+es:{q:"¿Qué civilización construyó la ciudad de Chichén Itzá en México?",o:["Romana","Egipcia","Persa","Maya"],e:"Los mayas construyeron Chichén Itzá en la península de Yucatán."},
+de:{q:"Welche Zivilisation erbaute die Stadt Chichén Itzá in Mexiko?",o:["Römische","Ägyptische","Persische","Maya"],e:"Die Maya erbauten Chichén Itzá auf der Halbinsel Yucatán."},
+tr:{q:"Meksika'daki Chichen Itza şehrini hangi uygarlık inşa etti?",o:["Roma","Mısır","Pers","Maya"],e:"Chichen Itza'yı Yucatan Yarımadası'nda Mayalar inşa etti."}
+}
+},
+{
+id:"history-easy-015",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم المدينة التي كانت عاصمة الإمبراطورية البيزنطية؟",o:["القسطنطينية","روما","أثينا","أنطاكية"],e:"كانت القسطنطينية عاصمة الإمبراطورية البيزنطية."},
+en:{q:"What city was the capital of the Byzantine Empire?",o:["Constantinople","Rome","Athens","Antioch"],e:"Constantinople was the capital of the Byzantine Empire."},
+fr:{q:"Quelle ville était la capitale de l'Empire byzantin ?",o:["Constantinople","Rome","Athènes","Antioche"],e:"Constantinople était la capitale de l'Empire byzantin."},
+es:{q:"¿Qué ciudad fue la capital del Imperio bizantino?",o:["Constantinopla","Roma","Atenas","Antioquía"],e:"Constantinopla fue la capital del Imperio bizantino."},
+de:{q:"Welche Stadt war die Hauptstadt des Byzantinischen Reiches?",o:["Konstantinopel","Rom","Athen","Antiochia"],e:"Konstantinopel war die Hauptstadt des Byzantinischen Reiches."},
+tr:{q:"Bizans İmparatorluğu'nun başkenti hangi şehirdi?",o:["Konstantinopolis","Roma","Atina","Antakya"],e:"Konstantinopolis, Bizans İmparatorluğu'nun başkentiydi."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-016",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"في أي دولة تقع أهرامات الجيزة؟",o:["السودان","مصر","العراق","المغرب"],e:"تقع أهرامات الجيزة في مصر قرب مدينة القاهرة."},
+en:{q:"In which country are the Pyramids of Giza located?",o:["Sudan","Egypt","Iraq","Morocco"],e:"The Pyramids of Giza are located in Egypt, near Cairo."},
+fr:{q:"Dans quel pays se trouvent les pyramides de Gizeh ?",o:["Soudan","Égypte","Irak","Maroc"],e:"Les pyramides de Gizeh se trouvent en Égypte, près du Caire."},
+es:{q:"¿En qué país se encuentran las pirámides de Guiza?",o:["Sudán","Egipto","Irak","Marruecos"],e:"Las pirámides de Guiza se encuentran en Egipto, cerca de El Cairo."},
+de:{q:"In welchem Land befinden sich die Pyramiden von Gizeh?",o:["Sudan","Ägypten","Irak","Marokko"],e:"Die Pyramiden von Gizeh befinden sich in Ägypten, nahe Kairo."},
+tr:{q:"Gize Piramitleri hangi ülkededir?",o:["Sudan","Mısır","Irak","Fas"],e:"Gize Piramitleri, Kahire yakınlarında Mısır'dadır."}
+}
+},
+{
+id:"history-easy-017",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم المدينة القديمة التي اشتهرت بحدائقها المعلقة؟",o:["أثينا","روما","بابل","قرطاج"],e:"اشتهرت بابل في بلاد الرافدين بقصة حدائقها المعلقة."},
+en:{q:"Which ancient city was famous for its Hanging Gardens?",o:["Athens","Rome","Babylon","Carthage"],e:"Babylon in Mesopotamia is famous for the story of its Hanging Gardens."},
+fr:{q:"Quelle ville antique était célèbre pour ses jardins suspendus ?",o:["Athènes","Rome","Babylone","Carthage"],e:"Babylone, en Mésopotamie, est célèbre pour l'histoire de ses jardins suspendus."},
+es:{q:"¿Qué antigua ciudad era famosa por sus Jardines Colgantes?",o:["Atenas","Roma","Babilonia","Cartago"],e:"Babilonia, en Mesopotamia, es famosa por la historia de sus jardines colgantes."},
+de:{q:"Welche antike Stadt war für ihre Hängenden Gärten berühmt?",o:["Athen","Rom","Babylon","Karthago"],e:"Babylon in Mesopotamien ist für die Geschichte seiner Hängenden Gärten bekannt."},
+tr:{q:"Asma Bahçeleri ile ünlü antik şehir hangisidir?",o:["Atina","Roma","Babil","Kartaca"],e:"Mezopotamya'daki Babil, Asma Bahçeleri hikâyesiyle ünlüdür."}
+}
+},
+{
+id:"history-easy-018",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"من هو القائد المقدوني الذي أسس إمبراطورية واسعة في العالم القديم؟",o:["الإسكندر الأكبر","يوليوس قيصر","نيرون","حنبعل"],e:"قاد الإسكندر الأكبر حملات واسعة وأسّس إمبراطورية امتدت من اليونان إلى مناطق في آسيا."},
+en:{q:"Which Macedonian leader founded a vast empire in the ancient world?",o:["Alexander the Great","Julius Caesar","Nero","Hannibal"],e:"Alexander the Great led major campaigns and built an empire stretching from Greece into parts of Asia."},
+fr:{q:"Quel chef macédonien a fondé un vaste empire dans le monde antique ?",o:["Alexandre le Grand","Jules César","Néron","Hannibal"],e:"Alexandre le Grand mena de grandes campagnes et bâtit un empire s'étendant de la Grèce à certaines régions d'Asie."},
+es:{q:"¿Qué líder macedonio fundó un vasto imperio en el mundo antiguo?",o:["Alejandro Magno","Julio César","Nerón","Aníbal"],e:"Alejandro Magno dirigió grandes campañas y creó un imperio que se extendía desde Grecia hasta partes de Asia."},
+de:{q:"Welcher makedonische Herrscher gründete ein großes Reich in der Antike?",o:["Alexander der Große","Julius Caesar","Nero","Hannibal"],e:"Alexander der Große führte große Feldzüge und schuf ein Reich, das sich von Griechenland bis in Teile Asiens erstreckte."},
+tr:{q:"Antik dünyada geniş bir imparatorluk kuran Makedonyalı lider kimdir?",o:["Büyük İskender","Jül Sezar","Neron","Hannibal"],e:"Büyük İskender büyük seferler düzenleyerek Yunanistan'dan Asya'nın bazı bölgelerine uzanan bir imparatorluk kurdu."}
+}
+},
+{
+id:"history-easy-019",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم المدرج الروماني الشهير الموجود في روما؟",o:["البارثينون","البانثيون","برج بيزا","الكولوسيوم"],e:"الكولوسيوم مدرج روماني أثري شهير يقع في مدينة روما."},
+en:{q:"What is the name of the famous Roman amphitheatre in Rome?",o:["The Parthenon","The Pantheon","The Leaning Tower of Pisa","The Colosseum"],e:"The Colosseum is a famous ancient Roman amphitheatre located in Rome."},
+fr:{q:"Quel est le nom du célèbre amphithéâtre romain situé à Rome ?",o:["Le Parthénon","Le Panthéon","La tour de Pise","Le Colisée"],e:"Le Colisée est un célèbre amphithéâtre antique situé à Rome."},
+es:{q:"¿Cómo se llama el famoso anfiteatro romano situado en Roma?",o:["El Partenón","El Panteón","La Torre de Pisa","El Coliseo"],e:"El Coliseo es un famoso anfiteatro romano antiguo situado en Roma."},
+de:{q:"Wie heißt das berühmte römische Amphitheater in Rom?",o:["Parthenon","Pantheon","Schiefer Turm von Pisa","Kolosseum"],e:"Das Kolosseum ist ein berühmtes antikes römisches Amphitheater in Rom."},
+tr:{q:"Roma'da bulunan ünlü Roma amfitiyatrosunun adı nedir?",o:["Partenon","Pantheon","Pisa Kulesi","Kolezyum"],e:"Kolezyum, Roma'da bulunan ünlü bir antik Roma amfitiyatrosudur."}
+}
+},
+{
+id:"history-easy-020",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"أي حضارة قديمة ارتبطت بمدينة ماتشو بيتشو؟",o:["المايا","الإنكا","الرومان","الفينيقيون"],e:"بنى شعب الإنكا مدينة ماتشو بيتشو الشهيرة في جبال الأنديز في بيرو."},
+en:{q:"Which ancient civilization is associated with Machu Picchu?",o:["The Maya","The Inca","The Romans","The Phoenicians"],e:"The Inca built the famous city of Machu Picchu in the Andes of Peru."},
+fr:{q:"Quelle civilisation ancienne est associée au Machu Picchu ?",o:["Les Mayas","Les Incas","Les Romains","Les Phéniciens"],e:"Les Incas ont construit la célèbre cité de Machu Picchu dans les Andes du Pérou."},
+es:{q:"¿Qué antigua civilización está relacionada con Machu Picchu?",o:["Los mayas","Los incas","Los romanos","Los fenicios"],e:"Los incas construyeron la famosa ciudad de Machu Picchu en los Andes del Perú."},
+de:{q:"Welche antike Zivilisation ist mit Machu Picchu verbunden?",o:["Die Maya","Die Inka","Die Römer","Die Phönizier"],e:"Die Inka erbauten die berühmte Stadt Machu Picchu in den Anden Perus."},
+tr:{q:"Machu Picchu hangi eski uygarlıkla ilişkilidir?",o:["Mayalar","İnkalar","Romalılar","Fenikeliler"],e:"İnkalar, Peru'daki And Dağları'nda ünlü Machu Picchu şehrini inşa etti."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-021",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم الكتابة التي استخدمها المصريون القدماء؟",o:["المسمارية","اللاتينية","الهيروغليفية","السنسكريتية"],e:"استخدم المصريون القدماء الكتابة الهيروغليفية في النقوش والنصوص."},
+en:{q:"What writing system did the ancient Egyptians use?",o:["Cuneiform","Latin","Hieroglyphics","Sanskrit"],e:"Ancient Egyptians used hieroglyphics in inscriptions and texts."},
+fr:{q:"Quel système d'écriture les anciens Égyptiens utilisaient-ils ?",o:["Le cunéiforme","Le latin","Les hiéroglyphes","Le sanskrit"],e:"Les anciens Égyptiens utilisaient les hiéroglyphes dans leurs inscriptions et leurs textes."},
+es:{q:"¿Qué sistema de escritura utilizaban los antiguos egipcios?",o:["La escritura cuneiforme","El latín","Los jeroglíficos","El sánscrito"],e:"Los antiguos egipcios utilizaban jeroglíficos en sus inscripciones y textos."},
+de:{q:"Welches Schriftsystem verwendeten die alten Ägypter?",o:["Keilschrift","Latein","Hieroglyphen","Sanskrit"],e:"Die alten Ägypter verwendeten Hieroglyphen für Inschriften und Texte."},
+tr:{q:"Eski Mısırlılar hangi yazı sistemini kullanıyordu?",o:["Çivi yazısı","Latin alfabesi","Hiyeroglifler","Sanskritçe"],e:"Eski Mısırlılar yazıtlarda ve metinlerde hiyeroglifleri kullanıyordu."}
+}
+},
+{
+id:"history-easy-022",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"في أي بلد نشأت الألعاب الأولمبية القديمة؟",o:["اليونان","إيطاليا","مصر","الصين"],e:"نشأت الألعاب الأولمبية القديمة في مدينة أولمبيا باليونان."},
+en:{q:"In which country did the ancient Olympic Games originate?",o:["Greece","Italy","Egypt","China"],e:"The ancient Olympic Games originated in Olympia, Greece."},
+fr:{q:"Dans quel pays les Jeux olympiques antiques sont-ils nés ?",o:["Grèce","Italie","Égypte","Chine"],e:"Les Jeux olympiques antiques sont nés à Olympie, en Grèce."},
+es:{q:"¿En qué país surgieron los antiguos Juegos Olímpicos?",o:["Grecia","Italia","Egipto","China"],e:"Los antiguos Juegos Olímpicos surgieron en Olimpia, Grecia."},
+de:{q:"In welchem Land entstanden die antiken Olympischen Spiele?",o:["Griechenland","Italien","Ägypten","China"],e:"Die antiken Olympischen Spiele entstanden in Olympia in Griechenland."},
+tr:{q:"Antik Olimpiyat Oyunları hangi ülkede ortaya çıktı?",o:["Yunanistan","İtalya","Mısır","Çin"],e:"Antik Olimpiyat Oyunları, Yunanistan'daki Olympia'da ortaya çıktı."}
+}
+},
+{
+id:"history-easy-023",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم المدينة التي كانت عاصمة الإمبراطورية البيزنطية؟",o:["أثينا","الإسكندرية","دمشق","القسطنطينية"],e:"كانت القسطنطينية عاصمة الإمبراطورية البيزنطية، وهي إسطنبول حالياً."},
+en:{q:"What was the capital city of the Byzantine Empire?",o:["Athens","Alexandria","Damascus","Constantinople"],e:"Constantinople was the capital of the Byzantine Empire; it is now Istanbul."},
+fr:{q:"Quelle était la capitale de l'Empire byzantin ?",o:["Athènes","Alexandrie","Damas","Constantinople"],e:"Constantinople était la capitale de l'Empire byzantin ; elle correspond aujourd'hui à Istanbul."},
+es:{q:"¿Cuál era la capital del Imperio bizantino?",o:["Atenas","Alejandría","Damasco","Constantinopla"],e:"Constantinopla era la capital del Imperio bizantino y hoy es Estambul."},
+de:{q:"Was war die Hauptstadt des Byzantinischen Reiches?",o:["Athen","Alexandria","Damaskus","Konstantinopel"],e:"Konstantinopel war die Hauptstadt des Byzantinischen Reiches und heißt heute Istanbul."},
+tr:{q:"Bizans İmparatorluğu'nun başkenti hangi şehirdi?",o:["Atina","İskenderiye","Şam","Konstantinopolis"],e:"Konstantinopolis, Bizans İmparatorluğu'nun başkentiydi; günümüzde İstanbul'dur."}
+}
+},
+{
+id:"history-easy-024",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"أي شعب قديم اشتهر بالتجارة البحرية وصناعة الأصباغ الأرجوانية؟",o:["الفرس","الفينيقيون","المغول","الآشوريون"],e:"اشتهر الفينيقيون بالتجارة البحرية وصناعة الصبغة الأرجوانية."},
+en:{q:"Which ancient people were famous for seafaring trade and purple dye production?",o:["The Persians","The Phoenicians","The Mongols","The Assyrians"],e:"The Phoenicians were famous for maritime trade and producing purple dye."},
+fr:{q:"Quel peuple antique était célèbre pour le commerce maritime et la fabrication de la teinture pourpre ?",o:["Les Perses","Les Phéniciens","Les Mongols","Les Assyriens"],e:"Les Phéniciens étaient célèbres pour le commerce maritime et la fabrication de la teinture pourpre."},
+es:{q:"¿Qué pueblo antiguo era famoso por el comercio marítimo y la producción de tinte púrpura?",o:["Los persas","Los fenicios","Los mongoles","Los asirios"],e:"Los fenicios eran famosos por el comercio marítimo y la producción de tinte púrpura."},
+de:{q:"Welches antike Volk war für Seehandel und die Herstellung purpurfarbener Farbe bekannt?",o:["Die Perser","Die Phönizier","Die Mongolen","Die Assyrer"],e:"Die Phönizier waren für ihren Seehandel und die Herstellung purpurfarbener Farbe bekannt."},
+tr:{q:"Deniz ticareti ve mor boya üretimiyle tanınan eski halk hangisiydi?",o:["Persler","Fenikeliler","Moğollar","Asurlular"],e:"Fenikeliler deniz ticareti ve mor boya üretimiyle tanınıyordu."}
+}
+},
+{
+id:"history-easy-025",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"من هو الرحالة المغربي الشهير الذي زار مناطق واسعة من العالم في العصور الوسطى؟",o:["ابن بطوطة","ابن خلدون","الإدريسي","المسعودي"],e:"ابن بطوطة رحالة مغربي دوّن رحلاته الواسعة في كتابه المعروف بالرحلة."},
+en:{q:"Who was the famous Moroccan traveler who visited many regions of the world in the Middle Ages?",o:["Ibn Battuta","Ibn Khaldun","Al-Idrisi","Al-Masudi"],e:"Ibn Battuta was a Moroccan traveler who recorded his extensive journeys in his famous travel account."},
+fr:{q:"Quel célèbre voyageur marocain a parcouru de nombreuses régions du monde au Moyen Âge ?",o:["Ibn Battûta","Ibn Khaldoun","Al-Idrissi","Al-Masudi"],e:"Ibn Battûta était un voyageur marocain qui a raconté ses nombreux voyages dans son célèbre récit."},
+es:{q:"¿Quién fue el famoso viajero marroquí que visitó muchas regiones del mundo en la Edad Media?",o:["Ibn Battuta","Ibn Jaldún","Al-Idrisi","Al-Masudi"],e:"Ibn Battuta fue un viajero marroquí que relató sus extensos viajes en su famosa obra de viajes."},
+de:{q:"Wer war der berühmte marokkanische Reisende, der im Mittelalter viele Regionen der Welt besuchte?",o:["Ibn Battuta","Ibn Khaldun","Al-Idrisi","Al-Masudi"],e:"Ibn Battuta war ein marokkanischer Reisender, der seine weiten Reisen in seinem berühmten Reisebericht festhielt."},
+tr:{q:"Orta Çağ'da dünyanın birçok bölgesini gezen ünlü Faslı gezgin kimdi?",o:["İbn Battuta","İbn Haldun","İdrisi","Mesudi"],e:"İbn Battuta, geniş seyahatlerini ünlü seyahatnamesinde anlatan Faslı bir gezgindi."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-026",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم الحضارة القديمة التي نشأت بين نهري دجلة والفرات؟",o:["الحضارة الرومانية","الحضارة الإغريقية","حضارة بلاد الرافدين","حضارة المايا"],e:"نشأت حضارات بلاد الرافدين في المنطقة الواقعة بين نهري دجلة والفرات."},
+en:{q:"Which ancient civilization developed between the Tigris and Euphrates rivers?",o:["Roman civilization","Greek civilization","Mesopotamian civilization","Maya civilization"],e:"Mesopotamian civilizations developed in the region between the Tigris and Euphrates rivers."},
+fr:{q:"Quelle civilisation antique s'est développée entre le Tigre et l'Euphrate ?",o:["La civilisation romaine","La civilisation grecque","La civilisation mésopotamienne","La civilisation maya"],e:"Les civilisations mésopotamiennes se sont développées entre le Tigre et l'Euphrate."},
+es:{q:"¿Qué antigua civilización se desarrolló entre los ríos Tigris y Éufrates?",o:["La civilización romana","La civilización griega","La civilización mesopotámica","La civilización maya"],e:"Las civilizaciones mesopotámicas se desarrollaron entre los ríos Tigris y Éufrates."},
+de:{q:"Welche antike Zivilisation entwickelte sich zwischen Tigris und Euphrat?",o:["Die römische Zivilisation","Die griechische Zivilisation","Die mesopotamische Zivilisation","Die Maya-Zivilisation"],e:"Die mesopotamischen Zivilisationen entwickelten sich zwischen Tigris und Euphrat."},
+tr:{q:"Dicle ve Fırat nehirleri arasında hangi eski uygarlık gelişti?",o:["Roma uygarlığı","Yunan uygarlığı","Mezopotamya uygarlığı","Maya uygarlığı"],e:"Mezopotamya uygarlıkları, Dicle ve Fırat nehirleri arasındaki bölgede gelişti."}
+}
+},
+{
+id:"history-easy-027",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"أي ملكة مصرية قديمة ارتبط اسمها بمدينة الإسكندرية ويوليوس قيصر؟",o:["حتشبسوت","كليوباترا السابعة","نفرتيتي","تي"],e:"كليوباترا السابعة كانت آخر حكام مصر من الأسرة البطلمية، وارتبطت بعلاقات سياسية مع يوليوس قيصر."},
+en:{q:"Which ancient Egyptian queen was associated with Alexandria and Julius Caesar?",o:["Hatshepsut","Cleopatra VII","Nefertiti","Tiye"],e:"Cleopatra VII was the last ruler of Egypt's Ptolemaic dynasty and had political ties with Julius Caesar."},
+fr:{q:"Quelle reine de l'Égypte antique était liée à Alexandrie et à Jules César ?",o:["Hatchepsout","Cléopâtre VII","Néfertiti","Tiyi"],e:"Cléopâtre VII fut la dernière souveraine de la dynastie ptolémaïque d'Égypte et entretint des liens politiques avec Jules César."},
+es:{q:"¿Qué reina del antiguo Egipto estuvo relacionada con Alejandría y Julio César?",o:["Hatshepsut","Cleopatra VII","Nefertiti","Tiy"],e:"Cleopatra VII fue la última gobernante de la dinastía ptolemaica de Egipto y tuvo vínculos políticos con Julio César."},
+de:{q:"Welche altägyptische Königin war mit Alexandria und Julius Caesar verbunden?",o:["Hatschepsut","Kleopatra VII.","Nofretete","Teje"],e:"Kleopatra VII. war die letzte Herrscherin der ptolemäischen Dynastie Ägyptens und hatte politische Beziehungen zu Julius Caesar."},
+tr:{q:"İskenderiye ve Jül Sezar ile ilişkilendirilen eski Mısır kraliçesi kimdi?",o:["Hatşepsut","VII. Kleopatra","Nefertiti","Tiye"],e:"VII. Kleopatra, Mısır'daki Ptolemaios Hanedanı'nın son hükümdarıydı ve Jül Sezar ile siyasi ilişkiler kurdu."}
+}
+},
+{
+id:"history-easy-028",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم الطريق التجاري القديم الذي ربط الصين بمناطق في آسيا وأوروبا؟",o:["طريق التوابل فقط","طريق الملوك","طريق الفضة","طريق الحرير"],e:"كان طريق الحرير شبكة من طرق التجارة ربطت الصين بآسيا الوسطى ومناطق البحر المتوسط."},
+en:{q:"What was the name of the ancient trade network connecting China with parts of Asia and Europe?",o:["The Spice Road only","The Royal Road","The Silver Road","The Silk Road"],e:"The Silk Road was a network of trade routes connecting China with Central Asia and Mediterranean regions."},
+fr:{q:"Comment s'appelait l'ancien réseau commercial reliant la Chine à des régions d'Asie et d'Europe ?",o:["La route des épices uniquement","La route royale","La route de l'argent","La route de la soie"],e:"La route de la soie était un réseau commercial reliant la Chine à l'Asie centrale et aux régions méditerranéennes."},
+es:{q:"¿Cómo se llamaba la antigua red comercial que conectaba China con regiones de Asia y Europa?",o:["Solo la Ruta de las Especias","La Ruta Real","La Ruta de la Plata","La Ruta de la Seda"],e:"La Ruta de la Seda era una red comercial que conectaba China con Asia Central y regiones del Mediterráneo."},
+de:{q:"Wie hieß das alte Handelsnetz, das China mit Teilen Asiens und Europas verband?",o:["Nur die Gewürzstraße","Die Königsstraße","Die Silberstraße","Die Seidenstraße"],e:"Die Seidenstraße war ein Handelsnetz, das China mit Zentralasien und Mittelmeerregionen verband."},
+tr:{q:"Çin'i Asya ve Avrupa'nın bazı bölgelerine bağlayan eski ticaret ağına ne ad verilirdi?",o:["Yalnızca Baharat Yolu","Kraliyet Yolu","Gümüş Yolu","İpek Yolu"],e:"İpek Yolu, Çin'i Orta Asya ve Akdeniz bölgelerine bağlayan ticaret yolları ağıydı."}
+}
+},
+{
+id:"history-easy-029",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"في أي مدينة إيطالية يقع برج بيزا المائل؟",o:["بيزا","روما","فلورنسا","ميلانو"],e:"يقع برج بيزا المائل في مدينة بيزا الإيطالية."},
+en:{q:"In which Italian city is the Leaning Tower of Pisa located?",o:["Pisa","Rome","Florence","Milan"],e:"The Leaning Tower of Pisa is located in the Italian city of Pisa."},
+fr:{q:"Dans quelle ville italienne se trouve la tour penchée de Pise ?",o:["Pise","Rome","Florence","Milan"],e:"La tour penchée se trouve dans la ville italienne de Pise."},
+es:{q:"¿En qué ciudad italiana se encuentra la Torre Inclinada de Pisa?",o:["Pisa","Roma","Florencia","Milán"],e:"La Torre Inclinada se encuentra en la ciudad italiana de Pisa."},
+de:{q:"In welcher italienischen Stadt steht der Schiefe Turm von Pisa?",o:["Pisa","Rom","Florenz","Mailand"],e:"Der Schiefe Turm steht in der italienischen Stadt Pisa."},
+tr:{q:"Eğik Pisa Kulesi İtalya'nın hangi şehrindedir?",o:["Pisa","Roma","Floransa","Milano"],e:"Eğik Pisa Kulesi, İtalya'nın Pisa şehrindedir."}
+}
+},
+{
+id:"history-easy-030",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم الحضارة التي بنت مدينة تشيتشن إيتزا في المكسيك؟",o:["الإنكا","الأزتك","المايا","الفينيقيون"],e:"بنى شعب المايا مدينة تشيتشن إيتزا، وهي من أشهر مواقع حضارتهم في شبه جزيرة يوكاتان."},
+en:{q:"Which civilization built the city of Chichen Itza in Mexico?",o:["The Inca","The Aztec","The Maya","The Phoenicians"],e:"The Maya built Chichen Itza, one of their best-known sites on the Yucatán Peninsula."},
+fr:{q:"Quelle civilisation a construit la ville de Chichén Itzá au Mexique ?",o:["Les Incas","Les Aztèques","Les Mayas","Les Phéniciens"],e:"Les Mayas ont construit Chichén Itzá, l'un de leurs sites les plus connus dans la péninsule du Yucatán."},
+es:{q:"¿Qué civilización construyó la ciudad de Chichén Itzá en México?",o:["Los incas","Los aztecas","Los mayas","Los fenicios"],e:"Los mayas construyeron Chichén Itzá, uno de sus sitios más conocidos en la península de Yucatán."},
+de:{q:"Welche Zivilisation errichtete die Stadt Chichén Itzá in Mexiko?",o:["Die Inka","Die Azteken","Die Maya","Die Phönizier"],e:"Die Maya errichteten Chichén Itzá, eine ihrer bekanntesten Stätten auf der Halbinsel Yucatán."},
+tr:{q:"Meksika'daki Chichen Itza şehrini hangi uygarlık inşa etti?",o:["İnkalar","Aztekler","Mayalar","Fenikeliler"],e:"Mayalar, Yucatán Yarımadası'ndaki en ünlü merkezlerinden biri olan Chichen Itza'yı inşa etti."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-031",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"من هو العالم المسلم الذي اشتهر بتأسيس علم الجبر؟",o:["ابن سينا","الخوارزمي","ابن الهيثم","الرازي"],e:"اشتهر محمد بن موسى الخوارزمي بكتابه في الجبر، وكان له أثر كبير في تطور الرياضيات."},
+en:{q:"Which Muslim scholar is famous for founding algebra?",o:["Ibn Sina","Al-Khwarizmi","Ibn al-Haytham","Al-Razi"],e:"Muhammad ibn Musa al-Khwarizmi was famous for his work on algebra and greatly influenced mathematics."},
+fr:{q:"Quel savant musulman est célèbre pour avoir fondé l'algèbre ?",o:["Avicenne","Al-Khwarizmi","Ibn al-Haytham","Al-Razi"],e:"Muhammad ibn Musa al-Khwarizmi est célèbre pour ses travaux sur l'algèbre et son influence sur les mathématiques."},
+es:{q:"¿Qué erudito musulmán es famoso por sentar las bases del álgebra?",o:["Avicena","Al-Juarismi","Ibn al-Haytham","Al-Razi"],e:"Muhammad ibn Musa al-Juarismi destacó por sus trabajos sobre el álgebra y su influencia en las matemáticas."},
+de:{q:"Welcher muslimische Gelehrte ist für seine Beiträge zur Algebra bekannt?",o:["Ibn Sina","Al-Chwarizmi","Ibn al-Haitham","Al-Razi"],e:"Muhammad ibn Musa al-Chwarizmi wurde durch seine Arbeiten zur Algebra bekannt und beeinflusste die Mathematik nachhaltig."},
+tr:{q:"Cebirin gelişimine katkılarıyla tanınan Müslüman bilgin kimdir?",o:["İbn Sina","Harezmi","İbnü'l-Heysem","Razi"],e:"Muhammed bin Musa el-Harezmi, cebir alanındaki çalışmalarıyla tanınır ve matematiği önemli ölçüde etkilemiştir."}
+}
+},
+{
+id:"history-easy-032",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم المعركة التي هزم فيها المسلمون جيشاً بيزنطياً عام 636 ميلادية؟",o:["معركة حطين","معركة اليرموك","معركة القادسية","معركة بدر"],e:"وقعت معركة اليرموك عام 636 ميلادية، وكانت من المعارك الحاسمة بين المسلمين والبيزنطيين."},
+en:{q:"Which battle saw Muslim forces defeat a Byzantine army in 636 CE?",o:["Battle of Hattin","Battle of Yarmouk","Battle of al-Qadisiyyah","Battle of Badr"],e:"The Battle of Yarmouk took place in 636 CE and was a decisive battle between Muslim and Byzantine forces."},
+fr:{q:"Quelle bataille a vu les forces musulmanes vaincre une armée byzantine en 636 ?",o:["Bataille de Hattin","Bataille du Yarmouk","Bataille d'al-Qadisiyya","Bataille de Badr"],e:"La bataille du Yarmouk eut lieu en 636 et fut décisive entre les forces musulmanes et byzantines."},
+es:{q:"¿En qué batalla derrotaron las fuerzas musulmanas a un ejército bizantino en el año 636?",o:["Batalla de Hattin","Batalla de Yarmuk","Batalla de al-Qadisiyya","Batalla de Badr"],e:"La batalla de Yarmuk tuvo lugar en el año 636 y fue decisiva entre las fuerzas musulmanas y bizantinas."},
+de:{q:"In welcher Schlacht besiegten muslimische Truppen im Jahr 636 ein byzantinisches Heer?",o:["Schlacht bei Hattin","Schlacht am Jarmuk","Schlacht von al-Qadisiyya","Schlacht von Badr"],e:"Die Schlacht am Jarmuk fand 636 statt und war eine entscheidende Auseinandersetzung zwischen muslimischen und byzantinischen Truppen."},
+tr:{q:"Müslüman orduları 636 yılında Bizans ordusunu hangi savaşta yendi?",o:["Hıttin Savaşı","Yermük Savaşı","Kadisiye Savaşı","Bedir Savaşı"],e:"Yermük Savaşı 636 yılında gerçekleşti ve Müslümanlarla Bizans kuvvetleri arasındaki belirleyici savaşlardan biriydi."}
+}
+},
+{
+id:"history-easy-033",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم المدينة التي كانت مركزاً مهماً للحضارة الأندلسية في إسبانيا؟",o:["قرطبة","باريس","لندن","أوسلو"],e:"كانت قرطبة مركزاً علمياً وثقافياً مهماً في الأندلس خلال العصور الوسطى."},
+en:{q:"Which city was an important center of Andalusian civilization in Spain?",o:["Córdoba","Paris","London","Oslo"],e:"Córdoba was an important intellectual and cultural center in medieval al-Andalus."},
+fr:{q:"Quelle ville était un centre important de la civilisation andalouse en Espagne ?",o:["Cordoue","Paris","Londres","Oslo"],e:"Cordoue était un important centre intellectuel et culturel d'al-Andalus au Moyen Âge."},
+es:{q:"¿Qué ciudad fue un importante centro de la civilización andalusí en España?",o:["Córdoba","París","Londres","Oslo"],e:"Córdoba fue un importante centro intelectual y cultural de al-Ándalus durante la Edad Media."},
+de:{q:"Welche Stadt war ein bedeutendes Zentrum der andalusischen Zivilisation in Spanien?",o:["Córdoba","Paris","London","Oslo"],e:"Córdoba war im mittelalterlichen al-Andalus ein bedeutendes geistiges und kulturelles Zentrum."},
+tr:{q:"İspanya'daki Endülüs uygarlığının önemli merkezlerinden biri hangi şehirdi?",o:["Kurtuba","Paris","Londra","Oslo"],e:"Kurtuba, Orta Çağ'da Endülüs'ün önemli bilim ve kültür merkezlerinden biriydi."}
+}
+},
+{
+id:"history-easy-034",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"أي حضارة قديمة استخدمت التقويم المعروف باسم تقويم المايا؟",o:["الرومانية","الفارسية","المايا","المصرية"],e:"طوّر شعب المايا أنظمة تقويمية متعددة لتنظيم الزمن والاحتفالات."},
+en:{q:"Which ancient civilization used the calendar system known as the Maya calendar?",o:["Roman","Persian","Maya","Egyptian"],e:"The Maya developed several calendar systems to organize time and ceremonies."},
+fr:{q:"Quelle civilisation antique utilisait le système appelé calendrier maya ?",o:["Romaine","Perse","Maya","Égyptienne"],e:"Les Mayas ont développé plusieurs systèmes calendaires pour organiser le temps et les cérémonies."},
+es:{q:"¿Qué antigua civilización utilizó el sistema conocido como calendario maya?",o:["Romana","Persa","Maya","Egipcia"],e:"Los mayas desarrollaron varios sistemas calendáricos para organizar el tiempo y las ceremonias."},
+de:{q:"Welche antike Zivilisation verwendete das als Maya-Kalender bekannte Kalendersystem?",o:["Römische","Persische","Maya","Ägyptische"],e:"Die Maya entwickelten mehrere Kalendersysteme zur Einteilung der Zeit und ihrer Zeremonien."},
+tr:{q:"Maya takvimi olarak bilinen takvim sistemini hangi eski uygarlık kullandı?",o:["Roma","Pers","Maya","Mısır"],e:"Mayalar zamanı ve törenleri düzenlemek için birden fazla takvim sistemi geliştirdi."}
+}
+},
+{
+id:"history-easy-035",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم القائد القرطاجي الذي عبر جبال الألب لمهاجمة روما؟",o:["يوليوس قيصر","حنبعل","الإسكندر الأكبر","سكيبيو"],e:"قاد حنبعل جيش قرطاج عبر جبال الألب خلال الحرب البونيقية الثانية."},
+en:{q:"Which Carthaginian commander crossed the Alps to attack Rome?",o:["Julius Caesar","Hannibal","Alexander the Great","Scipio"],e:"Hannibal led the Carthaginian army across the Alps during the Second Punic War."},
+fr:{q:"Quel commandant carthaginois a traversé les Alpes pour attaquer Rome ?",o:["Jules César","Hannibal","Alexandre le Grand","Scipion"],e:"Hannibal a conduit l'armée carthaginoise à travers les Alpes pendant la deuxième guerre punique."},
+es:{q:"¿Qué comandante cartaginés cruzó los Alpes para atacar Roma?",o:["Julio César","Aníbal","Alejandro Magno","Escipión"],e:"Aníbal condujo al ejército cartaginés a través de los Alpes durante la segunda guerra púnica."},
+de:{q:"Welcher karthagische Feldherr überquerte die Alpen, um Rom anzugreifen?",o:["Julius Caesar","Hannibal","Alexander der Große","Scipio"],e:"Hannibal führte das karthagische Heer während des Zweiten Punischen Krieges über die Alpen."},
+tr:{q:"Roma'ya saldırmak için Alpleri aşan Kartacalı komutan kimdi?",o:["Jül Sezar","Hannibal","Büyük İskender","Scipio"],e:"Hannibal, İkinci Pön Savaşı sırasında Kartaca ordusunu Alpler üzerinden geçirdi."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-easy-036",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"من هو أول إمبراطور روماني؟",o:["أغسطس","نيرون","يوليوس قيصر","قسطنطين"],e:"أصبح أغسطس أول إمبراطور روماني عام 27 قبل الميلاد."},
+en:{q:"Who was the first Roman emperor?",o:["Augustus","Nero","Julius Caesar","Constantine"],e:"Augustus became the first Roman emperor in 27 BCE."},
+fr:{q:"Qui fut le premier empereur romain ?",o:["Auguste","Néron","Jules César","Constantin"],e:"Auguste devint le premier empereur romain en 27 av. J.-C."},
+es:{q:"¿Quién fue el primer emperador romano?",o:["Augusto","Nerón","Julio César","Constantino"],e:"Augusto se convirtió en el primer emperador romano en el año 27 a. C."},
+de:{q:"Wer war der erste römische Kaiser?",o:["Augustus","Nero","Julius Caesar","Konstantin"],e:"Augustus wurde im Jahr 27 v. Chr. der erste römische Kaiser."},
+tr:{q:"İlk Roma imparatoru kimdi?",o:["Augustus","Neron","Jül Sezar","Konstantin"],e:"Augustus, MÖ 27 yılında ilk Roma imparatoru oldu."}
+}
+},
+{
+id:"history-easy-037",c:"تاريخ وحضارات",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم المدينة الأردنية الأثرية المنحوتة في الصخور الوردية؟",o:["جرش","عمّان","البتراء","العقبة"],e:"البتراء مدينة أثرية نبطية تشتهر بمبانيها المنحوتة في الصخور الوردية."},
+en:{q:"What is the name of the ancient Jordanian city carved into pink rock?",o:["Jerash","Amman","Petra","Aqaba"],e:"Petra is an ancient Nabataean city famous for buildings carved into pink rock."},
+fr:{q:"Quel est le nom de l'ancienne ville jordanienne sculptée dans la roche rose ?",o:["Jérash","Amman","Pétra","Aqaba"],e:"Pétra est une ancienne ville nabatéenne célèbre pour ses monuments taillés dans la roche rose."},
+es:{q:"¿Cómo se llama la antigua ciudad jordana excavada en roca rosada?",o:["Jerash","Amán","Petra","Áqaba"],e:"Petra es una antigua ciudad nabatea famosa por sus edificios tallados en roca rosada."},
+de:{q:"Wie heißt die antike jordanische Stadt, die in rosafarbenen Fels gehauen wurde?",o:["Jerash","Amman","Petra","Aqaba"],e:"Petra ist eine antike Nabatäerstadt, die für ihre in rosafarbenen Fels gehauenen Bauwerke bekannt ist."},
+tr:{q:"Pembe kayalara oyulmuş antik Ürdün şehrinin adı nedir?",o:["Jerash","Amman","Petra","Akabe"],e:"Petra, pembe kayalara oyulmuş yapılarıyla ünlü antik bir Nebati şehridir."}
+}
+},
+{
+id:"history-easy-038",c:"تاريخ وحضارات",level:"سهل",a:1,
+translations:{
+ar:{q:"أي حضارة بنت مدينة تيوتيهواكان القديمة في المكسيك؟",o:["الإنكا","حضارة تيوتيهواكان","الرومان","الفينيقيون"],e:"ازدهرت مدينة تيوتيهواكان في المكسيك قبل ازدهار إمبراطورية الأزتك، ولا يُعرف على وجه اليقين اسم الشعب الذي أسسها."},
+en:{q:"Which civilization built the ancient city of Teotihuacan in Mexico?",o:["The Inca","The Teotihuacan civilization","The Romans","The Phoenicians"],e:"Teotihuacan flourished in Mexico before the Aztec Empire; the identity of its founders is not known with certainty."},
+fr:{q:"Quelle civilisation a construit l'ancienne ville de Teotihuacan au Mexique ?",o:["Les Incas","La civilisation de Teotihuacan","Les Romains","Les Phéniciens"],e:"Teotihuacan a prospéré au Mexique avant l'Empire aztèque ; l'identité de ses fondateurs reste incertaine."},
+es:{q:"¿Qué civilización construyó la antigua ciudad de Teotihuacán en México?",o:["Los incas","La civilización de Teotihuacán","Los romanos","Los fenicios"],e:"Teotihuacán floreció en México antes del Imperio azteca; no se conoce con certeza la identidad de sus fundadores."},
+de:{q:"Welche Zivilisation errichtete die antike Stadt Teotihuacan in Mexiko?",o:["Die Inka","Die Zivilisation von Teotihuacan","Die Römer","Die Phönizier"],e:"Teotihuacan blühte in Mexiko vor dem Aztekenreich auf; die Identität seiner Gründer ist nicht sicher bekannt."},
+tr:{q:"Meksika'daki antik Teotihuacan şehrini hangi uygarlık kurdu?",o:["İnkalar","Teotihuacan uygarlığı","Romalılar","Fenikeliler"],e:"Teotihuacan, Aztek İmparatorluğu'ndan önce Meksika'da gelişti; kurucularının kimliği kesin olarak bilinmiyor."}
+}
+},
+{
+id:"history-easy-039",c:"تاريخ وحضارات",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم المعاهدة التي أنهت الحرب العالمية الأولى رسمياً مع ألمانيا؟",o:["معاهدة باريس","معاهدة روما","معاهدة لوزان","معاهدة فرساي"],e:"وُقعت معاهدة فرساي عام 1919 بين ألمانيا ودول الحلفاء."},
+en:{q:"What was the name of the treaty that formally ended World War I with Germany?",o:["Treaty of Paris","Treaty of Rome","Treaty of Lausanne","Treaty of Versailles"],e:"The Treaty of Versailles was signed in 1919 between Germany and the Allied Powers."},
+fr:{q:"Quel traité a officiellement mis fin à la Première Guerre mondiale avec l'Allemagne ?",o:["Traité de Paris","Traité de Rome","Traité de Lausanne","Traité de Versailles"],e:"Le traité de Versailles a été signé en 1919 entre l'Allemagne et les puissances alliées."},
+es:{q:"¿Cómo se llamó el tratado que puso fin oficialmente a la Primera Guerra Mundial con Alemania?",o:["Tratado de París","Tratado de Roma","Tratado de Lausana","Tratado de Versalles"],e:"El Tratado de Versalles fue firmado en 1919 entre Alemania y las potencias aliadas."},
+de:{q:"Wie hieß der Vertrag, der den Ersten Weltkrieg mit Deutschland offiziell beendete?",o:["Vertrag von Paris","Vertrag von Rom","Vertrag von Lausanne","Vertrag von Versailles"],e:"Der Vertrag von Versailles wurde 1919 zwischen Deutschland und den alliierten Mächten unterzeichnet."},
+tr:{q:"Almanya ile Birinci Dünya Savaşı'nı resmen sona erdiren antlaşmanın adı neydi?",o:["Paris Antlaşması","Roma Antlaşması","Lozan Antlaşması","Versay Antlaşması"],e:"Versay Antlaşması, 1919 yılında Almanya ile Müttefik Devletler arasında imzalandı."}
+}
+},
+{
+id:"history-easy-040",c:"تاريخ وحضارات",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم السفينة الشهيرة التي غرقت في رحلتها الأولى عام 1912؟",o:["تايتانيك","ماي فلاور","سانتا ماريا","بيغل"],e:"غرقت سفينة تايتانيك خلال رحلتها الأولى عبر المحيط الأطلسي عام 1912."},
+en:{q:"What was the name of the famous ship that sank on its maiden voyage in 1912?",o:["Titanic","Mayflower","Santa Maria","Beagle"],e:"The Titanic sank during its maiden voyage across the Atlantic Ocean in 1912."},
+fr:{q:"Quel était le nom du célèbre navire qui a coulé lors de son voyage inaugural en 1912 ?",o:["Titanic","Mayflower","Santa Maria","Beagle"],e:"Le Titanic a coulé lors de son voyage inaugural à travers l'océan Atlantique en 1912."},
+es:{q:"¿Cómo se llamaba el famoso barco que se hundió en su viaje inaugural en 1912?",o:["Titanic","Mayflower","Santa María","Beagle"],e:"El Titanic se hundió durante su viaje inaugural por el océano Atlántico en 1912."},
+de:{q:"Wie hieß das berühmte Schiff, das 1912 auf seiner Jungfernfahrt sank?",o:["Titanic","Mayflower","Santa Maria","Beagle"],e:"Die Titanic sank 1912 während ihrer Jungfernfahrt über den Atlantik."},
+tr:{q:"1912 yılında ilk yolculuğunda batan ünlü geminin adı neydi?",o:["Titanik","Mayflower","Santa Maria","Beagle"],e:"Titanik, 1912 yılında Atlantik Okyanusu'ndaki ilk yolculuğu sırasında battı."}
+}
+}
+);
