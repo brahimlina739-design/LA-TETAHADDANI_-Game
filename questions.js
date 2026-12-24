@@ -2830,3 +2830,573 @@ tr:{q:"Katar'ın başkenti neresidir?",o:["Manama","Doha","Maskat","Abu Dabi"],e
 }
 }
 );
+window.TahaddiBank.push(
+{
+id:"general-medium-001",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما المنظمة الدولية المسؤولة عن تنسيق الصحة العامة عالمياً؟",o:["اليونسكو","منظمة التجارة العالمية","منظمة الصحة العالمية","اليونيسف"],e:"منظمة الصحة العالمية تعمل على تنسيق الجهود الصحية الدولية."},
+en:{q:"Which international organization coordinates global public health?",o:["UNESCO","World Trade Organization","World Health Organization","UNICEF"],e:"The World Health Organization coordinates international public health efforts."},
+fr:{q:"Quelle organisation internationale coordonne la santé publique mondiale ?",o:["UNESCO","Organisation mondiale du commerce","Organisation mondiale de la santé","UNICEF"],e:"L'Organisation mondiale de la santé coordonne les efforts sanitaires internationaux."},
+es:{q:"¿Qué organización internacional coordina la salud pública mundial?",o:["UNESCO","Organización Mundial del Comercio","Organización Mundial de la Salud","UNICEF"],e:"La Organización Mundial de la Salud coordina los esfuerzos sanitarios internacionales."},
+de:{q:"Welche internationale Organisation koordiniert die globale öffentliche Gesundheit?",o:["UNESCO","Welthandelsorganisation","Weltgesundheitsorganisation","UNICEF"],e:"Die Weltgesundheitsorganisation koordiniert internationale Gesundheitsbemühungen."},
+tr:{q:"Küresel halk sağlığını koordine eden uluslararası kuruluş hangisidir?",o:["UNESCO","Dünya Ticaret Örgütü","Dünya Sağlık Örgütü","UNICEF"],e:"Dünya Sağlık Örgütü uluslararası sağlık çalışmalarını koordine eder."}
+}
+},
+{
+id:"general-medium-002",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما العملة الرسمية في سويسرا؟",o:["اليورو","الفرنك السويسري","الدولار","الجنيه الإسترليني"],e:"الفرنك السويسري هو العملة الرسمية في سويسرا."},
+en:{q:"What is the official currency of Switzerland?",o:["Euro","Swiss franc","US dollar","Pound sterling"],e:"The Swiss franc is the official currency of Switzerland."},
+fr:{q:"Quelle est la monnaie officielle de la Suisse ?",o:["Euro","Franc suisse","Dollar américain","Livre sterling"],e:"Le franc suisse est la monnaie officielle de la Suisse."},
+es:{q:"¿Cuál es la moneda oficial de Suiza?",o:["Euro","Franco suizo","Dólar estadounidense","Libra esterlina"],e:"El franco suizo es la moneda oficial de Suiza."},
+de:{q:"Was ist die offizielle Währung der Schweiz?",o:["Euro","Schweizer Franken","US-Dollar","Pfund Sterling"],e:"Der Schweizer Franken ist die offizielle Währung der Schweiz."},
+tr:{q:"İsviçre'nin resmi para birimi nedir?",o:["Euro","İsviçre frangı","ABD doları","İngiliz sterlini"],e:"İsviçre frangı, İsviçre'nin resmi para birimidir."}
+}
+},
+{
+id:"general-medium-003",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"من مؤلف رواية البؤساء؟",o:["فيكتور هوغو","تشارلز ديكنز","ليو تولستوي","فيودور دوستويفسكي"],e:"كتب الأديب الفرنسي فيكتور هوغو رواية البؤساء."},
+en:{q:"Who wrote the novel Les Misérables?",o:["Victor Hugo","Charles Dickens","Leo Tolstoy","Fyodor Dostoevsky"],e:"The French writer Victor Hugo wrote Les Misérables."},
+fr:{q:"Qui a écrit le roman Les Misérables ?",o:["Victor Hugo","Charles Dickens","Léon Tolstoï","Fiodor Dostoïevski"],e:"L'écrivain français Victor Hugo a écrit Les Misérables."},
+es:{q:"¿Quién escribió la novela Los miserables?",o:["Victor Hugo","Charles Dickens","León Tolstói","Fiódor Dostoyevski"],e:"El escritor francés Victor Hugo escribió Los miserables."},
+de:{q:"Wer schrieb den Roman Les Misérables?",o:["Victor Hugo","Charles Dickens","Leo Tolstoi","Fjodor Dostojewski"],e:"Der französische Schriftsteller Victor Hugo schrieb Les Misérables."},
+tr:{q:"Sefiller romanını kim yazmıştır?",o:["Victor Hugo","Charles Dickens","Lev Tolstoy","Fyodor Dostoyevski"],e:"Sefiller romanını Fransız yazar Victor Hugo yazmıştır."}
+}
+},
+{
+id:"general-medium-004",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما اسم العلم الذي يدرس الزلازل؟",o:["علم الفلك","علم الأحياء","علم المناخ","علم الزلازل"],e:"علم الزلازل يدرس الهزات الأرضية وأسبابها وآثارها."},
+en:{q:"What is the science that studies earthquakes called?",o:["Astronomy","Biology","Climatology","Seismology"],e:"Seismology studies earthquakes, their causes, and their effects."},
+fr:{q:"Comment s'appelle la science qui étudie les tremblements de terre ?",o:["Astronomie","Biologie","Climatologie","Sismologie"],e:"La sismologie étudie les tremblements de terre, leurs causes et leurs effets."},
+es:{q:"¿Cómo se llama la ciencia que estudia los terremotos?",o:["Astronomía","Biología","Climatología","Sismología"],e:"La sismología estudia los terremotos, sus causas y sus efectos."},
+de:{q:"Wie heißt die Wissenschaft, die Erdbeben untersucht?",o:["Astronomie","Biologie","Klimatologie","Seismologie"],e:"Die Seismologie untersucht Erdbeben, ihre Ursachen und Auswirkungen."},
+tr:{q:"Depremleri inceleyen bilim dalına ne ad verilir?",o:["Astronomi","Biyoloji","Klimatoloji","Sismoloji"],e:"Sismoloji depremleri, nedenlerini ve etkilerini inceler."}
+}
+},
+{
+id:"general-medium-005",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"في أي عام تأسست الأمم المتحدة؟",o:["1940","1943","1945","1950"],e:"تأسست الأمم المتحدة عام 1945 بعد الحرب العالمية الثانية."},
+en:{q:"In which year was the United Nations founded?",o:["1940","1943","1945","1950"],e:"The United Nations was founded in 1945 after World War II."},
+fr:{q:"En quelle année l'Organisation des Nations unies a-t-elle été fondée ?",o:["1940","1943","1945","1950"],e:"L'ONU a été fondée en 1945 après la Seconde Guerre mondiale."},
+es:{q:"¿En qué año se fundó la Organización de las Naciones Unidas?",o:["1940","1943","1945","1950"],e:"La ONU fue fundada en 1945 después de la Segunda Guerra Mundial."},
+de:{q:"In welchem Jahr wurden die Vereinten Nationen gegründet?",o:["1940","1943","1945","1950"],e:"Die Vereinten Nationen wurden 1945 nach dem Zweiten Weltkrieg gegründet."},
+tr:{q:"Birleşmiş Milletler hangi yılda kurulmuştur?",o:["1940","1943","1945","1950"],e:"Birleşmiş Milletler, İkinci Dünya Savaşı'ndan sonra 1945 yılında kurulmuştur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-006",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم الجهاز المسؤول عن قياس الضغط الجوي؟",o:["الترمومتر","البارومتر","الهيغرومتر","الأنيمومتر"],e:"البارومتر جهاز يُستخدم لقياس الضغط الجوي."},
+en:{q:"Which instrument is used to measure atmospheric pressure?",o:["Thermometer","Barometer","Hygrometer","Anemometer"],e:"A barometer is an instrument used to measure atmospheric pressure."},
+fr:{q:"Quel instrument sert à mesurer la pression atmosphérique ?",o:["Thermomètre","Baromètre","Hygromètre","Anémomètre"],e:"Le baromètre sert à mesurer la pression atmosphérique."},
+es:{q:"¿Qué instrumento se utiliza para medir la presión atmosférica?",o:["Termómetro","Barómetro","Higrómetro","Anemómetro"],e:"El barómetro se utiliza para medir la presión atmosférica."},
+de:{q:"Welches Instrument misst den Luftdruck?",o:["Thermometer","Barometer","Hygrometer","Anemometer"],e:"Ein Barometer dient zur Messung des Luftdrucks."},
+tr:{q:"Atmosfer basıncını ölçmek için hangi araç kullanılır?",o:["Termometre","Barometre","Higrometre","Anemometre"],e:"Barometre atmosfer basıncını ölçmek için kullanılır."}
+}
+},
+{
+id:"general-medium-007",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"من رسم لوحة الموناليزا؟",o:["بابلو بيكاسو","فنسنت فان غوخ","كلود مونيه","ليوناردو دا فينشي"],e:"رسم ليوناردو دا فينشي لوحة الموناليزا."},
+en:{q:"Who painted the Mona Lisa?",o:["Pablo Picasso","Vincent van Gogh","Claude Monet","Leonardo da Vinci"],e:"Leonardo da Vinci painted the Mona Lisa."},
+fr:{q:"Qui a peint La Joconde ?",o:["Pablo Picasso","Vincent van Gogh","Claude Monet","Léonard de Vinci"],e:"Léonard de Vinci a peint La Joconde."},
+es:{q:"¿Quién pintó la Mona Lisa?",o:["Pablo Picasso","Vincent van Gogh","Claude Monet","Leonardo da Vinci"],e:"Leonardo da Vinci pintó la Mona Lisa."},
+de:{q:"Wer malte die Mona Lisa?",o:["Pablo Picasso","Vincent van Gogh","Claude Monet","Leonardo da Vinci"],e:"Leonardo da Vinci malte die Mona Lisa."},
+tr:{q:"Mona Lisa tablosunu kim yapmıştır?",o:["Pablo Picasso","Vincent van Gogh","Claude Monet","Leonardo da Vinci"],e:"Mona Lisa tablosunu Leonardo da Vinci yapmıştır."}
+}
+},
+{
+id:"general-medium-008",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما الغاز الذي يشكل النسبة الأكبر من الغلاف الجوي للأرض؟",o:["النيتروجين","الأكسجين","ثاني أكسيد الكربون","الهيدروجين"],e:"يشكل النيتروجين نحو 78% من الغلاف الجوي للأرض."},
+en:{q:"Which gas makes up the largest proportion of Earth's atmosphere?",o:["Nitrogen","Oxygen","Carbon dioxide","Hydrogen"],e:"Nitrogen makes up about 78% of Earth's atmosphere."},
+fr:{q:"Quel gaz constitue la plus grande partie de l'atmosphère terrestre ?",o:["Azote","Oxygène","Dioxyde de carbone","Hydrogène"],e:"L'azote représente environ 78 % de l'atmosphère terrestre."},
+es:{q:"¿Qué gas constituye la mayor parte de la atmósfera terrestre?",o:["Nitrógeno","Oxígeno","Dióxido de carbono","Hidrógeno"],e:"El nitrógeno representa aproximadamente el 78 % de la atmósfera terrestre."},
+de:{q:"Welches Gas macht den größten Anteil der Erdatmosphäre aus?",o:["Stickstoff","Sauerstoff","Kohlendioxid","Wasserstoff"],e:"Stickstoff macht etwa 78 % der Erdatmosphäre aus."},
+tr:{q:"Dünya atmosferinin en büyük bölümünü hangi gaz oluşturur?",o:["Azot","Oksijen","Karbondioksit","Hidrojen"],e:"Azot, Dünya atmosferinin yaklaşık yüzde 78'ini oluşturur."}
+}
+},
+{
+id:"general-medium-009",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم العملة الرسمية في اليابان؟",o:["اليوان","الوون","الين","الروبية"],e:"الين هو العملة الرسمية في اليابان."},
+en:{q:"What is the official currency of Japan?",o:["Yuan","Won","Yen","Rupee"],e:"The yen is the official currency of Japan."},
+fr:{q:"Quelle est la monnaie officielle du Japon ?",o:["Yuan","Won","Yen","Roupie"],e:"Le yen est la monnaie officielle du Japon."},
+es:{q:"¿Cuál es la moneda oficial de Japón?",o:["Yuan","Won","Yen","Rupia"],e:"El yen es la moneda oficial de Japón."},
+de:{q:"Was ist die offizielle Währung Japans?",o:["Yuan","Won","Yen","Rupie"],e:"Der Yen ist die offizielle Währung Japans."},
+tr:{q:"Japonya'nın resmi para birimi nedir?",o:["Yuan","Won","Yen","Rupi"],e:"Yen, Japonya'nın resmi para birimidir."}
+}
+},
+{
+id:"general-medium-010",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"كم عدد ألوان قوس قزح وفق التقسيم التقليدي؟",o:["خمسة","سبعة","ثمانية","ستة"],e:"تُقسم ألوان قوس قزح تقليدياً إلى سبعة ألوان."},
+en:{q:"How many colors are traditionally identified in a rainbow?",o:["Five","Seven","Eight","Six"],e:"The colors of a rainbow are traditionally divided into seven."},
+fr:{q:"Combien de couleurs distingue-t-on traditionnellement dans un arc-en-ciel ?",o:["Cinq","Sept","Huit","Six"],e:"On distingue traditionnellement sept couleurs dans un arc-en-ciel."},
+es:{q:"¿Cuántos colores se identifican tradicionalmente en un arcoíris?",o:["Cinco","Siete","Ocho","Seis"],e:"Tradicionalmente se distinguen siete colores en el arcoíris."},
+de:{q:"Wie viele Farben unterscheidet man traditionell bei einem Regenbogen?",o:["Fünf","Sieben","Acht","Sechs"],e:"Traditionell unterscheidet man sieben Farben im Regenbogen."},
+tr:{q:"Gökkuşağında geleneksel olarak kaç renk sayılır?",o:["Beş","Yedi","Sekiz","Altı"],e:"Gökkuşağında geleneksel olarak yedi renk sayılır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-011",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم المعاهدة التي أنهت الحرب العالمية الأولى رسمياً بين ألمانيا والحلفاء؟",o:["معاهدة باريس","معاهدة روما","معاهدة فرساي","معاهدة فيينا"],e:"وُقّعت معاهدة فرساي عام 1919 بين ألمانيا والحلفاء."},
+en:{q:"Which treaty officially ended World War I between Germany and the Allies?",o:["Treaty of Paris","Treaty of Rome","Treaty of Versailles","Treaty of Vienna"],e:"The Treaty of Versailles was signed between Germany and the Allies in 1919."},
+fr:{q:"Quel traité a officiellement mis fin à la Première Guerre mondiale entre l'Allemagne et les Alliés ?",o:["Traité de Paris","Traité de Rome","Traité de Versailles","Traité de Vienne"],e:"Le traité de Versailles a été signé entre l'Allemagne et les Alliés en 1919."},
+es:{q:"¿Qué tratado puso fin oficialmente a la Primera Guerra Mundial entre Alemania y los Aliados?",o:["Tratado de París","Tratado de Roma","Tratado de Versalles","Tratado de Viena"],e:"El Tratado de Versalles fue firmado entre Alemania y los Aliados en 1919."},
+de:{q:"Welcher Vertrag beendete offiziell den Ersten Weltkrieg zwischen Deutschland und den Alliierten?",o:["Vertrag von Paris","Vertrag von Rom","Vertrag von Versailles","Vertrag von Wien"],e:"Der Vertrag von Versailles wurde 1919 zwischen Deutschland und den Alliierten unterzeichnet."},
+tr:{q:"Almanya ile Müttefikler arasında Birinci Dünya Savaşı'nı resmen sona erdiren antlaşma hangisidir?",o:["Paris Antlaşması","Roma Antlaşması","Versay Antlaşması","Viyana Antlaşması"],e:"Versay Antlaşması 1919 yılında Almanya ile Müttefikler arasında imzalanmıştır."}
+}
+},
+{
+id:"general-medium-012",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم الطبقة الخارجية الصلبة التي تغطي الأرض؟",o:["القشرة الأرضية","الوشاح","النواة الخارجية","النواة الداخلية"],e:"القشرة الأرضية هي الطبقة الخارجية الصلبة للأرض."},
+en:{q:"What is the name of the solid outer layer of Earth?",o:["Earth's crust","Mantle","Outer core","Inner core"],e:"Earth's crust is the solid outermost layer of the planet."},
+fr:{q:"Comment s'appelle la couche externe solide de la Terre ?",o:["Croûte terrestre","Manteau","Noyau externe","Noyau interne"],e:"La croûte terrestre est la couche solide la plus externe de la planète."},
+es:{q:"¿Cómo se llama la capa exterior sólida de la Tierra?",o:["Corteza terrestre","Manto","Núcleo externo","Núcleo interno"],e:"La corteza terrestre es la capa sólida más externa del planeta."},
+de:{q:"Wie heißt die feste äußere Schicht der Erde?",o:["Erdkruste","Erdmantel","Äußerer Kern","Innerer Kern"],e:"Die Erdkruste ist die feste äußerste Schicht unseres Planeten."},
+tr:{q:"Dünya'nın katı dış tabakasının adı nedir?",o:["Yer kabuğu","Manto","Dış çekirdek","İç çekirdek"],e:"Yer kabuğu, gezegenimizin en dıştaki katı tabakasıdır."}
+}
+},
+{
+id:"general-medium-013",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"من العالم الذي وضع قوانين الحركة الثلاثة؟",o:["ألبرت أينشتاين","إسحاق نيوتن","غاليليو غاليلي","نيكولا تسلا"],e:"وضع إسحاق نيوتن قوانين الحركة الثلاثة."},
+en:{q:"Who formulated the three laws of motion?",o:["Albert Einstein","Isaac Newton","Galileo Galilei","Nikola Tesla"],e:"Isaac Newton formulated the three laws of motion."},
+fr:{q:"Quel scientifique a formulé les trois lois du mouvement ?",o:["Albert Einstein","Isaac Newton","Galilée","Nikola Tesla"],e:"Isaac Newton a formulé les trois lois du mouvement."},
+es:{q:"¿Qué científico formuló las tres leyes del movimiento?",o:["Albert Einstein","Isaac Newton","Galileo Galilei","Nikola Tesla"],e:"Isaac Newton formuló las tres leyes del movimiento."},
+de:{q:"Wer formulierte die drei Bewegungsgesetze?",o:["Albert Einstein","Isaac Newton","Galileo Galilei","Nikola Tesla"],e:"Isaac Newton formulierte die drei Bewegungsgesetze."},
+tr:{q:"Hareketin üç yasasını kim ortaya koymuştur?",o:["Albert Einstein","Isaac Newton","Galileo Galilei","Nikola Tesla"],e:"Hareketin üç yasasını Isaac Newton ortaya koymuştur."}
+}
+},
+{
+id:"general-medium-014",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما اللغة الرسمية في البرازيل؟",o:["الإسبانية","الفرنسية","الإنجليزية","البرتغالية"],e:"البرتغالية هي اللغة الرسمية في البرازيل."},
+en:{q:"What is the official language of Brazil?",o:["Spanish","French","English","Portuguese"],e:"Portuguese is the official language of Brazil."},
+fr:{q:"Quelle est la langue officielle du Brésil ?",o:["Espagnol","Français","Anglais","Portugais"],e:"Le portugais est la langue officielle du Brésil."},
+es:{q:"¿Cuál es el idioma oficial de Brasil?",o:["Español","Francés","Inglés","Portugués"],e:"El portugués es el idioma oficial de Brasil."},
+de:{q:"Was ist die Amtssprache Brasiliens?",o:["Spanisch","Französisch","Englisch","Portugiesisch"],e:"Portugiesisch ist die Amtssprache Brasiliens."},
+tr:{q:"Brezilya'nın resmi dili nedir?",o:["İspanyolca","Fransızca","İngilizce","Portekizce"],e:"Portekizce, Brezilya'nın resmi dilidir."}
+}
+},
+{
+id:"general-medium-015",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم المضيق الذي يصل البحر الأحمر بخليج عدن؟",o:["باب المندب","هرمز","جبل طارق","البوسفور"],e:"يربط مضيق باب المندب البحر الأحمر بخليج عدن."},
+en:{q:"Which strait connects the Red Sea to the Gulf of Aden?",o:["Bab el-Mandeb","Hormuz","Gibraltar","Bosphorus"],e:"The Bab el-Mandeb Strait connects the Red Sea to the Gulf of Aden."},
+fr:{q:"Quel détroit relie la mer Rouge au golfe d'Aden ?",o:["Bab el-Mandeb","Ormuz","Gibraltar","Bosphore"],e:"Le détroit de Bab el-Mandeb relie la mer Rouge au golfe d'Aden."},
+es:{q:"¿Qué estrecho conecta el mar Rojo con el golfo de Adén?",o:["Bab el-Mandeb","Ormuz","Gibraltar","Bósforo"],e:"El estrecho de Bab el-Mandeb conecta el mar Rojo con el golfo de Adén."},
+de:{q:"Welche Meerenge verbindet das Rote Meer mit dem Golf von Aden?",o:["Bab al-Mandab","Hormus","Gibraltar","Bosporus"],e:"Die Meerenge Bab al-Mandab verbindet das Rote Meer mit dem Golf von Aden."},
+tr:{q:"Kızıldeniz'i Aden Körfezi'ne bağlayan boğaz hangisidir?",o:["Babülmendep","Hürmüz","Cebelitarık","İstanbul Boğazı"],e:"Babülmendep Boğazı, Kızıldeniz'i Aden Körfezi'ne bağlar."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-016",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما العنصر الكيميائي الذي رمزه Fe؟",o:["الفضة","الفلور","الحديد","الذهب"],e:"الرمز Fe مشتق من الاسم اللاتيني للحديد Ferrum."},
+en:{q:"Which chemical element has the symbol Fe?",o:["Silver","Fluorine","Iron","Gold"],e:"The symbol Fe comes from the Latin name for iron, Ferrum."},
+fr:{q:"Quel élément chimique porte le symbole Fe ?",o:["Argent","Fluor","Fer","Or"],e:"Le symbole Fe vient du nom latin du fer, Ferrum."},
+es:{q:"¿Qué elemento químico tiene el símbolo Fe?",o:["Plata","Flúor","Hierro","Oro"],e:"El símbolo Fe proviene del nombre latino del hierro, Ferrum."},
+de:{q:"Welches chemische Element hat das Symbol Fe?",o:["Silber","Fluor","Eisen","Gold"],e:"Das Symbol Fe stammt vom lateinischen Namen für Eisen, Ferrum."},
+tr:{q:"Hangi kimyasal elementin sembolü Fe'dir?",o:["Gümüş","Flor","Demir","Altın"],e:"Fe sembolü, demirin Latince adı olan Ferrum'dan gelir."}
+}
+},
+{
+id:"general-medium-017",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"في أي مدينة يقع مقر منظمة الأمم المتحدة؟",o:["جنيف","نيويورك","باريس","روما"],e:"يقع المقر الرئيسي للأمم المتحدة في مدينة نيويورك."},
+en:{q:"In which city is the headquarters of the United Nations located?",o:["Geneva","New York","Paris","Rome"],e:"The main headquarters of the United Nations is in New York City."},
+fr:{q:"Dans quelle ville se trouve le siège de l'Organisation des Nations unies ?",o:["Genève","New York","Paris","Rome"],e:"Le siège principal de l'ONU se trouve à New York."},
+es:{q:"¿En qué ciudad se encuentra la sede de las Naciones Unidas?",o:["Ginebra","Nueva York","París","Roma"],e:"La sede principal de las Naciones Unidas está en Nueva York."},
+de:{q:"In welcher Stadt befindet sich der Hauptsitz der Vereinten Nationen?",o:["Genf","New York","Paris","Rom"],e:"Der Hauptsitz der Vereinten Nationen befindet sich in New York."},
+tr:{q:"Birleşmiş Milletler'in merkezi hangi şehirde bulunur?",o:["Cenevre","New York","Paris","Roma"],e:"Birleşmiş Milletler'in ana merkezi New York'tadır."}
+}
+},
+{
+id:"general-medium-018",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما اسم العملية التي يتحول فيها بخار الماء إلى قطرات ماء سائلة؟",o:["التبخر","التجمد","الانصهار","التكاثف"],e:"التكاثف هو تحول بخار الماء إلى سائل عند تبريده."},
+en:{q:"What is the process called when water vapor turns into liquid droplets?",o:["Evaporation","Freezing","Melting","Condensation"],e:"Condensation occurs when water vapor cools and turns into liquid."},
+fr:{q:"Comment appelle-t-on le processus par lequel la vapeur d'eau devient des gouttelettes liquides ?",o:["Évaporation","Congélation","Fusion","Condensation"],e:"La condensation transforme la vapeur d'eau refroidie en liquide."},
+es:{q:"¿Cómo se llama el proceso por el que el vapor de agua se convierte en gotas líquidas?",o:["Evaporación","Congelación","Fusión","Condensación"],e:"La condensación transforma el vapor de agua enfriado en líquido."},
+de:{q:"Wie nennt man den Vorgang, bei dem Wasserdampf zu flüssigen Tröpfchen wird?",o:["Verdunstung","Gefrieren","Schmelzen","Kondensation"],e:"Bei der Kondensation wird abgekühlter Wasserdampf zu Flüssigkeit."},
+tr:{q:"Su buharının sıvı su damlacıklarına dönüşmesine ne denir?",o:["Buharlaşma","Donma","Erime","Yoğuşma"],e:"Yoğuşma, su buharının soğuyarak sıvıya dönüşmesidir."}
+}
+},
+{
+id:"general-medium-019",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"من مؤلف رواية «البؤساء»؟",o:["فيكتور هوغو","تشارلز ديكنز","ليو تولستوي","ألكسندر دوما"],e:"كتب الأديب الفرنسي فيكتور هوغو رواية البؤساء."},
+en:{q:"Who wrote the novel Les Misérables?",o:["Victor Hugo","Charles Dickens","Leo Tolstoy","Alexandre Dumas"],e:"The French writer Victor Hugo wrote Les Misérables."},
+fr:{q:"Qui a écrit le roman Les Misérables ?",o:["Victor Hugo","Charles Dickens","Léon Tolstoï","Alexandre Dumas"],e:"L'écrivain français Victor Hugo a écrit Les Misérables."},
+es:{q:"¿Quién escribió la novela Los miserables?",o:["Victor Hugo","Charles Dickens","León Tolstói","Alejandro Dumas"],e:"El escritor francés Victor Hugo escribió Los miserables."},
+de:{q:"Wer schrieb den Roman Les Misérables?",o:["Victor Hugo","Charles Dickens","Leo Tolstoi","Alexandre Dumas"],e:"Der französische Schriftsteller Victor Hugo schrieb Les Misérables."},
+tr:{q:"Sefiller romanını kim yazmıştır?",o:["Victor Hugo","Charles Dickens","Lev Tolstoy","Alexandre Dumas"],e:"Sefiller romanını Fransız yazar Victor Hugo yazmıştır."}
+}
+},
+{
+id:"general-medium-020",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما أكبر محيط على سطح الأرض؟",o:["المحيط الأطلسي","المحيط الهندي","المحيط الهادئ","المحيط المتجمد الشمالي"],e:"المحيط الهادئ هو أكبر محيطات العالم مساحةً."},
+en:{q:"What is the largest ocean on Earth?",o:["Atlantic Ocean","Indian Ocean","Pacific Ocean","Arctic Ocean"],e:"The Pacific Ocean is the largest ocean by area."},
+fr:{q:"Quel est le plus grand océan de la Terre ?",o:["Océan Atlantique","Océan Indien","Océan Pacifique","Océan Arctique"],e:"L'océan Pacifique est le plus grand océan en superficie."},
+es:{q:"¿Cuál es el océano más grande de la Tierra?",o:["Océano Atlántico","Océano Índico","Océano Pacífico","Océano Ártico"],e:"El océano Pacífico es el más grande por superficie."},
+de:{q:"Welcher ist der größte Ozean der Erde?",o:["Atlantischer Ozean","Indischer Ozean","Pazifischer Ozean","Arktischer Ozean"],e:"Der Pazifische Ozean ist flächenmäßig der größte Ozean."},
+tr:{q:"Dünya üzerindeki en büyük okyanus hangisidir?",o:["Atlas Okyanusu","Hint Okyanusu","Pasifik Okyanusu","Arktik Okyanusu"],e:"Pasifik Okyanusu yüzölçümü bakımından dünyanın en büyük okyanusudur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-021",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم العالم الذي اكتشف البنسلين؟",o:["لويس باستور","ألكسندر فليمنغ","روبرت كوخ","إدوارد جينر"],e:"اكتشف ألكسندر فليمنغ البنسلين عام 1928."},
+en:{q:"Who discovered penicillin?",o:["Louis Pasteur","Alexander Fleming","Robert Koch","Edward Jenner"],e:"Alexander Fleming discovered penicillin in 1928."},
+fr:{q:"Qui a découvert la pénicilline ?",o:["Louis Pasteur","Alexander Fleming","Robert Koch","Edward Jenner"],e:"Alexander Fleming a découvert la pénicilline en 1928."},
+es:{q:"¿Quién descubrió la penicilina?",o:["Louis Pasteur","Alexander Fleming","Robert Koch","Edward Jenner"],e:"Alexander Fleming descubrió la penicilina en 1928."},
+de:{q:"Wer entdeckte das Penicillin?",o:["Louis Pasteur","Alexander Fleming","Robert Koch","Edward Jenner"],e:"Alexander Fleming entdeckte das Penicillin im Jahr 1928."},
+tr:{q:"Penisilini kim keşfetmiştir?",o:["Louis Pasteur","Alexander Fleming","Robert Koch","Edward Jenner"],e:"Alexander Fleming penisilini 1928 yılında keşfetmiştir."}
+}
+},
+{
+id:"general-medium-022",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما العملة الرسمية للمملكة المتحدة؟",o:["اليورو","الدولار","الفرنك","الجنيه الإسترليني"],e:"الجنيه الإسترليني هو العملة الرسمية للمملكة المتحدة."},
+en:{q:"What is the official currency of the United Kingdom?",o:["Euro","Dollar","Franc","Pound sterling"],e:"The pound sterling is the official currency of the United Kingdom."},
+fr:{q:"Quelle est la monnaie officielle du Royaume-Uni ?",o:["Euro","Dollar","Franc","Livre sterling"],e:"La livre sterling est la monnaie officielle du Royaume-Uni."},
+es:{q:"¿Cuál es la moneda oficial del Reino Unido?",o:["Euro","Dólar","Franco","Libra esterlina"],e:"La libra esterlina es la moneda oficial del Reino Unido."},
+de:{q:"Was ist die offizielle Währung des Vereinigten Königreichs?",o:["Euro","Dollar","Franken","Pfund Sterling"],e:"Das Pfund Sterling ist die offizielle Währung des Vereinigten Königreichs."},
+tr:{q:"Birleşik Krallık'ın resmi para birimi nedir?",o:["Euro","Dolar","Frank","İngiliz sterlini"],e:"İngiliz sterlini, Birleşik Krallık'ın resmi para birimidir."}
+}
+},
+{
+id:"general-medium-023",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم الجهاز المستخدم لقياس الزلازل وتسجيل موجاتها؟",o:["مقياس الزلازل","البارومتر","الترمومتر","مقياس الرطوبة"],e:"يسجل مقياس الزلازل الاهتزازات والموجات الزلزالية."},
+en:{q:"What instrument is used to measure and record earthquakes?",o:["Seismograph","Barometer","Thermometer","Hygrometer"],e:"A seismograph records ground movements and seismic waves."},
+fr:{q:"Quel instrument sert à mesurer et enregistrer les séismes ?",o:["Sismographe","Baromètre","Thermomètre","Hygromètre"],e:"Le sismographe enregistre les mouvements du sol et les ondes sismiques."},
+es:{q:"¿Qué instrumento se utiliza para medir y registrar los terremotos?",o:["Sismógrafo","Barómetro","Termómetro","Higrómetro"],e:"El sismógrafo registra los movimientos del suelo y las ondas sísmicas."},
+de:{q:"Welches Gerät misst und registriert Erdbeben?",o:["Seismograf","Barometer","Thermometer","Hygrometer"],e:"Ein Seismograf zeichnet Bodenbewegungen und seismische Wellen auf."},
+tr:{q:"Depremleri ölçmek ve kaydetmek için hangi cihaz kullanılır?",o:["Sismograf","Barometre","Termometre","Higrometre"],e:"Sismograf, yer hareketlerini ve deprem dalgalarını kaydeder."}
+}
+},
+{
+id:"general-medium-024",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"في أي قارة تقع دولة سورينام؟",o:["أفريقيا","آسيا","أمريكا الجنوبية","أوروبا"],e:"تقع سورينام على الساحل الشمالي لأمريكا الجنوبية."},
+en:{q:"On which continent is Suriname located?",o:["Africa","Asia","South America","Europe"],e:"Suriname is located on the northern coast of South America."},
+fr:{q:"Sur quel continent se trouve le Suriname ?",o:["Afrique","Asie","Amérique du Sud","Europe"],e:"Le Suriname se trouve sur la côte nord de l'Amérique du Sud."},
+es:{q:"¿En qué continente se encuentra Surinam?",o:["África","Asia","América del Sur","Europa"],e:"Surinam está situado en la costa norte de América del Sur."},
+de:{q:"Auf welchem Kontinent liegt Suriname?",o:["Afrika","Asien","Südamerika","Europa"],e:"Suriname liegt an der Nordküste Südamerikas."},
+tr:{q:"Surinam hangi kıtada yer alır?",o:["Afrika","Asya","Güney Amerika","Avrupa"],e:"Surinam, Güney Amerika'nın kuzey kıyısında yer alır."}
+}
+},
+{
+id:"general-medium-025",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"كم عدد العظام في جسم الإنسان البالغ عادةً؟",o:["186","206","226","246"],e:"يحتوي جسم الإنسان البالغ عادةً على 206 عظام."},
+en:{q:"How many bones are usually found in an adult human body?",o:["186","206","226","246"],e:"An adult human body usually has 206 bones."},
+fr:{q:"Combien d'os trouve-t-on généralement dans le corps d'un adulte ?",o:["186","206","226","246"],e:"Le corps humain adulte possède généralement 206 os."},
+es:{q:"¿Cuántos huesos suele tener el cuerpo de un adulto?",o:["186","206","226","246"],e:"El cuerpo humano adulto suele tener 206 huesos."},
+de:{q:"Wie viele Knochen hat ein erwachsener Mensch normalerweise?",o:["186","206","226","246"],e:"Ein erwachsener Mensch hat normalerweise 206 Knochen."},
+tr:{q:"Yetişkin bir insan vücudunda genellikle kaç kemik bulunur?",o:["186","206","226","246"],e:"Yetişkin bir insan vücudunda genellikle 206 kemik bulunur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-026",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم أكبر صحراء حارة في العالم؟",o:["صحراء غوبي","صحراء كالاهاري","الصحراء الكبرى","صحراء أتاكاما"],e:"الصحراء الكبرى في شمال أفريقيا هي أكبر صحراء حارة في العالم."},
+en:{q:"What is the largest hot desert in the world?",o:["Gobi Desert","Kalahari Desert","Sahara Desert","Atacama Desert"],e:"The Sahara in North Africa is the world's largest hot desert."},
+fr:{q:"Quel est le plus grand désert chaud du monde ?",o:["Désert de Gobi","Désert du Kalahari","Sahara","Désert d'Atacama"],e:"Le Sahara, en Afrique du Nord, est le plus grand désert chaud du monde."},
+es:{q:"¿Cuál es el desierto cálido más grande del mundo?",o:["Desierto de Gobi","Desierto del Kalahari","Desierto del Sahara","Desierto de Atacama"],e:"El Sahara, en el norte de África, es el desierto cálido más grande del mundo."},
+de:{q:"Was ist die größte heiße Wüste der Welt?",o:["Gobi-Wüste","Kalahari","Sahara","Atacama-Wüste"],e:"Die Sahara in Nordafrika ist die größte heiße Wüste der Welt."},
+tr:{q:"Dünyanın en büyük sıcak çölü hangisidir?",o:["Gobi Çölü","Kalahari Çölü","Sahra Çölü","Atacama Çölü"],e:"Kuzey Afrika'daki Sahra, dünyanın en büyük sıcak çölüdür."}
+}
+},
+{
+id:"general-medium-027",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"أي كوكب يُعرف باسم الكوكب الأحمر؟",o:["المريخ","الزهرة","عطارد","زحل"],e:"يبدو المريخ أحمر بسبب أكاسيد الحديد الموجودة على سطحه."},
+en:{q:"Which planet is known as the Red Planet?",o:["Mars","Venus","Mercury","Saturn"],e:"Mars appears red because of iron oxides on its surface."},
+fr:{q:"Quelle planète est surnommée la planète rouge ?",o:["Mars","Vénus","Mercure","Saturne"],e:"Mars paraît rouge à cause des oxydes de fer présents à sa surface."},
+es:{q:"¿Qué planeta es conocido como el planeta rojo?",o:["Marte","Venus","Mercurio","Saturno"],e:"Marte parece rojo debido a los óxidos de hierro de su superficie."},
+de:{q:"Welcher Planet wird als roter Planet bezeichnet?",o:["Mars","Venus","Merkur","Saturn"],e:"Mars erscheint wegen der Eisenoxide auf seiner Oberfläche rot."},
+tr:{q:"Hangi gezegen Kızıl Gezegen olarak bilinir?",o:["Mars","Venüs","Merkür","Satürn"],e:"Mars, yüzeyindeki demir oksitler nedeniyle kırmızı görünür."}
+}
+},
+{
+id:"general-medium-028",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما اسم العلم الذي يدرس الطقس والغلاف الجوي؟",o:["علم الفلك","علم الأحياء","علم الجيولوجيا","علم الأرصاد الجوية"],e:"علم الأرصاد الجوية يدرس الغلاف الجوي والظواهر الجوية والطقس."},
+en:{q:"What is the science that studies weather and the atmosphere called?",o:["Astronomy","Biology","Geology","Meteorology"],e:"Meteorology studies the atmosphere, weather, and atmospheric phenomena."},
+fr:{q:"Comment s'appelle la science qui étudie le temps et l'atmosphère ?",o:["Astronomie","Biologie","Géologie","Météorologie"],e:"La météorologie étudie l'atmosphère et les phénomènes météorologiques."},
+es:{q:"¿Cómo se llama la ciencia que estudia el tiempo y la atmósfera?",o:["Astronomía","Biología","Geología","Meteorología"],e:"La meteorología estudia la atmósfera y los fenómenos meteorológicos."},
+de:{q:"Wie heißt die Wissenschaft, die Wetter und Atmosphäre untersucht?",o:["Astronomie","Biologie","Geologie","Meteorologie"],e:"Die Meteorologie untersucht die Atmosphäre und Wettererscheinungen."},
+tr:{q:"Hava durumunu ve atmosferi inceleyen bilim dalı nedir?",o:["Astronomi","Biyoloji","Jeoloji","Meteoroloji"],e:"Meteoroloji, atmosferi ve hava olaylarını inceler."}
+}
+},
+{
+id:"general-medium-029",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم المضيق الذي يفصل بين قارتي آسيا وأمريكا الشمالية؟",o:["مضيق هرمز","مضيق بيرينغ","مضيق جبل طارق","مضيق ملقا"],e:"يفصل مضيق بيرينغ بين ألاسكا في أمريكا الشمالية وشمال شرق آسيا."},
+en:{q:"Which strait separates Asia from North America?",o:["Strait of Hormuz","Bering Strait","Strait of Gibraltar","Strait of Malacca"],e:"The Bering Strait separates Alaska in North America from northeastern Asia."},
+fr:{q:"Quel détroit sépare l'Asie de l'Amérique du Nord ?",o:["Détroit d'Ormuz","Détroit de Béring","Détroit de Gibraltar","Détroit de Malacca"],e:"Le détroit de Béring sépare l'Alaska du nord-est de l'Asie."},
+es:{q:"¿Qué estrecho separa Asia de América del Norte?",o:["Estrecho de Ormuz","Estrecho de Bering","Estrecho de Gibraltar","Estrecho de Malaca"],e:"El estrecho de Bering separa Alaska del noreste de Asia."},
+de:{q:"Welche Meerenge trennt Asien von Nordamerika?",o:["Straße von Hormus","Beringstraße","Straße von Gibraltar","Straße von Malakka"],e:"Die Beringstraße trennt Alaska vom Nordosten Asiens."},
+tr:{q:"Asya ile Kuzey Amerika'yı hangi boğaz ayırır?",o:["Hürmüz Boğazı","Bering Boğazı","Cebelitarık Boğazı","Malakka Boğazı"],e:"Bering Boğazı, Alaska ile Asya'nın kuzeydoğusunu birbirinden ayırır."}
+}
+},
+{
+id:"general-medium-030",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"من رسم لوحة «ليلة النجوم» الشهيرة؟",o:["بابلو بيكاسو","كلود مونيه","فنسنت فان غوخ","سلفادور دالي"],e:"رسم الفنان الهولندي فنسنت فان غوخ لوحة ليلة النجوم عام 1889."},
+en:{q:"Who painted the famous painting The Starry Night?",o:["Pablo Picasso","Claude Monet","Vincent van Gogh","Salvador Dalí"],e:"Dutch artist Vincent van Gogh painted The Starry Night in 1889."},
+fr:{q:"Qui a peint le célèbre tableau La Nuit étoilée ?",o:["Pablo Picasso","Claude Monet","Vincent van Gogh","Salvador Dalí"],e:"Le peintre néerlandais Vincent van Gogh a réalisé La Nuit étoilée en 1889."},
+es:{q:"¿Quién pintó el famoso cuadro La noche estrellada?",o:["Pablo Picasso","Claude Monet","Vincent van Gogh","Salvador Dalí"],e:"El pintor neerlandés Vincent van Gogh pintó La noche estrellada en 1889."},
+de:{q:"Wer malte das berühmte Gemälde Sternennacht?",o:["Pablo Picasso","Claude Monet","Vincent van Gogh","Salvador Dalí"],e:"Der niederländische Maler Vincent van Gogh malte Sternennacht im Jahr 1889."},
+tr:{q:"Ünlü Yıldızlı Gece tablosunu kim yapmıştır?",o:["Pablo Picasso","Claude Monet","Vincent van Gogh","Salvador Dalí"],e:"Hollandalı ressam Vincent van Gogh, Yıldızlı Gece tablosunu 1889 yılında yapmıştır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-031",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم العالم الذي وضع الجدول الدوري للعناصر الكيميائية؟",o:["أنطوان لافوازييه","ديمتري مندليف","جون دالتون","نيلز بور"],e:"نشر ديمتري مندليف جدوله الدوري الشهير عام 1869."},
+en:{q:"Who created the periodic table of chemical elements?",o:["Antoine Lavoisier","Dmitri Mendeleev","John Dalton","Niels Bohr"],e:"Dmitri Mendeleev published his famous periodic table in 1869."},
+fr:{q:"Qui a créé le tableau périodique des éléments chimiques ?",o:["Antoine Lavoisier","Dmitri Mendeleïev","John Dalton","Niels Bohr"],e:"Dmitri Mendeleïev a publié son célèbre tableau périodique en 1869."},
+es:{q:"¿Quién creó la tabla periódica de los elementos químicos?",o:["Antoine Lavoisier","Dmitri Mendeléyev","John Dalton","Niels Bohr"],e:"Dmitri Mendeléyev publicó su famosa tabla periódica en 1869."},
+de:{q:"Wer entwickelte das Periodensystem der chemischen Elemente?",o:["Antoine Lavoisier","Dmitri Mendelejew","John Dalton","Niels Bohr"],e:"Dmitri Mendelejew veröffentlichte sein berühmtes Periodensystem im Jahr 1869."},
+tr:{q:"Kimyasal elementlerin periyodik tablosunu kim oluşturmuştur?",o:["Antoine Lavoisier","Dmitri Mendeleyev","John Dalton","Niels Bohr"],e:"Dmitri Mendeleyev ünlü periyodik tablosunu 1869 yılında yayımlamıştır."}
+}
+},
+{
+id:"general-medium-032",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما عاصمة أستراليا؟",o:["سيدني","ملبورن","كانبيرا","بيرث"],e:"كانبيرا هي العاصمة السياسية لأستراليا."},
+en:{q:"What is the capital of Australia?",o:["Sydney","Melbourne","Canberra","Perth"],e:"Canberra is the political capital of Australia."},
+fr:{q:"Quelle est la capitale de l'Australie ?",o:["Sydney","Melbourne","Canberra","Perth"],e:"Canberra est la capitale politique de l'Australie."},
+es:{q:"¿Cuál es la capital de Australia?",o:["Sídney","Melbourne","Canberra","Perth"],e:"Canberra es la capital política de Australia."},
+de:{q:"Was ist die Hauptstadt Australiens?",o:["Sydney","Melbourne","Canberra","Perth"],e:"Canberra ist die politische Hauptstadt Australiens."},
+tr:{q:"Avustralya'nın başkenti neresidir?",o:["Sidney","Melbourne","Canberra","Perth"],e:"Canberra, Avustralya'nın siyasi başkentidir."}
+}
+},
+{
+id:"general-medium-033",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم أصغر عظمة في جسم الإنسان؟",o:["عظمة الركاب","عظمة الفخذ","عظمة الترقوة","عظمة الكعبرة"],e:"عظمة الركاب تقع في الأذن الوسطى وهي أصغر عظام الجسم."},
+en:{q:"What is the smallest bone in the human body?",o:["Stapes","Femur","Clavicle","Radius"],e:"The stapes is in the middle ear and is the smallest bone in the body."},
+fr:{q:"Quel est le plus petit os du corps humain ?",o:["Étrier","Fémur","Clavicule","Radius"],e:"L'étrier se trouve dans l'oreille moyenne et est le plus petit os du corps."},
+es:{q:"¿Cuál es el hueso más pequeño del cuerpo humano?",o:["Estribo","Fémur","Clavícula","Radio"],e:"El estribo está en el oído medio y es el hueso más pequeño del cuerpo."},
+de:{q:"Welcher ist der kleinste Knochen im menschlichen Körper?",o:["Steigbügel","Oberschenkelknochen","Schlüsselbein","Speiche"],e:"Der Steigbügel liegt im Mittelohr und ist der kleinste Knochen des Körpers."},
+tr:{q:"İnsan vücudundaki en küçük kemik hangisidir?",o:["Üzengi kemiği","Uyluk kemiği","Köprücük kemiği","Radius kemiği"],e:"Üzengi kemiği orta kulakta bulunur ve vücudun en küçük kemiğidir."}
+}
+},
+{
+id:"general-medium-034",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"في أي عام سقط جدار برلين؟",o:["1985","1987","1991","1989"],e:"سقط جدار برلين في 9 نوفمبر 1989."},
+en:{q:"In which year did the Berlin Wall fall?",o:["1985","1987","1991","1989"],e:"The Berlin Wall fell on November 9, 1989."},
+fr:{q:"En quelle année le mur de Berlin est-il tombé ?",o:["1985","1987","1991","1989"],e:"Le mur de Berlin est tombé le 9 novembre 1989."},
+es:{q:"¿En qué año cayó el Muro de Berlín?",o:["1985","1987","1991","1989"],e:"El Muro de Berlín cayó el 9 de noviembre de 1989."},
+de:{q:"In welchem Jahr fiel die Berliner Mauer?",o:["1985","1987","1991","1989"],e:"Die Berliner Mauer fiel am 9. November 1989."},
+tr:{q:"Berlin Duvarı hangi yıl yıkılmıştır?",o:["1985","1987","1991","1989"],e:"Berlin Duvarı 9 Kasım 1989 tarihinde yıkılmıştır."}
+}
+},
+{
+id:"general-medium-035",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم الغاز الذي تمتصه النباتات من الهواء أثناء عملية البناء الضوئي؟",o:["الأكسجين","ثاني أكسيد الكربون","النيتروجين","الهيدروجين"],e:"تمتص النباتات ثاني أكسيد الكربون وتستخدمه في عملية البناء الضوئي."},
+en:{q:"Which gas do plants absorb from the air during photosynthesis?",o:["Oxygen","Carbon dioxide","Nitrogen","Hydrogen"],e:"Plants absorb carbon dioxide and use it during photosynthesis."},
+fr:{q:"Quel gaz les plantes absorbent-elles de l'air pendant la photosynthèse ?",o:["Oxygène","Dioxyde de carbone","Azote","Hydrogène"],e:"Les plantes absorbent le dioxyde de carbone pour réaliser la photosynthèse."},
+es:{q:"¿Qué gas absorben las plantas del aire durante la fotosíntesis?",o:["Oxígeno","Dióxido de carbono","Nitrógeno","Hidrógeno"],e:"Las plantas absorben dióxido de carbono para realizar la fotosíntesis."},
+de:{q:"Welches Gas nehmen Pflanzen bei der Fotosynthese aus der Luft auf?",o:["Sauerstoff","Kohlenstoffdioxid","Stickstoff","Wasserstoff"],e:"Pflanzen nehmen Kohlenstoffdioxid auf und nutzen es für die Fotosynthese."},
+tr:{q:"Bitkiler fotosentez sırasında havadan hangi gazı alır?",o:["Oksijen","Karbondioksit","Azot","Hidrojen"],e:"Bitkiler fotosentez yapmak için karbondioksit alır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-036",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم أطول سلسلة جبلية قارية في العالم؟",o:["جبال الألب","جبال الهيمالايا","جبال الأنديز","جبال الأطلس"],e:"تمتد جبال الأنديز على طول الساحل الغربي لأمريكا الجنوبية."},
+en:{q:"What is the longest continental mountain range in the world?",o:["Alps","Himalayas","Andes","Atlas Mountains"],e:"The Andes extend along the western side of South America."},
+fr:{q:"Quelle est la plus longue chaîne de montagnes continentale du monde ?",o:["Alpes","Himalaya","Andes","Atlas"],e:"Les Andes s'étendent le long de la côte ouest de l'Amérique du Sud."},
+es:{q:"¿Cuál es la cordillera continental más larga del mundo?",o:["Alpes","Himalaya","Andes","Atlas"],e:"Los Andes se extienden a lo largo de la costa occidental de América del Sur."},
+de:{q:"Welches ist das längste kontinentale Gebirge der Welt?",o:["Alpen","Himalaya","Anden","Atlasgebirge"],e:"Die Anden erstrecken sich entlang der Westseite Südamerikas."},
+tr:{q:"Dünyanın en uzun kıtasal sıradağları hangileridir?",o:["Alpler","Himalayalar","And Dağları","Atlas Dağları"],e:"And Dağları, Güney Amerika'nın batı kıyısı boyunca uzanır."}
+}
+},
+{
+id:"general-medium-037",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم العالم العربي الذي اشتهر بتأسيس علم الجبر؟",o:["محمد بن موسى الخوارزمي","ابن سينا","ابن الهيثم","جابر بن حيان"],e:"ألّف الخوارزمي كتاباً مهماً في الجبر وأسهم في تطوير هذا العلم."},
+en:{q:"Which Arab scholar is famous for founding algebra?",o:["Muhammad ibn Musa al-Khwarizmi","Avicenna","Ibn al-Haytham","Jabir ibn Hayyan"],e:"Al-Khwarizmi wrote an influential book on algebra and helped develop the field."},
+fr:{q:"Quel savant arabe est célèbre pour avoir fondé l'algèbre ?",o:["Al-Khwarizmi","Avicenne","Ibn al-Haytham","Jabir ibn Hayyan"],e:"Al-Khwarizmi a écrit un ouvrage important sur l'algèbre et a contribué à son développement."},
+es:{q:"¿Qué erudito árabe es famoso por sentar las bases del álgebra?",o:["Al-Juarismi","Avicena","Ibn al-Haytham","Jabir ibn Hayyan"],e:"Al-Juarismi escribió una obra influyente sobre el álgebra y contribuyó a su desarrollo."},
+de:{q:"Welcher arabische Gelehrte ist für seine Beiträge zur Begründung der Algebra bekannt?",o:["Muhammad ibn Musa al-Chwarizmi","Avicenna","Ibn al-Haytham","Dschabir ibn Hayyan"],e:"Al-Chwarizmi verfasste ein einflussreiches Werk über Algebra und trug zu ihrer Entwicklung bei."},
+tr:{q:"Cebirin kurucularından biri olarak tanınan Arap bilgini kimdir?",o:["Muhammed bin Musa el-Harezmi","İbn Sina","İbnü'l-Heysem","Cabir bin Hayyan"],e:"Harezmi cebir üzerine etkili bir eser yazmış ve bu bilimin gelişmesine katkıda bulunmuştur."}
+}
+},
+{
+id:"general-medium-038",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما اسم العملة الرسمية في سويسرا؟",o:["اليورو","الدولار","الكرونة","الفرنك السويسري"],e:"الفرنك السويسري هو العملة الرسمية في سويسرا."},
+en:{q:"What is the official currency of Switzerland?",o:["Euro","Dollar","Krone","Swiss franc"],e:"The Swiss franc is the official currency of Switzerland."},
+fr:{q:"Quelle est la monnaie officielle de la Suisse ?",o:["Euro","Dollar","Couronne","Franc suisse"],e:"Le franc suisse est la monnaie officielle de la Suisse."},
+es:{q:"¿Cuál es la moneda oficial de Suiza?",o:["Euro","Dólar","Corona","Franco suizo"],e:"El franco suizo es la moneda oficial de Suiza."},
+de:{q:"Was ist die offizielle Währung der Schweiz?",o:["Euro","Dollar","Krone","Schweizer Franken"],e:"Der Schweizer Franken ist die offizielle Währung der Schweiz."},
+tr:{q:"İsviçre'nin resmi para birimi nedir?",o:["Euro","Dolar","Krona","İsviçre frangı"],e:"İsviçre frangı, İsviçre'nin resmi para birimidir."}
+}
+},
+{
+id:"general-medium-039",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"أي عضو في جسم الإنسان ينتج هرمون الأنسولين؟",o:["الكبد","البنكرياس","الكلى","الطحال"],e:"تنتج خلايا بيتا في البنكرياس هرمون الأنسولين."},
+en:{q:"Which organ in the human body produces insulin?",o:["Liver","Pancreas","Kidneys","Spleen"],e:"Beta cells in the pancreas produce the hormone insulin."},
+fr:{q:"Quel organe du corps humain produit l'insuline ?",o:["Foie","Pancréas","Reins","Rate"],e:"Les cellules bêta du pancréas produisent l'hormone insuline."},
+es:{q:"¿Qué órgano del cuerpo humano produce insulina?",o:["Hígado","Páncreas","Riñones","Bazo"],e:"Las células beta del páncreas producen la hormona insulina."},
+de:{q:"Welches Organ im menschlichen Körper produziert Insulin?",o:["Leber","Bauchspeicheldrüse","Nieren","Milz"],e:"Die Betazellen der Bauchspeicheldrüse produzieren das Hormon Insulin."},
+tr:{q:"İnsan vücudunda insülin hormonunu hangi organ üretir?",o:["Karaciğer","Pankreas","Böbrekler","Dalak"],e:"Pankreastaki beta hücreleri insülin hormonunu üretir."}
+}
+},
+{
+id:"general-medium-040",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم الخط الوهمي الذي يقسم الأرض إلى نصفين شمالي وجنوبي؟",o:["خط غرينتش","مدار السرطان","خط الاستواء","مدار الجدي"],e:"يقسم خط الاستواء الأرض إلى نصف الكرة الشمالي ونصفها الجنوبي."},
+en:{q:"What is the imaginary line that divides Earth into the Northern and Southern Hemispheres?",o:["Greenwich Meridian","Tropic of Cancer","Equator","Tropic of Capricorn"],e:"The Equator divides Earth into the Northern and Southern Hemispheres."},
+fr:{q:"Comment s'appelle la ligne imaginaire qui divise la Terre en hémisphères nord et sud ?",o:["Méridien de Greenwich","Tropique du Cancer","Équateur","Tropique du Capricorne"],e:"L'équateur divise la Terre en hémisphère nord et hémisphère sud."},
+es:{q:"¿Cómo se llama la línea imaginaria que divide la Tierra en los hemisferios norte y sur?",o:["Meridiano de Greenwich","Trópico de Cáncer","Ecuador","Trópico de Capricornio"],e:"El ecuador divide la Tierra en los hemisferios norte y sur."},
+de:{q:"Wie heißt die gedachte Linie, die die Erde in eine Nord- und Südhalbkugel teilt?",o:["Nullmeridian","Wendekreis des Krebses","Äquator","Wendekreis des Steinbocks"],e:"Der Äquator teilt die Erde in die Nord- und Südhalbkugel."},
+tr:{q:"Dünya'yı Kuzey ve Güney Yarımküre olarak ayıran hayali çizgiye ne denir?",o:["Greenwich Meridyeni","Yengeç Dönencesi","Ekvator","Oğlak Dönencesi"],e:"Ekvator, Dünya'yı Kuzey ve Güney Yarımküre olarak ikiye ayırır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-041",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم الجهاز الذي يحوّل الطاقة الكهربائية إلى طاقة حركية؟",o:["المولد الكهربائي","المحرك الكهربائي","المحول الكهربائي","البطارية"],e:"يحوّل المحرك الكهربائي الطاقة الكهربائية إلى طاقة ميكانيكية أو حركية."},
+en:{q:"Which device converts electrical energy into mechanical energy?",o:["Electric generator","Electric motor","Transformer","Battery"],e:"An electric motor converts electrical energy into mechanical energy."},
+fr:{q:"Quel appareil transforme l'énergie électrique en énergie mécanique ?",o:["Générateur électrique","Moteur électrique","Transformateur","Batterie"],e:"Un moteur électrique transforme l'énergie électrique en énergie mécanique."},
+es:{q:"¿Qué dispositivo transforma la energía eléctrica en energía mecánica?",o:["Generador eléctrico","Motor eléctrico","Transformador","Batería"],e:"Un motor eléctrico transforma la energía eléctrica en energía mecánica."},
+de:{q:"Welches Gerät wandelt elektrische Energie in mechanische Energie um?",o:["Generator","Elektromotor","Transformator","Batterie"],e:"Ein Elektromotor wandelt elektrische Energie in mechanische Energie um."},
+tr:{q:"Elektrik enerjisini mekanik enerjiye dönüştüren cihaz hangisidir?",o:["Elektrik jeneratörü","Elektrik motoru","Transformatör","Pil"],e:"Elektrik motoru, elektrik enerjisini mekanik enerjiye dönüştürür."}
+}
+},
+{
+id:"general-medium-042",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما اسم البحر الذي يفصل بين شبه الجزيرة العربية وأفريقيا؟",o:["بحر العرب","البحر الأسود","بحر قزوين","البحر الأحمر"],e:"يقع البحر الأحمر بين شبه الجزيرة العربية من الشرق وأفريقيا من الغرب."},
+en:{q:"Which sea lies between the Arabian Peninsula and Africa?",o:["Arabian Sea","Black Sea","Caspian Sea","Red Sea"],e:"The Red Sea lies between the Arabian Peninsula to the east and Africa to the west."},
+fr:{q:"Quelle mer se trouve entre la péninsule Arabique et l'Afrique ?",o:["Mer d'Arabie","Mer Noire","Mer Caspienne","Mer Rouge"],e:"La mer Rouge se trouve entre la péninsule Arabique à l'est et l'Afrique à l'ouest."},
+es:{q:"¿Qué mar se encuentra entre la península arábiga y África?",o:["Mar Arábigo","Mar Negro","Mar Caspio","Mar Rojo"],e:"El mar Rojo está entre la península arábiga al este y África al oeste."},
+de:{q:"Welches Meer liegt zwischen der Arabischen Halbinsel und Afrika?",o:["Arabisches Meer","Schwarzes Meer","Kaspisches Meer","Rotes Meer"],e:"Das Rote Meer liegt zwischen der Arabischen Halbinsel im Osten und Afrika im Westen."},
+tr:{q:"Arap Yarımadası ile Afrika arasında hangi deniz bulunur?",o:["Umman Denizi","Karadeniz","Hazar Denizi","Kızıldeniz"],e:"Kızıldeniz, doğuda Arap Yarımadası ile batıda Afrika arasında yer alır."}
+}
+},
+{
+id:"general-medium-043",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"من مؤلف مسرحية «روميو وجولييت»؟",o:["ويليام شكسبير","موليير","تشارلز ديكنز","أوسكار وايلد"],e:"كتب ويليام شكسبير مسرحية روميو وجولييت."},
+en:{q:"Who wrote the play Romeo and Juliet?",o:["William Shakespeare","Molière","Charles Dickens","Oscar Wilde"],e:"William Shakespeare wrote the play Romeo and Juliet."},
+fr:{q:"Qui a écrit la pièce Roméo et Juliette ?",o:["William Shakespeare","Molière","Charles Dickens","Oscar Wilde"],e:"William Shakespeare a écrit la pièce Roméo et Juliette."},
+es:{q:"¿Quién escribió la obra Romeo y Julieta?",o:["William Shakespeare","Molière","Charles Dickens","Oscar Wilde"],e:"William Shakespeare escribió la obra Romeo y Julieta."},
+de:{q:"Wer schrieb das Theaterstück Romeo und Julia?",o:["William Shakespeare","Molière","Charles Dickens","Oscar Wilde"],e:"William Shakespeare schrieb das Theaterstück Romeo und Julia."},
+tr:{q:"Romeo ve Juliet adlı tiyatro eserini kim yazmıştır?",o:["William Shakespeare","Molière","Charles Dickens","Oscar Wilde"],e:"Romeo ve Juliet adlı eseri William Shakespeare yazmıştır."}
+}
+},
+{
+id:"general-medium-044",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم الطبقة الجوية التي تحدث فيها معظم الظواهر الجوية والسحب؟",o:["الستراتوسفير","الميزوسفير","التروبوسفير","الثرموسفير"],e:"تقع معظم السحب والظواهر الجوية في طبقة التروبوسفير."},
+en:{q:"In which atmospheric layer do most weather events and clouds occur?",o:["Stratosphere","Mesosphere","Troposphere","Thermosphere"],e:"Most clouds and weather events occur in the troposphere."},
+fr:{q:"Dans quelle couche de l'atmosphère se produisent la plupart des phénomènes météorologiques et des nuages ?",o:["Stratosphère","Mésosphère","Troposphère","Thermosphère"],e:"La plupart des nuages et des phénomènes météorologiques se trouvent dans la troposphère."},
+es:{q:"¿En qué capa de la atmósfera ocurren la mayoría de los fenómenos meteorológicos y las nubes?",o:["Estratosfera","Mesosfera","Troposfera","Termosfera"],e:"La mayoría de las nubes y los fenómenos meteorológicos se encuentran en la troposfera."},
+de:{q:"In welcher Atmosphärenschicht entstehen die meisten Wetterereignisse und Wolken?",o:["Stratosphäre","Mesosphäre","Troposphäre","Thermosphäre"],e:"Die meisten Wolken und Wetterereignisse befinden sich in der Troposphäre."},
+tr:{q:"Atmosferin hangi katmanında hava olaylarının ve bulutların çoğu oluşur?",o:["Stratosfer","Mezosfer","Troposfer","Termosfer"],e:"Bulutların ve hava olaylarının çoğu troposferde gerçekleşir."}
+}
+},
+{
+id:"general-medium-045",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم العملة الرسمية في الهند؟",o:["التاكا","الروبية الهندية","الريال","الدرهم"],e:"الروبية الهندية هي العملة الرسمية في الهند."},
+en:{q:"What is the official currency of India?",o:["Taka","Indian rupee","Riyal","Dirham"],e:"The Indian rupee is the official currency of India."},
+fr:{q:"Quelle est la monnaie officielle de l'Inde ?",o:["Taka","Roupie indienne","Riyal","Dirham"],e:"La roupie indienne est la monnaie officielle de l'Inde."},
+es:{q:"¿Cuál es la moneda oficial de la India?",o:["Taka","Rupia india","Riyal","Dírham"],e:"La rupia india es la moneda oficial de la India."},
+de:{q:"Was ist die offizielle Währung Indiens?",o:["Taka","Indische Rupie","Riyal","Dirham"],e:"Die indische Rupie ist die offizielle Währung Indiens."},
+tr:{q:"Hindistan'ın resmi para birimi nedir?",o:["Taka","Hindistan rupisi","Riyal","Dirhem"],e:"Hindistan rupisi, Hindistan'ın resmi para birimidir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"general-medium-046",c:"معلومات عامة",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم العالم الذي اكتشف الدورة الدموية الصغرى؟",o:["ابن سينا","أبقراط","ابن النفيس","جالينوس"],e:"شرح ابن النفيس الدورة الدموية الصغرى ووصف انتقال الدم بين القلب والرئتين."},
+en:{q:"Which scholar discovered the pulmonary circulation?",o:["Avicenna","Hippocrates","Ibn al-Nafis","Galen"],e:"Ibn al-Nafis described the movement of blood between the heart and lungs."},
+fr:{q:"Quel savant a découvert la circulation pulmonaire ?",o:["Avicenne","Hippocrate","Ibn al-Nafis","Galien"],e:"Ibn al-Nafis a décrit le passage du sang entre le cœur et les poumons."},
+es:{q:"¿Qué erudito descubrió la circulación pulmonar?",o:["Avicena","Hipócrates","Ibn al-Nafis","Galeno"],e:"Ibn al-Nafis describió el paso de la sangre entre el corazón y los pulmones."},
+de:{q:"Welcher Gelehrte beschrieb den Lungenkreislauf?",o:["Avicenna","Hippokrates","Ibn al-Nafis","Galen"],e:"Ibn al-Nafis beschrieb den Blutfluss zwischen Herz und Lunge."},
+tr:{q:"Küçük kan dolaşımını keşfeden bilim insanı kimdir?",o:["İbn Sina","Hipokrat","İbnü'n-Nefis","Galen"],e:"İbnü'n-Nefis, kanın kalp ile akciğerler arasındaki dolaşımını açıklamıştır."}
+}
+},
+{
+id:"general-medium-047",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم أكبر عضو داخلي في جسم الإنسان؟",o:["الكبد","الرئة","القلب","المعدة"],e:"الكبد هو أكبر عضو داخلي في جسم الإنسان."},
+en:{q:"What is the largest internal organ in the human body?",o:["Liver","Lung","Heart","Stomach"],e:"The liver is the largest internal organ in the human body."},
+fr:{q:"Quel est le plus grand organe interne du corps humain ?",o:["Foie","Poumon","Cœur","Estomac"],e:"Le foie est le plus grand organe interne du corps humain."},
+es:{q:"¿Cuál es el órgano interno más grande del cuerpo humano?",o:["Hígado","Pulmón","Corazón","Estómago"],e:"El hígado es el órgano interno más grande del cuerpo humano."},
+de:{q:"Welches ist das größte innere Organ des menschlichen Körpers?",o:["Leber","Lunge","Herz","Magen"],e:"Die Leber ist das größte innere Organ des menschlichen Körpers."},
+tr:{q:"İnsan vücudundaki en büyük iç organ hangisidir?",o:["Karaciğer","Akciğer","Kalp","Mide"],e:"Karaciğer, insan vücudundaki en büyük iç organdır."}
+}
+},
+{
+id:"general-medium-048",c:"معلومات عامة",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما اسم الممر المائي الذي يربط البحر المتوسط بالبحر الأحمر؟",o:["قناة بنما","مضيق هرمز","قناة كورنث","قناة السويس"],e:"تربط قناة السويس البحر المتوسط بالبحر الأحمر في مصر."},
+en:{q:"Which waterway connects the Mediterranean Sea to the Red Sea?",o:["Panama Canal","Strait of Hormuz","Corinth Canal","Suez Canal"],e:"The Suez Canal connects the Mediterranean Sea to the Red Sea in Egypt."},
+fr:{q:"Quelle voie maritime relie la mer Méditerranée à la mer Rouge ?",o:["Canal de Panama","Détroit d'Ormuz","Canal de Corinthe","Canal de Suez"],e:"Le canal de Suez relie la mer Méditerranée à la mer Rouge en Égypte."},
+es:{q:"¿Qué vía marítima conecta el mar Mediterráneo con el mar Rojo?",o:["Canal de Panamá","Estrecho de Ormuz","Canal de Corinto","Canal de Suez"],e:"El canal de Suez conecta el mar Mediterráneo con el mar Rojo en Egipto."},
+de:{q:"Welche Wasserstraße verbindet das Mittelmeer mit dem Roten Meer?",o:["Panamakanal","Straße von Hormus","Kanal von Korinth","Suezkanal"],e:"Der Suezkanal verbindet das Mittelmeer mit dem Roten Meer in Ägypten."},
+tr:{q:"Akdeniz'i Kızıldeniz'e bağlayan su yolu hangisidir?",o:["Panama Kanalı","Hürmüz Boğazı","Korint Kanalı","Süveyş Kanalı"],e:"Süveyş Kanalı, Mısır'da Akdeniz'i Kızıldeniz'e bağlar."}
+}
+},
+{
+id:"general-medium-049",c:"معلومات عامة",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم العالم الذي وضع نظرية النسبية؟",o:["إسحاق نيوتن","ألبرت أينشتاين","ماكس بلانك","نيلز بور"],e:"وضع ألبرت أينشتاين النظرية النسبية الخاصة والعامة."},
+en:{q:"Who developed the theory of relativity?",o:["Isaac Newton","Albert Einstein","Max Planck","Niels Bohr"],e:"Albert Einstein developed the special and general theories of relativity."},
+fr:{q:"Qui a élaboré la théorie de la relativité ?",o:["Isaac Newton","Albert Einstein","Max Planck","Niels Bohr"],e:"Albert Einstein a élaboré les théories de la relativité restreinte et générale."},
+es:{q:"¿Quién desarrolló la teoría de la relatividad?",o:["Isaac Newton","Albert Einstein","Max Planck","Niels Bohr"],e:"Albert Einstein desarrolló las teorías de la relatividad especial y general."},
+de:{q:"Wer entwickelte die Relativitätstheorie?",o:["Isaac Newton","Albert Einstein","Max Planck","Niels Bohr"],e:"Albert Einstein entwickelte die spezielle und die allgemeine Relativitätstheorie."},
+tr:{q:"Görelilik teorisini geliştiren bilim insanı kimdir?",o:["Isaac Newton","Albert Einstein","Max Planck","Niels Bohr"],e:"Albert Einstein, özel ve genel görelilik teorilerini geliştirmiştir."}
+}
+},
+{
+id:"general-medium-050",c:"معلومات عامة",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم أكبر جزيرة في العالم من حيث المساحة؟",o:["غرينلاند","مدغشقر","بورنيو","غينيا الجديدة"],e:"غرينلاند هي أكبر جزيرة في العالم، مع استثناء أستراليا التي تُصنف قارة."},
+en:{q:"What is the largest island in the world by area?",o:["Greenland","Madagascar","Borneo","New Guinea"],e:"Greenland is the world's largest island, excluding Australia, which is classified as a continent."},
+fr:{q:"Quelle est la plus grande île du monde par sa superficie ?",o:["Groenland","Madagascar","Bornéo","Nouvelle-Guinée"],e:"Le Groenland est la plus grande île du monde, à l'exclusion de l'Australie, considérée comme un continent."},
+es:{q:"¿Cuál es la isla más grande del mundo por superficie?",o:["Groenlandia","Madagascar","Borneo","Nueva Guinea"],e:"Groenlandia es la isla más grande del mundo, excluyendo Australia, que se considera un continente."},
+de:{q:"Welche ist die größte Insel der Welt nach Fläche?",o:["Grönland","Madagaskar","Borneo","Neuguinea"],e:"Grönland ist die größte Insel der Welt, wobei Australien als Kontinent gilt."},
+tr:{q:"Yüzölçümü bakımından dünyanın en büyük adası hangisidir?",o:["Grönland","Madagaskar","Borneo","Yeni Gine"],e:"Avustralya kıta kabul edildiğinde dünyanın en büyük adası Grönland'dır."}
+}
+}
+);
