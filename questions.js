@@ -1109,7 +1109,7 @@ tr:{q:"Hangi ayda her zaman en az 28 gün vardır?",o:["Bütün aylarda","Yalnı
 {
 id:"riddle-easy-044",c:"ألغاز وذكاء",level:"سهل",a:3,
 translations:{
-ar:{q:"إذا كان لديك 5 شموع مشتعلة وأطفأت شمعتين، فكم شمعة ستبقى لديك في النهاية إذا احترقت البقية؟",o:["5","3","2","2"],e:"الشمعتان اللتان أطفأتهما هما اللتان ستبقيان، أما البقية فتحترق."},
+ar:{q:"إذا كان لديك 5 شموع مشتعلة وأطفأت شمعتين، فكم شمعة ستبقى لديك في النهاية إذا احترقت البقية؟",o:["5","3","1","2"],e:"الشمعتان اللتان أطفأتهما هما اللتان ستبقيان، أما البقية فتحترق."},
 en:{q:"You have 5 burning candles and blow out 2. How many will remain at the end if the others burn away?",o:["5","3","1","2"],e:"The two candles you extinguished remain; the others burn away."},
 fr:{q:"Tu as 5 bougies allumées et tu en éteins 2. Combien restera-t-il à la fin si les autres se consument ?",o:["5","3","1","2"],e:"Les deux bougies éteintes resteront ; les autres se consumeront."},
 es:{q:"Tienes 5 velas encendidas y apagas 2. ¿Cuántas quedarán al final si las demás se consumen?",o:["5","3","1","2"],e:"Las dos velas apagadas quedarán; las demás se consumirán."},
@@ -1709,6 +1709,1124 @@ fr:{q:"Quel chef a unifié les tribus mongoles et fondé l'Empire mongol ?",o:["
 es:{q:"¿Qué líder unificó las tribus mongolas y fundó el Imperio mongol?",o:["Kublai Kan","Gengis Kan","Tamerlán","Ögedei Kan"],e:"Gengis Kan unificó las tribus mongolas y fundó el Imperio mongol a comienzos del siglo XIII."},
 de:{q:"Welcher Herrscher vereinte die mongolischen Stämme und gründete das Mongolische Reich?",o:["Kublai Khan","Dschingis Khan","Timur","Ögedei Khan"],e:"Dschingis Khan vereinte die mongolischen Stämme und gründete Anfang des 13. Jahrhunderts das Mongolische Reich."},
 tr:{q:"Moğol kabilelerini birleştirerek Moğol İmparatorluğu'nu kuran lider kimdi?",o:["Kubilay Han","Cengiz Han","Timur","Ögeday Han"],e:"Cengiz Han, Moğol kabilelerini birleştirerek 13. yüzyılın başlarında Moğol İmparatorluğu'nu kurdu."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-001",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما العضو المسؤول عن ضخ الدم إلى أنحاء الجسم؟",o:["الرئتان","القلب","الكبد","المعدة"],e:"يضخ القلب الدم عبر الأوعية الدموية إلى أنحاء الجسم."},
+en:{q:"Which organ pumps blood throughout the body?",o:["The lungs","The heart","The liver","The stomach"],e:"The heart pumps blood through blood vessels throughout the body."},
+fr:{q:"Quel organe pompe le sang dans tout le corps ?",o:["Les poumons","Le cœur","Le foie","L'estomac"],e:"Le cœur pompe le sang à travers les vaisseaux sanguins dans tout le corps."},
+es:{q:"¿Qué órgano bombea la sangre por todo el cuerpo?",o:["Los pulmones","El corazón","El hígado","El estómago"],e:"El corazón bombea la sangre por los vasos sanguíneos de todo el cuerpo."},
+de:{q:"Welches Organ pumpt das Blut durch den ganzen Körper?",o:["Die Lunge","Das Herz","Die Leber","Der Magen"],e:"Das Herz pumpt das Blut durch die Blutgefäße im ganzen Körper."},
+tr:{q:"Vücuda kan pompalayan organ hangisidir?",o:["Akciğerler","Kalp","Karaciğer","Mide"],e:"Kalp, kanı damarlar aracılığıyla vücudun her yerine pompalar."}
+}
+},
+{
+id:"science-easy-002",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الغاز الذي تمتصه النباتات من الهواء أثناء عملية البناء الضوئي؟",o:["الأكسجين","النيتروجين","ثاني أكسيد الكربون","الهيدروجين"],e:"تمتص النباتات ثاني أكسيد الكربون وتستخدمه مع الماء وضوء الشمس لصنع الغذاء."},
+en:{q:"Which gas do plants absorb from the air during photosynthesis?",o:["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],e:"Plants absorb carbon dioxide and use it with water and sunlight to make food."},
+fr:{q:"Quel gaz les plantes absorbent-elles de l'air pendant la photosynthèse ?",o:["L'oxygène","L'azote","Le dioxyde de carbone","L'hydrogène"],e:"Les plantes absorbent le dioxyde de carbone et l'utilisent avec l'eau et la lumière du soleil pour produire leur nourriture."},
+es:{q:"¿Qué gas absorben las plantas del aire durante la fotosíntesis?",o:["Oxígeno","Nitrógeno","Dióxido de carbono","Hidrógeno"],e:"Las plantas absorben dióxido de carbono y lo utilizan con agua y luz solar para producir alimento."},
+de:{q:"Welches Gas nehmen Pflanzen während der Fotosynthese aus der Luft auf?",o:["Sauerstoff","Stickstoff","Kohlenstoffdioxid","Wasserstoff"],e:"Pflanzen nehmen Kohlenstoffdioxid auf und nutzen es zusammen mit Wasser und Sonnenlicht zur Herstellung von Nahrung."},
+tr:{q:"Bitkiler fotosentez sırasında havadan hangi gazı alır?",o:["Oksijen","Azot","Karbondioksit","Hidrojen"],e:"Bitkiler karbondioksiti alır ve su ile güneş ışığını kullanarak besin üretir."}
+}
+},
+{
+id:"science-easy-003",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"ما الكوكب المعروف باسم الكوكب الأحمر؟",o:["المريخ","الزهرة","المشتري","عطارد"],e:"يبدو المريخ أحمر اللون بسبب أكاسيد الحديد الموجودة في تربته."},
+en:{q:"Which planet is known as the Red Planet?",o:["Mars","Venus","Jupiter","Mercury"],e:"Mars looks red because of iron oxides in its soil."},
+fr:{q:"Quelle planète est connue sous le nom de planète rouge ?",o:["Mars","Vénus","Jupiter","Mercure"],e:"Mars paraît rouge à cause des oxydes de fer présents dans son sol."},
+es:{q:"¿Qué planeta es conocido como el planeta rojo?",o:["Marte","Venus","Júpiter","Mercurio"],e:"Marte parece rojo debido a los óxidos de hierro presentes en su suelo."},
+de:{q:"Welcher Planet ist als der Rote Planet bekannt?",o:["Mars","Venus","Jupiter","Merkur"],e:"Mars erscheint wegen der Eisenoxide in seinem Boden rot."},
+tr:{q:"Kızıl Gezegen olarak bilinen gezegen hangisidir?",o:["Mars","Venüs","Jüpiter","Merkür"],e:"Mars, toprağındaki demir oksitler nedeniyle kırmızı görünür."}
+}
+},
+{
+id:"science-easy-004",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الجزء الذي يحمل المعلومات الوراثية في الخلية؟",o:["الغشاء الخلوي","السيتوبلازم","الريبوسوم","الحمض النووي DNA"],e:"يحمل الحمض النووي DNA معظم المعلومات الوراثية للكائن الحي."},
+en:{q:"Which molecule carries genetic information in a cell?",o:["Cell membrane","Cytoplasm","Ribosome","DNA"],e:"DNA carries most of an organism's genetic information."},
+fr:{q:"Quelle molécule porte l'information génétique dans une cellule ?",o:["La membrane cellulaire","Le cytoplasme","Le ribosome","L'ADN"],e:"L'ADN porte la majeure partie de l'information génétique d'un organisme."},
+es:{q:"¿Qué molécula contiene la información genética de una célula?",o:["Membrana celular","Citoplasma","Ribosoma","ADN"],e:"El ADN contiene la mayor parte de la información genética de un organismo."},
+de:{q:"Welches Molekül trägt die genetische Information in einer Zelle?",o:["Zellmembran","Zytoplasma","Ribosom","DNA"],e:"Die DNA trägt den größten Teil der genetischen Information eines Lebewesens."},
+tr:{q:"Hücrede genetik bilgiyi taşıyan molekül hangisidir?",o:["Hücre zarı","Sitoplazma","Ribozom","DNA"],e:"DNA, bir canlının genetik bilgilerinin büyük bölümünü taşır."}
+}
+},
+{
+id:"science-easy-005",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما درجة تجمد الماء النقي عند الضغط الجوي العادي؟",o:["10 درجات مئوية","صفر درجة مئوية","50 درجة مئوية","100 درجة مئوية"],e:"يتجمد الماء النقي عند صفر درجة مئوية في الظروف الجوية العادية."},
+en:{q:"At what temperature does pure water freeze at normal atmospheric pressure?",o:["10°C","0°C","50°C","100°C"],e:"Pure water freezes at 0°C under normal atmospheric pressure."},
+fr:{q:"À quelle température l'eau pure gèle-t-elle à la pression atmosphérique normale ?",o:["10 °C","0 °C","50 °C","100 °C"],e:"L'eau pure gèle à 0 °C sous une pression atmosphérique normale."},
+es:{q:"¿A qué temperatura se congela el agua pura a presión atmosférica normal?",o:["10 °C","0 °C","50 °C","100 °C"],e:"El agua pura se congela a 0 °C bajo presión atmosférica normal."},
+de:{q:"Bei welcher Temperatur gefriert reines Wasser bei normalem Luftdruck?",o:["10 °C","0 °C","50 °C","100 °C"],e:"Reines Wasser gefriert bei normalem Luftdruck bei 0 °C."},
+tr:{q:"Saf su normal atmosfer basıncında kaç derecede donar?",o:["10 °C","0 °C","50 °C","100 °C"],e:"Saf su normal atmosfer basıncında 0 °C'de donar."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-006",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"أي جزء من النبات يمتص الماء والأملاح المعدنية من التربة؟",o:["الأوراق","الأزهار","الجذور","الثمار"],e:"تمتص الجذور الماء والأملاح المعدنية من التربة."},
+en:{q:"Which part of a plant absorbs water and minerals from the soil?",o:["Leaves","Flowers","Roots","Fruits"],e:"Roots absorb water and minerals from the soil."},
+fr:{q:"Quelle partie d'une plante absorbe l'eau et les sels minéraux du sol ?",o:["Les feuilles","Les fleurs","Les racines","Les fruits"],e:"Les racines absorbent l'eau et les sels minéraux du sol."},
+es:{q:"¿Qué parte de una planta absorbe el agua y los minerales del suelo?",o:["Las hojas","Las flores","Las raíces","Los frutos"],e:"Las raíces absorben el agua y los minerales del suelo."},
+de:{q:"Welcher Teil einer Pflanze nimmt Wasser und Mineralstoffe aus dem Boden auf?",o:["Blätter","Blüten","Wurzeln","Früchte"],e:"Die Wurzeln nehmen Wasser und Mineralstoffe aus dem Boden auf."},
+tr:{q:"Bitkinin hangi bölümü topraktan su ve mineralleri emer?",o:["Yapraklar","Çiçekler","Kökler","Meyveler"],e:"Kökler topraktan su ve mineralleri emer."}
+}
+},
+{
+id:"science-easy-007",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"ما القوة التي تجعل الأجسام تسقط نحو الأرض؟",o:["الجاذبية","المغناطيسية","الاحتكاك","الكهرباء"],e:"الجاذبية الأرضية تجذب الأجسام نحو مركز الأرض."},
+en:{q:"Which force makes objects fall toward the ground?",o:["Gravity","Magnetism","Friction","Electricity"],e:"Earth's gravity attracts objects toward its center."},
+fr:{q:"Quelle force fait tomber les objets vers le sol ?",o:["La gravité","Le magnétisme","Le frottement","L'électricité"],e:"La gravité terrestre attire les objets vers le centre de la Terre."},
+es:{q:"¿Qué fuerza hace que los objetos caigan hacia el suelo?",o:["La gravedad","El magnetismo","La fricción","La electricidad"],e:"La gravedad terrestre atrae los objetos hacia el centro de la Tierra."},
+de:{q:"Welche Kraft lässt Gegenstände zum Boden fallen?",o:["Schwerkraft","Magnetismus","Reibung","Elektrizität"],e:"Die Erdanziehung zieht Gegenstände zum Mittelpunkt der Erde."},
+tr:{q:"Cisimlerin yere düşmesini sağlayan kuvvet hangisidir?",o:["Yerçekimi","Manyetizma","Sürtünme","Elektrik"],e:"Yerçekimi cisimleri Dünya'nın merkezine doğru çeker."}
+}
+},
+{
+id:"science-easy-008",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم العملية التي يتحول فيها الماء السائل إلى بخار؟",o:["التجمد","التبخر","التكاثف","الذوبان"],e:"التبخر هو تحول الماء من الحالة السائلة إلى الحالة الغازية."},
+en:{q:"What is the process called when liquid water turns into vapor?",o:["Freezing","Evaporation","Condensation","Melting"],e:"Evaporation is the change of water from liquid to gas."},
+fr:{q:"Comment appelle-t-on le processus par lequel l'eau liquide devient vapeur ?",o:["La congélation","L'évaporation","La condensation","La fusion"],e:"L'évaporation est le passage de l'eau de l'état liquide à l'état gazeux."},
+es:{q:"¿Cómo se llama el proceso por el que el agua líquida se convierte en vapor?",o:["Congelación","Evaporación","Condensación","Fusión"],e:"La evaporación es el cambio del agua del estado líquido al gaseoso."},
+de:{q:"Wie nennt man den Vorgang, bei dem flüssiges Wasser zu Dampf wird?",o:["Gefrieren","Verdunstung","Kondensation","Schmelzen"],e:"Verdunstung ist der Übergang von Wasser vom flüssigen in den gasförmigen Zustand."},
+tr:{q:"Sıvı suyun buhara dönüşmesi hangi olaydır?",o:["Donma","Buharlaşma","Yoğuşma","Erime"],e:"Buharlaşma, suyun sıvı hâlden gaz hâline geçmesidir."}
+}
+},
+{
+id:"science-easy-009",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"أي حاسة نستخدمها للتعرف على الروائح؟",o:["السمع","البصر","اللمس","الشم"],e:"نستخدم الأنف وحاسة الشم للتعرف على الروائح."},
+en:{q:"Which sense do we use to recognize smells?",o:["Hearing","Sight","Touch","Smell"],e:"We use our nose and sense of smell to recognize odors."},
+fr:{q:"Quel sens utilisons-nous pour reconnaître les odeurs ?",o:["L'ouïe","La vue","Le toucher","L'odorat"],e:"Nous utilisons le nez et l'odorat pour reconnaître les odeurs."},
+es:{q:"¿Qué sentido usamos para reconocer los olores?",o:["El oído","La vista","El tacto","El olfato"],e:"Usamos la nariz y el sentido del olfato para reconocer los olores."},
+de:{q:"Welchen Sinn benutzen wir, um Gerüche wahrzunehmen?",o:["Gehör","Sehsinn","Tastsinn","Geruchssinn"],e:"Wir benutzen die Nase und den Geruchssinn, um Gerüche wahrzunehmen."},
+tr:{q:"Kokuları tanımak için hangi duyumuzu kullanırız?",o:["İşitme","Görme","Dokunma","Koku alma"],e:"Kokuları tanımak için burnumuzu ve koku alma duyumuzu kullanırız."}
+}
+},
+{
+id:"science-easy-010",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما المادة الأساسية التي تحتاجها النار للاستمرار في الاحتراق إلى جانب الوقود والحرارة؟",o:["النيتروجين","الهيليوم","الأكسجين","الهيدروجين"],e:"يحتاج الاحتراق عادةً إلى الوقود والحرارة والأكسجين، وهي عناصر مثلث النار."},
+en:{q:"What substance does fire need to keep burning, along with fuel and heat?",o:["Nitrogen","Helium","Oxygen","Hydrogen"],e:"Combustion generally needs fuel, heat, and oxygen, the three parts of the fire triangle."},
+fr:{q:"Quelle substance le feu doit-il avoir, avec le combustible et la chaleur, pour continuer à brûler ?",o:["L'azote","L'hélium","L'oxygène","L'hydrogène"],e:"La combustion nécessite généralement un combustible, de la chaleur et de l'oxygène : les trois éléments du triangle du feu."},
+es:{q:"¿Qué sustancia necesita el fuego, además del combustible y el calor, para seguir ardiendo?",o:["Nitrógeno","Helio","Oxígeno","Hidrógeno"],e:"La combustión generalmente necesita combustible, calor y oxígeno: los tres elementos del triángulo del fuego."},
+de:{q:"Welchen Stoff benötigt Feuer neben Brennstoff und Wärme, um weiterzubrennen?",o:["Stickstoff","Helium","Sauerstoff","Wasserstoff"],e:"Für eine Verbrennung braucht man normalerweise Brennstoff, Wärme und Sauerstoff: die drei Bestandteile des Feuerdreiecks."},
+tr:{q:"Ateşin yanmaya devam etmesi için yakıt ve ısının yanında hangi madde gerekir?",o:["Azot","Helyum","Oksijen","Hidrojen"],e:"Yanma genellikle yakıt, ısı ve oksijene ihtiyaç duyar; bunlar ateş üçgeninin üç unsurudur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-011",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما أكبر عضو في جسم الإنسان؟",o:["القلب","الجلد","الكبد","الرئتان"],e:"الجلد هو أكبر عضو في جسم الإنسان، ويغطي سطح الجسم ويحميه."},
+en:{q:"What is the largest organ in the human body?",o:["The heart","The skin","The liver","The lungs"],e:"The skin is the largest organ in the human body and covers and protects it."},
+fr:{q:"Quel est le plus grand organe du corps humain ?",o:["Le cœur","La peau","Le foie","Les poumons"],e:"La peau est le plus grand organe du corps humain et elle le protège."},
+es:{q:"¿Cuál es el órgano más grande del cuerpo humano?",o:["El corazón","La piel","El hígado","Los pulmones"],e:"La piel es el órgano más grande del cuerpo humano y lo protege."},
+de:{q:"Was ist das größte Organ des menschlichen Körpers?",o:["Das Herz","Die Haut","Die Leber","Die Lunge"],e:"Die Haut ist das größte Organ des menschlichen Körpers und schützt ihn."},
+tr:{q:"İnsan vücudundaki en büyük organ hangisidir?",o:["Kalp","Deri","Karaciğer","Akciğerler"],e:"Deri, insan vücudunun en büyük organıdır ve vücudu korur."}
+}
+},
+{
+id:"science-easy-012",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم الجهاز الذي نستخدمه لقياس درجة الحرارة؟",o:["الميزان","المسطرة","البارومتر","مقياس الحرارة"],e:"مقياس الحرارة هو الجهاز المستخدم لقياس درجة الحرارة."},
+en:{q:"What instrument is used to measure temperature?",o:["A scale","A ruler","A barometer","A thermometer"],e:"A thermometer is the instrument used to measure temperature."},
+fr:{q:"Quel instrument utilise-t-on pour mesurer la température ?",o:["Une balance","Une règle","Un baromètre","Un thermomètre"],e:"Le thermomètre est l'instrument utilisé pour mesurer la température."},
+es:{q:"¿Qué instrumento se utiliza para medir la temperatura?",o:["Una báscula","Una regla","Un barómetro","Un termómetro"],e:"El termómetro es el instrumento utilizado para medir la temperatura."},
+de:{q:"Mit welchem Gerät misst man die Temperatur?",o:["Mit einer Waage","Mit einem Lineal","Mit einem Barometer","Mit einem Thermometer"],e:"Ein Thermometer ist das Gerät zur Messung der Temperatur."},
+tr:{q:"Sıcaklığı ölçmek için hangi araç kullanılır?",o:["Terazi","Cetvel","Barometre","Termometre"],e:"Termometre, sıcaklığı ölçmek için kullanılan araçtır."}
+}
+},
+{
+id:"science-easy-013",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"أي جزء من جسم الإنسان يساعدنا على التنفس ويدخل إليه الهواء؟",o:["الرئتان","المعدة","الكليتان","الأمعاء"],e:"تسمح الرئتان بتبادل الأكسجين وثاني أكسيد الكربون أثناء التنفس."},
+en:{q:"Which part of the human body helps us breathe and takes in air?",o:["The lungs","The stomach","The kidneys","The intestines"],e:"The lungs allow oxygen and carbon dioxide to be exchanged during breathing."},
+fr:{q:"Quelle partie du corps humain nous aide à respirer et reçoit l'air ?",o:["Les poumons","L'estomac","Les reins","Les intestins"],e:"Les poumons permettent les échanges d'oxygène et de dioxyde de carbone pendant la respiration."},
+es:{q:"¿Qué parte del cuerpo humano nos ayuda a respirar y recibe el aire?",o:["Los pulmones","El estómago","Los riñones","Los intestinos"],e:"Los pulmones permiten el intercambio de oxígeno y dióxido de carbono durante la respiración."},
+de:{q:"Welcher Teil des menschlichen Körpers hilft uns beim Atmen und nimmt Luft auf?",o:["Die Lunge","Der Magen","Die Nieren","Der Darm"],e:"Die Lunge ermöglicht beim Atmen den Austausch von Sauerstoff und Kohlendioxid."},
+tr:{q:"İnsan vücudunun hangi bölümü nefes almamıza yardımcı olur ve havayı alır?",o:["Akciğerler","Mide","Böbrekler","Bağırsaklar"],e:"Akciğerler solunum sırasında oksijen ve karbondioksit alışverişini sağlar."}
+}
+},
+{
+id:"science-easy-014",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الحالة التي يكون عليها الماء عندما يتحول إلى جليد؟",o:["غازية","سائلة","صلبة","بلازما"],e:"عندما يتجمد الماء يتحول من الحالة السائلة إلى الحالة الصلبة."},
+en:{q:"What state is water in when it turns into ice?",o:["Gas","Liquid","Solid","Plasma"],e:"When water freezes, it changes from a liquid to a solid."},
+fr:{q:"Dans quel état se trouve l'eau lorsqu'elle devient de la glace ?",o:["Gazeux","Liquide","Solide","Plasma"],e:"Lorsque l'eau gèle, elle passe de l'état liquide à l'état solide."},
+es:{q:"¿En qué estado se encuentra el agua cuando se convierte en hielo?",o:["Gaseoso","Líquido","Sólido","Plasma"],e:"Cuando el agua se congela, pasa del estado líquido al sólido."},
+de:{q:"In welchem Zustand befindet sich Wasser, wenn es zu Eis wird?",o:["Gasförmig","Flüssig","Fest","Plasma"],e:"Wenn Wasser gefriert, geht es vom flüssigen in den festen Zustand über."},
+tr:{q:"Su buza dönüştüğünde hangi hâlde bulunur?",o:["Gaz","Sıvı","Katı","Plazma"],e:"Su donduğunda sıvı hâlden katı hâle geçer."}
+}
+},
+{
+id:"science-easy-015",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما المصدر الطبيعي الرئيسي للضوء والحرارة على الأرض؟",o:["القمر","الشمس","النجوم البعيدة","البرق"],e:"الشمس هي المصدر الطبيعي الرئيسي للضوء والحرارة على الأرض."},
+en:{q:"What is the main natural source of light and heat on Earth?",o:["The Moon","The Sun","Distant stars","Lightning"],e:"The Sun is the main natural source of light and heat on Earth."},
+fr:{q:"Quelle est la principale source naturelle de lumière et de chaleur sur Terre ?",o:["La Lune","Le Soleil","Les étoiles lointaines","La foudre"],e:"Le Soleil est la principale source naturelle de lumière et de chaleur sur Terre."},
+es:{q:"¿Cuál es la principal fuente natural de luz y calor en la Tierra?",o:["La Luna","El Sol","Las estrellas lejanas","Los relámpagos"],e:"El Sol es la principal fuente natural de luz y calor en la Tierra."},
+de:{q:"Was ist die wichtigste natürliche Quelle für Licht und Wärme auf der Erde?",o:["Der Mond","Die Sonne","Entfernte Sterne","Blitze"],e:"Die Sonne ist die wichtigste natürliche Quelle für Licht und Wärme auf der Erde."},
+tr:{q:"Dünya üzerindeki ışık ve ısının başlıca doğal kaynağı nedir?",o:["Ay","Güneş","Uzak yıldızlar","Şimşek"],e:"Güneş, Dünya üzerindeki ışık ve ısının başlıca doğal kaynağıdır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-016",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"أي حاسة يستخدمها الإنسان لمعرفة طعم الطعام؟",o:["السمع","البصر","الشم","التذوق"],e:"تساعدنا حاسة التذوق، بواسطة اللسان، على تمييز النكهات."},
+en:{q:"Which sense do humans use to identify the taste of food?",o:["Hearing","Sight","Smell","Taste"],e:"The sense of taste, through the tongue, helps us identify flavors."},
+fr:{q:"Quel sens l'être humain utilise-t-il pour reconnaître le goût des aliments ?",o:["L'ouïe","La vue","L'odorat","Le goût"],e:"Le goût, grâce à la langue, nous aide à distinguer les saveurs."},
+es:{q:"¿Qué sentido utiliza el ser humano para reconocer el sabor de los alimentos?",o:["El oído","La vista","El olfato","El gusto"],e:"El sentido del gusto, mediante la lengua, nos ayuda a distinguir los sabores."},
+de:{q:"Welchen Sinn benutzt der Mensch, um den Geschmack von Lebensmitteln zu erkennen?",o:["Gehör","Sehsinn","Geruchssinn","Geschmackssinn"],e:"Der Geschmackssinn hilft uns mithilfe der Zunge, Aromen zu unterscheiden."},
+tr:{q:"İnsan yiyeceklerin tadını anlamak için hangi duyusunu kullanır?",o:["İşitme","Görme","Koku alma","Tat alma"],e:"Dil aracılığıyla çalışan tat alma duyusu, tatları ayırt etmemize yardımcı olur."}
+}
+},
+{
+id:"science-easy-017",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم أقرب نجم إلى الأرض؟",o:["الشمس","الشعرى اليمانية","النجم القطبي","منكب الجوزاء"],e:"الشمس هي أقرب نجم إلى الأرض."},
+en:{q:"What is the closest star to Earth?",o:["The Sun","Sirius","Polaris","Betelgeuse"],e:"The Sun is the closest star to Earth."},
+fr:{q:"Quelle est l'étoile la plus proche de la Terre ?",o:["Le Soleil","Sirius","L'étoile polaire","Bételgeuse"],e:"Le Soleil est l'étoile la plus proche de la Terre."},
+es:{q:"¿Cuál es la estrella más cercana a la Tierra?",o:["El Sol","Sirio","La estrella polar","Betelgeuse"],e:"El Sol es la estrella más cercana a la Tierra."},
+de:{q:"Welcher Stern ist der Erde am nächsten?",o:["Die Sonne","Sirius","Der Polarstern","Beteigeuze"],e:"Die Sonne ist der Erde am nächsten."},
+tr:{q:"Dünya'ya en yakın yıldız hangisidir?",o:["Güneş","Sirius","Kutup Yıldızı","Betelgeuse"],e:"Dünya'ya en yakın yıldız Güneş'tir."}
+}
+},
+{
+id:"science-easy-018",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم الغاز الذي يحتاجه الإنسان للتنفس؟",o:["ثاني أكسيد الكربون","الهيليوم","الأكسجين","النيتروجين"],e:"يحتاج جسم الإنسان إلى الأكسجين لإنتاج الطاقة داخل الخلايا."},
+en:{q:"Which gas does the human body need for breathing?",o:["Carbon dioxide","Helium","Oxygen","Nitrogen"],e:"The human body needs oxygen to produce energy inside cells."},
+fr:{q:"Quel gaz le corps humain a-t-il besoin de respirer ?",o:["Le dioxyde de carbone","L'hélium","L'oxygène","L'azote"],e:"Le corps humain a besoin d'oxygène pour produire de l'énergie dans les cellules."},
+es:{q:"¿Qué gas necesita el cuerpo humano para respirar?",o:["Dióxido de carbono","Helio","Oxígeno","Nitrógeno"],e:"El cuerpo humano necesita oxígeno para producir energía dentro de las células."},
+de:{q:"Welches Gas benötigt der menschliche Körper zum Atmen?",o:["Kohlenstoffdioxid","Helium","Sauerstoff","Stickstoff"],e:"Der menschliche Körper benötigt Sauerstoff, um Energie in den Zellen zu erzeugen."},
+tr:{q:"İnsan vücudunun solunum için ihtiyaç duyduğu gaz hangisidir?",o:["Karbondioksit","Helyum","Oksijen","Azot"],e:"İnsan vücudu hücrelerde enerji üretmek için oksijene ihtiyaç duyar."}
+}
+},
+{
+id:"science-easy-019",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"أي كوكب يشتهر بحلقاته الواسعة والواضحة؟",o:["الأرض","زحل","المريخ","عطارد"],e:"يشتهر زحل بنظام حلقاته الواسع المكوّن أساساً من الجليد والصخور."},
+en:{q:"Which planet is famous for its large and visible rings?",o:["Earth","Saturn","Mars","Mercury"],e:"Saturn is famous for its extensive ring system, made mainly of ice and rock."},
+fr:{q:"Quelle planète est célèbre pour ses anneaux larges et visibles ?",o:["La Terre","Saturne","Mars","Mercure"],e:"Saturne est célèbre pour son vaste système d'anneaux composé principalement de glace et de roches."},
+es:{q:"¿Qué planeta es famoso por sus anillos grandes y visibles?",o:["La Tierra","Saturno","Marte","Mercurio"],e:"Saturno es famoso por su amplio sistema de anillos, compuesto principalmente de hielo y rocas."},
+de:{q:"Welcher Planet ist für seine großen und sichtbaren Ringe bekannt?",o:["Erde","Saturn","Mars","Merkur"],e:"Saturn ist für sein ausgedehntes Ringsystem bekannt, das hauptsächlich aus Eis und Gestein besteht."},
+tr:{q:"Geniş ve belirgin halkalarıyla ünlü gezegen hangisidir?",o:["Dünya","Satürn","Mars","Merkür"],e:"Satürn, çoğunlukla buz ve kayalardan oluşan geniş halka sistemiyle ünlüdür."}
+}
+},
+{
+id:"science-easy-020",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم الجهاز الذي يقيس الضغط الجوي؟",o:["الترمومتر","المجهر","التلسكوب","البارومتر"],e:"البارومتر جهاز يستخدم لقياس الضغط الجوي."},
+en:{q:"What instrument measures atmospheric pressure?",o:["Thermometer","Microscope","Telescope","Barometer"],e:"A barometer is an instrument used to measure atmospheric pressure."},
+fr:{q:"Quel instrument mesure la pression atmosphérique ?",o:["Thermomètre","Microscope","Télescope","Baromètre"],e:"Le baromètre est un instrument utilisé pour mesurer la pression atmosphérique."},
+es:{q:"¿Qué instrumento mide la presión atmosférica?",o:["Termómetro","Microscopio","Telescopio","Barómetro"],e:"El barómetro es un instrumento utilizado para medir la presión atmosférica."},
+de:{q:"Welches Gerät misst den Luftdruck?",o:["Thermometer","Mikroskop","Teleskop","Barometer"],e:"Ein Barometer ist ein Gerät zur Messung des Luftdrucks."},
+tr:{q:"Atmosfer basıncını ölçen alet hangisidir?",o:["Termometre","Mikroskop","Teleskop","Barometre"],e:"Barometre, atmosfer basıncını ölçmek için kullanılan alettir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-021",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما الجزء الذي يحمي الدماغ داخل جسم الإنسان؟",o:["العمود الفقري","الجمجمة","القفص الصدري","الحوض"],e:"تحيط الجمجمة بالدماغ وتحميه."},
+en:{q:"Which part protects the brain in the human body?",o:["Spine","Skull","Rib cage","Pelvis"],e:"The skull surrounds and protects the brain."},
+fr:{q:"Quelle partie protège le cerveau dans le corps humain ?",o:["La colonne vertébrale","Le crâne","La cage thoracique","Le bassin"],e:"Le crâne entoure et protège le cerveau."},
+es:{q:"¿Qué parte protege el cerebro en el cuerpo humano?",o:["La columna vertebral","El cráneo","La caja torácica","La pelvis"],e:"El cráneo rodea y protege el cerebro."},
+de:{q:"Welcher Körperteil schützt das Gehirn?",o:["Wirbelsäule","Schädel","Brustkorb","Becken"],e:"Der Schädel umgibt und schützt das Gehirn."},
+tr:{q:"İnsan vücudunda beyni hangi bölüm korur?",o:["Omurga","Kafatası","Göğüs kafesi","Leğen kemiği"],e:"Kafatası beyni çevreler ve korur."}
+}
+},
+{
+id:"science-easy-022",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم العملية التي تصنع بها النباتات غذاءها باستخدام ضوء الشمس؟",o:["التنفس","التبخر","البناء الضوئي","الهضم"],e:"تستخدم النباتات ضوء الشمس والماء وثاني أكسيد الكربون لصنع غذائها."},
+en:{q:"What is the process by which plants make food using sunlight?",o:["Respiration","Evaporation","Photosynthesis","Digestion"],e:"Plants use sunlight, water, and carbon dioxide to make food."},
+fr:{q:"Comment s'appelle le processus par lequel les plantes fabriquent leur nourriture grâce à la lumière du soleil ?",o:["La respiration","L'évaporation","La photosynthèse","La digestion"],e:"Les plantes utilisent la lumière du soleil, l'eau et le dioxyde de carbone pour fabriquer leur nourriture."},
+es:{q:"¿Cómo se llama el proceso por el que las plantas producen alimento usando la luz solar?",o:["Respiración","Evaporación","Fotosíntesis","Digestión"],e:"Las plantas utilizan la luz solar, el agua y el dióxido de carbono para producir alimento."},
+de:{q:"Wie heißt der Vorgang, bei dem Pflanzen mithilfe von Sonnenlicht Nahrung herstellen?",o:["Atmung","Verdunstung","Fotosynthese","Verdauung"],e:"Pflanzen nutzen Sonnenlicht, Wasser und Kohlenstoffdioxid, um Nahrung herzustellen."},
+tr:{q:"Bitkilerin güneş ışığını kullanarak besin üretmesi sürecine ne ad verilir?",o:["Solunum","Buharlaşma","Fotosentez","Sindirim"],e:"Bitkiler besin üretmek için güneş ışığını, suyu ve karbondioksiti kullanır."}
+}
+},
+{
+id:"science-easy-023",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"ما العضو المسؤول عن ضخ الدم في جسم الإنسان؟",o:["القلب","الكبد","المعدة","الرئتان"],e:"يضخ القلب الدم إلى مختلف أنحاء الجسم."},
+en:{q:"Which organ is responsible for pumping blood in the human body?",o:["Heart","Liver","Stomach","Lungs"],e:"The heart pumps blood throughout the body."},
+fr:{q:"Quel organe est responsable du pompage du sang dans le corps humain ?",o:["Le cœur","Le foie","L'estomac","Les poumons"],e:"Le cœur pompe le sang dans tout le corps."},
+es:{q:"¿Qué órgano se encarga de bombear la sangre en el cuerpo humano?",o:["El corazón","El hígado","El estómago","Los pulmones"],e:"El corazón bombea sangre por todo el cuerpo."},
+de:{q:"Welches Organ pumpt das Blut durch den menschlichen Körper?",o:["Herz","Leber","Magen","Lunge"],e:"Das Herz pumpt Blut durch den gesamten Körper."},
+tr:{q:"İnsan vücudunda kanı pompalayan organ hangisidir?",o:["Kalp","Karaciğer","Mide","Akciğerler"],e:"Kalp, kanı vücudun her yerine pompalar."}
+}
+},
+{
+id:"science-easy-024",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"ما الحالة التي يتحول فيها الماء إلى بخار؟",o:["التجمد","التكاثف","الانصهار","التبخر"],e:"يحدث التبخر عندما يتحول الماء السائل إلى بخار."},
+en:{q:"What is the process in which water changes into vapor?",o:["Freezing","Condensation","Melting","Evaporation"],e:"Evaporation occurs when liquid water changes into vapor."},
+fr:{q:"Comment s'appelle le passage de l'eau à l'état de vapeur ?",o:["La congélation","La condensation","La fusion","L'évaporation"],e:"L'évaporation se produit lorsque l'eau liquide devient vapeur."},
+es:{q:"¿Cómo se llama el proceso en el que el agua se convierte en vapor?",o:["Congelación","Condensación","Fusión","Evaporación"],e:"La evaporación ocurre cuando el agua líquida se transforma en vapor."},
+de:{q:"Wie heißt der Vorgang, bei dem Wasser zu Dampf wird?",o:["Gefrieren","Kondensation","Schmelzen","Verdunstung"],e:"Bei der Verdunstung wird flüssiges Wasser zu Wasserdampf."},
+tr:{q:"Suyun buhara dönüşmesi sürecine ne ad verilir?",o:["Donma","Yoğuşma","Erime","Buharlaşma"],e:"Buharlaşma, sıvı suyun buhara dönüşmesidir."}
+}
+},
+{
+id:"science-easy-025",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"أي جزء من النبات يمتص الماء من التربة؟",o:["الأوراق","الجذور","الأزهار","الثمار"],e:"تمتص الجذور الماء والأملاح المعدنية من التربة."},
+en:{q:"Which part of a plant absorbs water from the soil?",o:["Leaves","Roots","Flowers","Fruits"],e:"Roots absorb water and minerals from the soil."},
+fr:{q:"Quelle partie d'une plante absorbe l'eau du sol ?",o:["Les feuilles","Les racines","Les fleurs","Les fruits"],e:"Les racines absorbent l'eau et les minéraux du sol."},
+es:{q:"¿Qué parte de una planta absorbe el agua del suelo?",o:["Las hojas","Las raíces","Las flores","Los frutos"],e:"Las raíces absorben agua y minerales del suelo."},
+de:{q:"Welcher Teil einer Pflanze nimmt Wasser aus dem Boden auf?",o:["Blätter","Wurzeln","Blüten","Früchte"],e:"Die Wurzeln nehmen Wasser und Mineralstoffe aus dem Boden auf."},
+tr:{q:"Bitkinin hangi bölümü topraktan suyu emer?",o:["Yapraklar","Kökler","Çiçekler","Meyveler"],e:"Kökler topraktan su ve mineralleri emer."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-026",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الكوكب الذي نعيش عليه؟",o:["المريخ","الزهرة","الأرض","المشتري"],e:"الأرض هي الكوكب الذي نعيش عليه، وهي الكوكب الثالث من الشمس."},
+en:{q:"Which planet do we live on?",o:["Mars","Venus","Earth","Jupiter"],e:"Earth is the planet we live on and the third planet from the Sun."},
+fr:{q:"Sur quelle planète vivons-nous ?",o:["Mars","Vénus","La Terre","Jupiter"],e:"La Terre est la planète où nous vivons et la troisième à partir du Soleil."},
+es:{q:"¿En qué planeta vivimos?",o:["Marte","Venus","La Tierra","Júpiter"],e:"La Tierra es el planeta en el que vivimos y el tercero desde el Sol."},
+de:{q:"Auf welchem Planeten leben wir?",o:["Mars","Venus","Erde","Jupiter"],e:"Die Erde ist der Planet, auf dem wir leben, und der dritte von der Sonne aus."},
+tr:{q:"Hangi gezegende yaşıyoruz?",o:["Mars","Venüs","Dünya","Jüpiter"],e:"Dünya yaşadığımız gezegendir ve Güneş'e en yakın üçüncü gezegendir."}
+}
+},
+{
+id:"science-easy-027",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"أي مادة يحتاجها الإنسان لبناء عظام قوية؟",o:["الكالسيوم","السكر","الملح","الزيت"],e:"الكالسيوم معدن مهم لبناء العظام والأسنان والحفاظ على قوتها."},
+en:{q:"Which substance does the human body need for strong bones?",o:["Calcium","Sugar","Salt","Oil"],e:"Calcium is an important mineral for building strong bones and teeth."},
+fr:{q:"De quelle substance le corps humain a-t-il besoin pour avoir des os solides ?",o:["Calcium","Sucre","Sel","Huile"],e:"Le calcium est un minéral important pour renforcer les os et les dents."},
+es:{q:"¿Qué sustancia necesita el cuerpo humano para tener huesos fuertes?",o:["Calcio","Azúcar","Sal","Aceite"],e:"El calcio es un mineral importante para fortalecer los huesos y los dientes."},
+de:{q:"Welchen Stoff braucht der menschliche Körper für starke Knochen?",o:["Kalzium","Zucker","Salz","Öl"],e:"Kalzium ist ein wichtiger Mineralstoff für starke Knochen und Zähne."},
+tr:{q:"İnsan vücudu güçlü kemikler için hangi maddeye ihtiyaç duyar?",o:["Kalsiyum","Şeker","Tuz","Yağ"],e:"Kalsiyum, kemiklerin ve dişlerin güçlü olması için önemli bir mineraldir."}
+}
+},
+{
+id:"science-easy-028",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم القوة التي تجعل الأشياء تسقط نحو الأرض؟",o:["المغناطيسية","الاحتكاك","الكهرباء","الجاذبية"],e:"الجاذبية قوة تجذب الأجسام نحو بعضها، ومنها جذب الأرض للأشياء."},
+en:{q:"What is the force that makes objects fall toward Earth?",o:["Magnetism","Friction","Electricity","Gravity"],e:"Gravity attracts objects toward one another, including Earth's pull on objects."},
+fr:{q:"Comment s'appelle la force qui fait tomber les objets vers la Terre ?",o:["Le magnétisme","Le frottement","L'électricité","La gravité"],e:"La gravité attire les objets les uns vers les autres, notamment vers la Terre."},
+es:{q:"¿Cómo se llama la fuerza que hace que los objetos caigan hacia la Tierra?",o:["Magnetismo","Fricción","Electricidad","Gravedad"],e:"La gravedad atrae los objetos entre sí, incluida la atracción de la Tierra."},
+de:{q:"Wie heißt die Kraft, durch die Gegenstände zur Erde fallen?",o:["Magnetismus","Reibung","Elektrizität","Schwerkraft"],e:"Die Schwerkraft zieht Gegenstände zueinander und zur Erde."},
+tr:{q:"Cisimlerin Dünya'ya düşmesini sağlayan kuvvetin adı nedir?",o:["Manyetizma","Sürtünme","Elektrik","Yer çekimi"],e:"Yer çekimi cisimleri birbirine ve Dünya'ya doğru çeker."}
+}
+},
+{
+id:"science-easy-029",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"أي من هذه الحيوانات يُعد من الثدييات؟",o:["التمساح","الدلفين","القرش","الأخطبوط"],e:"الدلفين من الثدييات؛ يتنفس الهواء ويرضع صغاره."},
+en:{q:"Which of these animals is a mammal?",o:["Crocodile","Dolphin","Shark","Octopus"],e:"A dolphin is a mammal; it breathes air and nurses its young."},
+fr:{q:"Lequel de ces animaux est un mammifère ?",o:["Le crocodile","Le dauphin","Le requin","La pieuvre"],e:"Le dauphin est un mammifère : il respire de l'air et allaite ses petits."},
+es:{q:"¿Cuál de estos animales es un mamífero?",o:["Cocodrilo","Delfín","Tiburón","Pulpo"],e:"El delfín es un mamífero: respira aire y amamanta a sus crías."},
+de:{q:"Welches dieser Tiere ist ein Säugetier?",o:["Krokodil","Delfin","Hai","Krake"],e:"Der Delfin ist ein Säugetier: Er atmet Luft und säugt seine Jungen."},
+tr:{q:"Bu hayvanlardan hangisi memelidir?",o:["Timsah","Yunus","Köpek balığı","Ahtapot"],e:"Yunus bir memelidir; hava solur ve yavrularını sütle besler."}
+}
+},
+{
+id:"science-easy-030",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما الجزء المسؤول عن رؤية الأشياء في العين؟",o:["الرموش","الحاجب","الشبكية","الجفن"],e:"تستقبل الشبكية الضوء وتحوله إلى إشارات عصبية يرسلها العصب البصري إلى الدماغ."},
+en:{q:"Which part of the eye is responsible for detecting light?",o:["Eyelashes","Eyebrow","Retina","Eyelid"],e:"The retina detects light and converts it into nerve signals sent to the brain."},
+fr:{q:"Quelle partie de l'œil détecte la lumière ?",o:["Les cils","Le sourcil","La rétine","La paupière"],e:"La rétine détecte la lumière et la transforme en signaux nerveux envoyés au cerveau."},
+es:{q:"¿Qué parte del ojo detecta la luz?",o:["Las pestañas","La ceja","La retina","El párpado"],e:"La retina detecta la luz y la convierte en señales nerviosas que llegan al cerebro."},
+de:{q:"Welcher Teil des Auges nimmt Licht wahr?",o:["Wimpern","Augenbraue","Netzhaut","Augenlid"],e:"Die Netzhaut nimmt Licht auf und wandelt es in Nervensignale um, die zum Gehirn gelangen."},
+tr:{q:"Gözün hangi bölümü ışığı algılar?",o:["Kirpikler","Kaş","Retina","Göz kapağı"],e:"Retina ışığı algılar ve beyne gönderilen sinir sinyallerine dönüştürür."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-031",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم العملية التي يتحول فيها الجليد إلى ماء سائل؟",o:["التجمد","الانصهار","التكاثف","التبخر"],e:"يحدث الانصهار عندما يتحول الماء من الحالة الصلبة إلى السائلة."},
+en:{q:"What is the process in which ice changes into liquid water?",o:["Freezing","Melting","Condensation","Evaporation"],e:"Melting occurs when water changes from a solid to a liquid."},
+fr:{q:"Comment s'appelle le passage de la glace à l'eau liquide ?",o:["La congélation","La fusion","La condensation","L'évaporation"],e:"La fusion est le passage de l'eau de l'état solide à l'état liquide."},
+es:{q:"¿Cómo se llama el proceso en el que el hielo se convierte en agua líquida?",o:["Congelación","Fusión","Condensación","Evaporación"],e:"La fusión ocurre cuando el agua pasa del estado sólido al líquido."},
+de:{q:"Wie heißt der Vorgang, bei dem Eis zu flüssigem Wasser wird?",o:["Gefrieren","Schmelzen","Kondensation","Verdunstung"],e:"Beim Schmelzen geht Wasser vom festen in den flüssigen Zustand über."},
+tr:{q:"Buzun sıvı suya dönüşmesi sürecine ne ad verilir?",o:["Donma","Erime","Yoğuşma","Buharlaşma"],e:"Erime, suyun katı hâlden sıvı hâle geçmesidir."}
+}
+},
+{
+id:"science-easy-032",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"أي من هذه الحيوانات يتنفس بواسطة الخياشيم؟",o:["السمكة","القطة","الحصان","الفراشة"],e:"تستخدم الأسماك الخياشيم لاستخلاص الأكسجين المذاب في الماء."},
+en:{q:"Which of these animals breathes using gills?",o:["Fish","Cat","Horse","Butterfly"],e:"Fish use gills to extract dissolved oxygen from water."},
+fr:{q:"Lequel de ces animaux respire grâce à des branchies ?",o:["Le poisson","Le chat","Le cheval","Le papillon"],e:"Les poissons utilisent leurs branchies pour extraire l'oxygène dissous dans l'eau."},
+es:{q:"¿Cuál de estos animales respira mediante branquias?",o:["El pez","El gato","El caballo","La mariposa"],e:"Los peces utilizan las branquias para extraer el oxígeno disuelto en el agua."},
+de:{q:"Welches dieser Tiere atmet mit Kiemen?",o:["Fisch","Katze","Pferd","Schmetterling"],e:"Fische nutzen Kiemen, um gelösten Sauerstoff aus dem Wasser aufzunehmen."},
+tr:{q:"Bu hayvanlardan hangisi solungaçlarıyla nefes alır?",o:["Balık","Kedi","At","Kelebek"],e:"Balıklar sudaki çözünmüş oksijeni solungaçlarıyla alır."}
+}
+},
+{
+id:"science-easy-033",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم مركز التحكم الرئيسي في جسم الإنسان؟",o:["القلب","المعدة","الرئتان","الدماغ"],e:"يعالج الدماغ المعلومات وينظم كثيراً من وظائف الجسم."},
+en:{q:"What is the main control center of the human body?",o:["Heart","Stomach","Lungs","Brain"],e:"The brain processes information and regulates many body functions."},
+fr:{q:"Quel est le principal centre de commande du corps humain ?",o:["Le cœur","L'estomac","Les poumons","Le cerveau"],e:"Le cerveau traite les informations et régule de nombreuses fonctions du corps."},
+es:{q:"¿Cuál es el principal centro de control del cuerpo humano?",o:["El corazón","El estómago","Los pulmones","El cerebro"],e:"El cerebro procesa información y regula muchas funciones del cuerpo."},
+de:{q:"Was ist das wichtigste Steuerzentrum des menschlichen Körpers?",o:["Herz","Magen","Lunge","Gehirn"],e:"Das Gehirn verarbeitet Informationen und steuert viele Körperfunktionen."},
+tr:{q:"İnsan vücudunun ana kontrol merkezi nedir?",o:["Kalp","Mide","Akciğerler","Beyin"],e:"Beyin bilgileri işler ve birçok vücut işlevini düzenler."}
+}
+},
+{
+id:"science-easy-034",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"أي مادة من الآتي تنجذب عادةً إلى المغناطيس؟",o:["الخشب","البلاستيك","الحديد","الزجاج"],e:"الحديد من المواد التي تنجذب إلى المغناطيس."},
+en:{q:"Which of the following materials is usually attracted to a magnet?",o:["Wood","Plastic","Iron","Glass"],e:"Iron is a material that is attracted to magnets."},
+fr:{q:"Quel matériau parmi les suivants est généralement attiré par un aimant ?",o:["Le bois","Le plastique","Le fer","Le verre"],e:"Le fer est un matériau attiré par les aimants."},
+es:{q:"¿Cuál de estos materiales suele ser atraído por un imán?",o:["Madera","Plástico","Hierro","Vidrio"],e:"El hierro es un material atraído por los imanes."},
+de:{q:"Welches dieser Materialien wird normalerweise von einem Magneten angezogen?",o:["Holz","Kunststoff","Eisen","Glas"],e:"Eisen ist ein Material, das von Magneten angezogen wird."},
+tr:{q:"Aşağıdaki maddelerden hangisi genellikle mıknatıs tarafından çekilir?",o:["Tahta","Plastik","Demir","Cam"],e:"Demir, mıknatıslar tarafından çekilen bir maddedir."}
+}
+},
+{
+id:"science-easy-035",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم الكوكب المعروف بلونه الأزرق بسبب كثرة المياه على سطحه؟",o:["المريخ","الأرض","عطارد","الزهرة"],e:"تبدو الأرض زرقاء من الفضاء بسبب انتشار المحيطات والمياه على سطحها."},
+en:{q:"Which planet is known for its blue appearance because of the abundant water on its surface?",o:["Mars","Earth","Mercury","Venus"],e:"Earth looks blue from space because oceans and water cover much of its surface."},
+fr:{q:"Quelle planète est connue pour son apparence bleue en raison de l'abondance d'eau à sa surface ?",o:["Mars","La Terre","Mercure","Vénus"],e:"La Terre paraît bleue depuis l'espace parce que les océans couvrent une grande partie de sa surface."},
+es:{q:"¿Qué planeta es conocido por su aspecto azul debido a la abundancia de agua en su superficie?",o:["Marte","La Tierra","Mercurio","Venus"],e:"La Tierra parece azul desde el espacio porque los océanos cubren gran parte de su superficie."},
+de:{q:"Welcher Planet ist wegen des vielen Wassers auf seiner Oberfläche für sein blaues Aussehen bekannt?",o:["Mars","Erde","Merkur","Venus"],e:"Die Erde erscheint aus dem Weltraum blau, weil Ozeane große Teile ihrer Oberfläche bedecken."},
+tr:{q:"Yüzeyindeki bol su nedeniyle mavi görünümüyle bilinen gezegen hangisidir?",o:["Mars","Dünya","Merkür","Venüs"],e:"Dünya, okyanuslar yüzeyinin büyük bölümünü kapladığı için uzaydan mavi görünür."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-036",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم الغاز الذي تطلقه النباتات خلال عملية البناء الضوئي؟",o:["الأكسجين","النيتروجين","الهيليوم","الميثان"],e:"تطلق النباتات الأكسجين خلال عملية البناء الضوئي."},
+en:{q:"Which gas do plants release during photosynthesis?",o:["Oxygen","Nitrogen","Helium","Methane"],e:"Plants release oxygen during photosynthesis."},
+fr:{q:"Quel gaz les plantes libèrent-elles pendant la photosynthèse ?",o:["L'oxygène","L'azote","L'hélium","Le méthane"],e:"Les plantes libèrent de l'oxygène pendant la photosynthèse."},
+es:{q:"¿Qué gas liberan las plantas durante la fotosíntesis?",o:["Oxígeno","Nitrógeno","Helio","Metano"],e:"Las plantas liberan oxígeno durante la fotosíntesis."},
+de:{q:"Welches Gas geben Pflanzen bei der Fotosynthese ab?",o:["Sauerstoff","Stickstoff","Helium","Methan"],e:"Pflanzen geben bei der Fotosynthese Sauerstoff ab."},
+tr:{q:"Bitkiler fotosentez sırasında hangi gazı açığa çıkarır?",o:["Oksijen","Azot","Helyum","Metan"],e:"Bitkiler fotosentez sırasında oksijen açığa çıkarır."}
+}
+},
+{
+id:"science-easy-037",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"أي جزء من الجسم يساعد الإنسان على السمع؟",o:["الأنف","اللسان","الأذن","العين"],e:"تستقبل الأذن الموجات الصوتية وتساعدنا على سماع الأصوات."},
+en:{q:"Which body part helps humans hear?",o:["Nose","Tongue","Ear","Eye"],e:"The ear receives sound waves and helps us hear."},
+fr:{q:"Quelle partie du corps permet aux humains d'entendre ?",o:["Le nez","La langue","L'oreille","L'œil"],e:"L'oreille reçoit les ondes sonores et nous permet d'entendre."},
+es:{q:"¿Qué parte del cuerpo permite a los seres humanos oír?",o:["La nariz","La lengua","El oído","El ojo"],e:"El oído recibe las ondas sonoras y nos permite escuchar."},
+de:{q:"Welcher Körperteil ermöglicht dem Menschen das Hören?",o:["Nase","Zunge","Ohr","Auge"],e:"Das Ohr nimmt Schallwellen auf und ermöglicht uns das Hören."},
+tr:{q:"İnsanların duymasını sağlayan vücut bölümü hangisidir?",o:["Burun","Dil","Kulak","Göz"],e:"Kulak ses dalgalarını alır ve duymamızı sağlar."}
+}
+},
+{
+id:"science-easy-038",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم الجهاز الذي يستخدمه العلماء لرؤية الأجسام الصغيرة جداً؟",o:["التلسكوب","المجهر","البارومتر","البوصلة"],e:"المجهر يكبّر الأجسام الصغيرة التي يصعب رؤيتها بالعين المجردة."},
+en:{q:"What instrument do scientists use to see very tiny objects?",o:["Telescope","Microscope","Barometer","Compass"],e:"A microscope magnifies tiny objects that are difficult to see with the naked eye."},
+fr:{q:"Quel instrument les scientifiques utilisent-ils pour observer de très petits objets ?",o:["Télescope","Microscope","Baromètre","Boussole"],e:"Le microscope agrandit les objets trop petits pour être vus facilement à l'œil nu."},
+es:{q:"¿Qué instrumento utilizan los científicos para observar objetos muy pequeños?",o:["Telescopio","Microscopio","Barómetro","Brújula"],e:"El microscopio amplía los objetos demasiado pequeños para verlos a simple vista."},
+de:{q:"Welches Instrument verwenden Wissenschaftler, um sehr kleine Objekte zu betrachten?",o:["Teleskop","Mikroskop","Barometer","Kompass"],e:"Ein Mikroskop vergrößert Objekte, die mit bloßem Auge schwer zu erkennen sind."},
+tr:{q:"Bilim insanları çok küçük nesneleri görmek için hangi aleti kullanır?",o:["Teleskop","Mikroskop","Barometre","Pusula"],e:"Mikroskop, çıplak gözle görülmesi zor olan küçük nesneleri büyütür."}
+}
+},
+{
+id:"science-easy-039",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"أي من هذه المواد يُعد موصلاً جيداً للكهرباء؟",o:["المطاط","الخشب الجاف","البلاستيك","النحاس"],e:"النحاس معدن موصل جيد للكهرباء ويُستخدم كثيراً في الأسلاك."},
+en:{q:"Which of these materials is a good conductor of electricity?",o:["Rubber","Dry wood","Plastic","Copper"],e:"Copper is a good electrical conductor and is widely used in wires."},
+fr:{q:"Lequel de ces matériaux est un bon conducteur de l'électricité ?",o:["Le caoutchouc","Le bois sec","Le plastique","Le cuivre"],e:"Le cuivre est un bon conducteur électrique et est souvent utilisé dans les fils."},
+es:{q:"¿Cuál de estos materiales es un buen conductor de la electricidad?",o:["Caucho","Madera seca","Plástico","Cobre"],e:"El cobre es un buen conductor eléctrico y se utiliza mucho en los cables."},
+de:{q:"Welches dieser Materialien leitet elektrischen Strom gut?",o:["Gummi","Trockenes Holz","Kunststoff","Kupfer"],e:"Kupfer leitet Strom gut und wird häufig in elektrischen Leitungen verwendet."},
+tr:{q:"Bu maddelerden hangisi elektriği iyi iletir?",o:["Kauçuk","Kuru tahta","Plastik","Bakır"],e:"Bakır elektriği iyi iletir ve kablolarda sıkça kullanılır."}
+}
+},
+{
+id:"science-easy-040",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم الطبقة الغازية التي تحيط بكوكب الأرض؟",o:["الغلاف الجوي","الغلاف الصخري","القشرة الأرضية","الوشاح"],e:"الغلاف الجوي هو طبقة الغازات التي تحيط بالأرض."},
+en:{q:"What is the name of the layer of gases surrounding Earth?",o:["Atmosphere","Lithosphere","Crust","Mantle"],e:"The atmosphere is the layer of gases surrounding Earth."},
+fr:{q:"Comment s'appelle la couche de gaz qui entoure la Terre ?",o:["L'atmosphère","La lithosphère","La croûte terrestre","Le manteau"],e:"L'atmosphère est la couche de gaz qui entoure la Terre."},
+es:{q:"¿Cómo se llama la capa de gases que rodea la Tierra?",o:["Atmósfera","Litosfera","Corteza","Manto"],e:"La atmósfera es la capa de gases que rodea la Tierra."},
+de:{q:"Wie heißt die Gasschicht, die die Erde umgibt?",o:["Atmosphäre","Lithosphäre","Erdkruste","Erdmantel"],e:"Die Atmosphäre ist die Gasschicht, die die Erde umgibt."},
+tr:{q:"Dünya'yı çevreleyen gaz tabakasının adı nedir?",o:["Atmosfer","Taş küre","Yer kabuğu","Manto"],e:"Atmosfer, Dünya'yı çevreleyen gaz tabakasıdır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-041",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم العضو الذي يساعد الجسم على هضم الطعام وامتصاص معظم العناصر الغذائية؟",o:["القلب","الرئتان","الأمعاء الدقيقة","القصبة الهوائية"],e:"تتم معظم عملية امتصاص العناصر الغذائية في الأمعاء الدقيقة."},
+en:{q:"Which organ helps digest food and absorb most nutrients?",o:["Heart","Lungs","Small intestine","Trachea"],e:"Most nutrient absorption takes place in the small intestine."},
+fr:{q:"Quel organe aide à digérer les aliments et à absorber la plupart des nutriments ?",o:["Le cœur","Les poumons","L'intestin grêle","La trachée"],e:"La majeure partie de l'absorption des nutriments se fait dans l'intestin grêle."},
+es:{q:"¿Qué órgano ayuda a digerir los alimentos y absorber la mayoría de los nutrientes?",o:["Corazón","Pulmones","Intestino delgado","Tráquea"],e:"La mayor parte de la absorción de nutrientes ocurre en el intestino delgado."},
+de:{q:"Welches Organ hilft bei der Verdauung und nimmt die meisten Nährstoffe auf?",o:["Herz","Lunge","Dünndarm","Luftröhre"],e:"Die meisten Nährstoffe werden im Dünndarm aufgenommen."},
+tr:{q:"Besinlerin sindirilmesine ve çoğu besin maddesinin emilmesine hangi organ yardımcı olur?",o:["Kalp","Akciğerler","İnce bağırsak","Soluk borusu"],e:"Besin maddelerinin çoğu ince bağırsakta emilir."}
+}
+},
+{
+id:"science-easy-042",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم وحدة قياس درجة الحرارة في النظام الدولي للوحدات؟",o:["المتر","الكلفن","اللتر","الغرام"],e:"الكلفن هو وحدة قياس درجة الحرارة الأساسية في النظام الدولي للوحدات."},
+en:{q:"What is the SI unit of temperature?",o:["Meter","Kelvin","Liter","Gram"],e:"The kelvin is the SI base unit of temperature."},
+fr:{q:"Quelle est l'unité de température du Système international ?",o:["Mètre","Kelvin","Litre","Gramme"],e:"Le kelvin est l'unité de base de température du Système international."},
+es:{q:"¿Cuál es la unidad de temperatura del Sistema Internacional?",o:["Metro","Kelvin","Litro","Gramo"],e:"El kelvin es la unidad básica de temperatura del Sistema Internacional."},
+de:{q:"Was ist die SI-Einheit der Temperatur?",o:["Meter","Kelvin","Liter","Gramm"],e:"Das Kelvin ist die SI-Basiseinheit der Temperatur."},
+tr:{q:"Uluslararası Birim Sistemi'nde sıcaklık birimi nedir?",o:["Metre","Kelvin","Litre","Gram"],e:"Kelvin, Uluslararası Birim Sistemi'ndeki temel sıcaklık birimidir."}
+}
+},
+{
+id:"science-easy-043",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"أي جزء من النبات يتحول غالباً إلى ثمرة بعد الإخصاب؟",o:["المبيض في الزهرة","الجذر","الساق","الورقة"],e:"يتطور مبيض الزهرة بعد الإخصاب غالباً إلى ثمرة تحتوي على البذور."},
+en:{q:"Which part of a plant usually develops into a fruit after fertilization?",o:["The flower's ovary","The root","The stem","The leaf"],e:"After fertilization, the flower's ovary usually develops into a fruit containing seeds."},
+fr:{q:"Quelle partie de la plante devient généralement un fruit après la fécondation ?",o:["L'ovaire de la fleur","La racine","La tige","La feuille"],e:"Après la fécondation, l'ovaire de la fleur devient généralement un fruit contenant des graines."},
+es:{q:"¿Qué parte de la planta suele convertirse en fruto después de la fecundación?",o:["El ovario de la flor","La raíz","El tallo","La hoja"],e:"Después de la fecundación, el ovario de la flor suele convertirse en un fruto con semillas."},
+de:{q:"Welcher Teil einer Pflanze entwickelt sich nach der Befruchtung meist zur Frucht?",o:["Der Fruchtknoten der Blüte","Die Wurzel","Der Stängel","Das Blatt"],e:"Nach der Befruchtung entwickelt sich der Fruchtknoten meist zu einer Frucht mit Samen."},
+tr:{q:"Döllenmeden sonra bitkinin hangi bölümü genellikle meyveye dönüşür?",o:["Çiçeğin yumurtalığı","Kök","Gövde","Yaprak"],e:"Döllenmeden sonra çiçeğin yumurtalığı genellikle tohumları içeren meyveye dönüşür."}
+}
+},
+{
+id:"science-easy-044",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم انتقال الحرارة عبر التلامس المباشر بين الأجسام؟",o:["الإشعاع","التبخر","التكاثف","التوصيل الحراري"],e:"يحدث التوصيل الحراري عندما تنتقل الطاقة الحرارية عبر التلامس بين المواد."},
+en:{q:"What is the transfer of heat through direct contact called?",o:["Radiation","Evaporation","Condensation","Conduction"],e:"Conduction transfers thermal energy through direct contact between materials."},
+fr:{q:"Comment appelle-t-on le transfert de chaleur par contact direct entre les objets ?",o:["Le rayonnement","L'évaporation","La condensation","La conduction thermique"],e:"La conduction thermique transfère l'énergie par contact direct entre les matériaux."},
+es:{q:"¿Cómo se llama la transferencia de calor mediante el contacto directo entre objetos?",o:["Radiación","Evaporación","Condensación","Conducción"],e:"La conducción transfiere energía térmica mediante el contacto directo entre materiales."},
+de:{q:"Wie nennt man die Wärmeübertragung durch direkten Kontakt zwischen Körpern?",o:["Strahlung","Verdunstung","Kondensation","Wärmeleitung"],e:"Bei der Wärmeleitung wird Wärmeenergie durch direkten Kontakt übertragen."},
+tr:{q:"Cisimler arasında doğrudan temas yoluyla gerçekleşen ısı aktarımına ne denir?",o:["Işıma","Buharlaşma","Yoğuşma","İletim"],e:"Isı iletimi, termal enerjinin maddeler arasında doğrudan temasla aktarılmasıdır."}
+}
+},
+{
+id:"science-easy-045",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما اسم أصغر وحدة بنائية ووظيفية في الكائنات الحية؟",o:["النسيج","العضو","الخلية","الجهاز"],e:"الخلية هي أصغر وحدة بنائية ووظيفية في الكائنات الحية."},
+en:{q:"What is the smallest structural and functional unit of living organisms?",o:["Tissue","Organ","Cell","System"],e:"The cell is the smallest structural and functional unit of living organisms."},
+fr:{q:"Quelle est la plus petite unité structurale et fonctionnelle des êtres vivants ?",o:["Le tissu","L'organe","La cellule","Le système"],e:"La cellule est la plus petite unité structurale et fonctionnelle des êtres vivants."},
+es:{q:"¿Cuál es la unidad estructural y funcional más pequeña de los seres vivos?",o:["Tejido","Órgano","Célula","Sistema"],e:"La célula es la unidad estructural y funcional más pequeña de los seres vivos."},
+de:{q:"Was ist die kleinste strukturelle und funktionelle Einheit eines Lebewesens?",o:["Gewebe","Organ","Zelle","System"],e:"Die Zelle ist die kleinste strukturelle und funktionelle Einheit eines Lebewesens."},
+tr:{q:"Canlıların en küçük yapısal ve işlevsel birimi nedir?",o:["Doku","Organ","Hücre","Sistem"],e:"Hücre, canlıların en küçük yapısal ve işlevsel birimidir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-easy-046",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"أي كوكب هو الأكبر حجماً في المجموعة الشمسية؟",o:["زحل","المشتري","الأرض","نبتون"],e:"المشتري هو أكبر كواكب المجموعة الشمسية."},
+en:{q:"Which planet is the largest in the Solar System?",o:["Saturn","Jupiter","Earth","Neptune"],e:"Jupiter is the largest planet in the Solar System."},
+fr:{q:"Quelle est la plus grande planète du Système solaire ?",o:["Saturne","Jupiter","La Terre","Neptune"],e:"Jupiter est la plus grande planète du Système solaire."},
+es:{q:"¿Cuál es el planeta más grande del sistema solar?",o:["Saturno","Júpiter","La Tierra","Neptuno"],e:"Júpiter es el planeta más grande del sistema solar."},
+de:{q:"Welcher Planet ist der größte im Sonnensystem?",o:["Saturn","Jupiter","Erde","Neptun"],e:"Jupiter ist der größte Planet im Sonnensystem."},
+tr:{q:"Güneş Sistemi'nin en büyük gezegeni hangisidir?",o:["Satürn","Jüpiter","Dünya","Neptün"],e:"Jüpiter, Güneş Sistemi'nin en büyük gezegenidir."}
+}
+},
+{
+id:"science-easy-047",c:"علوم",level:"سهل",a:2,
+translations:{
+ar:{q:"ما العضو الذي ينقي الدم من الفضلات ويساعد على إنتاج البول؟",o:["القلب","الكبد","الكليتان","الرئتان"],e:"تعمل الكليتان على تصفية الدم من الفضلات والمساعدة على إنتاج البول."},
+en:{q:"Which organ filters waste from the blood and helps produce urine?",o:["Heart","Liver","Kidneys","Lungs"],e:"The kidneys filter waste from the blood and help produce urine."},
+fr:{q:"Quel organe filtre les déchets du sang et aide à produire l'urine ?",o:["Le cœur","Le foie","Les reins","Les poumons"],e:"Les reins filtrent les déchets du sang et contribuent à produire l'urine."},
+es:{q:"¿Qué órgano filtra los desechos de la sangre y ayuda a producir la orina?",o:["Corazón","Hígado","Riñones","Pulmones"],e:"Los riñones filtran los desechos de la sangre y ayudan a producir la orina."},
+de:{q:"Welches Organ filtert Abfallstoffe aus dem Blut und hilft bei der Urinbildung?",o:["Herz","Leber","Nieren","Lunge"],e:"Die Nieren filtern Abfallstoffe aus dem Blut und helfen bei der Urinbildung."},
+tr:{q:"Kandaki atıkları süzen ve idrar üretimine yardımcı olan organ hangisidir?",o:["Kalp","Karaciğer","Böbrekler","Akciğerler"],e:"Böbrekler kandaki atıkları süzer ve idrar üretimine yardımcı olur."}
+}
+},
+{
+id:"science-easy-048",c:"علوم",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم المسار الذي يسلكه كوكب حول نجم؟",o:["المدار","المجرة","المحور","السديم"],e:"المدار هو المسار الذي يتحرك فيه جسم سماوي حول جسم آخر بفعل الجاذبية."},
+en:{q:"What is the path a planet follows around a star called?",o:["Orbit","Galaxy","Axis","Nebula"],e:"An orbit is the path a celestial object follows around another object due to gravity."},
+fr:{q:"Comment appelle-t-on le trajet suivi par une planète autour d'une étoile ?",o:["Une orbite","Une galaxie","Un axe","Une nébuleuse"],e:"Une orbite est le trajet d'un objet céleste autour d'un autre sous l'effet de la gravité."},
+es:{q:"¿Cómo se llama el camino que sigue un planeta alrededor de una estrella?",o:["Órbita","Galaxia","Eje","Nebulosa"],e:"Una órbita es el recorrido de un cuerpo celeste alrededor de otro debido a la gravedad."},
+de:{q:"Wie nennt man die Bahn, auf der sich ein Planet um einen Stern bewegt?",o:["Umlaufbahn","Galaxie","Achse","Nebel"],e:"Eine Umlaufbahn ist der Weg eines Himmelskörpers um einen anderen aufgrund der Schwerkraft."},
+tr:{q:"Bir gezegenin bir yıldızın etrafında izlediği yola ne denir?",o:["Yörünge","Galaksi","Eksen","Bulutsu"],e:"Yörünge, bir gök cisminin yer çekimi etkisiyle başka bir cismin etrafında izlediği yoldur."}
+}
+},
+{
+id:"science-easy-049",c:"علوم",level:"سهل",a:3,
+translations:{
+ar:{q:"أي من هذه الحيوانات يُعد من البرمائيات؟",o:["النسر","السلحفاة","الدلفين","الضفدع"],e:"الضفدع من البرمائيات، ويمكنه العيش في الماء وعلى اليابسة خلال مراحل حياته."},
+en:{q:"Which of these animals is an amphibian?",o:["Eagle","Turtle","Dolphin","Frog"],e:"A frog is an amphibian and can live in water and on land during its life cycle."},
+fr:{q:"Lequel de ces animaux est un amphibien ?",o:["L'aigle","La tortue","Le dauphin","La grenouille"],e:"La grenouille est un amphibien qui peut vivre dans l'eau et sur la terre au cours de sa vie."},
+es:{q:"¿Cuál de estos animales es un anfibio?",o:["Águila","Tortuga","Delfín","Rana"],e:"La rana es un anfibio que puede vivir en el agua y en la tierra durante su ciclo de vida."},
+de:{q:"Welches dieser Tiere ist eine Amphibie?",o:["Adler","Schildkröte","Delfin","Frosch"],e:"Der Frosch ist eine Amphibie und kann im Laufe seines Lebens im Wasser und an Land leben."},
+tr:{q:"Bu hayvanlardan hangisi bir amfibidir?",o:["Kartal","Kaplumbağa","Yunus","Kurbağa"],e:"Kurbağa bir amfibidir ve yaşam döngüsü boyunca suda ve karada yaşayabilir."}
+}
+},
+{
+id:"science-easy-050",c:"علوم",level:"سهل",a:1,
+translations:{
+ar:{q:"ما اسم الجهاز الذي يستخدمه الطبيب للاستماع إلى نبضات القلب؟",o:["المجهر","السماعة الطبية","البارومتر","الترمومتر"],e:"تُستخدم السماعة الطبية للاستماع إلى أصوات القلب والرئتين."},
+en:{q:"What instrument does a doctor use to listen to heartbeats?",o:["Microscope","Stethoscope","Barometer","Thermometer"],e:"A stethoscope is used to listen to heart and lung sounds."},
+fr:{q:"Quel instrument le médecin utilise-t-il pour écouter les battements du cœur ?",o:["Microscope","Stéthoscope","Baromètre","Thermomètre"],e:"Le stéthoscope sert à écouter les sons du cœur et des poumons."},
+es:{q:"¿Qué instrumento utiliza un médico para escuchar los latidos del corazón?",o:["Microscopio","Estetoscopio","Barómetro","Termómetro"],e:"El estetoscopio se utiliza para escuchar los sonidos del corazón y los pulmones."},
+de:{q:"Welches Instrument benutzt ein Arzt, um Herzschläge abzuhören?",o:["Mikroskop","Stethoskop","Barometer","Thermometer"],e:"Mit einem Stethoskop hört man Herz- und Lungengeräusche ab."},
+tr:{q:"Doktor kalp atışlarını dinlemek için hangi aleti kullanır?",o:["Mikroskop","Stetoskop","Barometre","Termometre"],e:"Stetoskop, kalp ve akciğer seslerini dinlemek için kullanılır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-001",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما أكبر محيط في العالم؟",o:["المحيط الأطلسي","المحيط الهادئ","المحيط الهندي","المحيط المتجمد الشمالي"],e:"المحيط الهادئ هو أكبر محيط على سطح الأرض."},
+en:{q:"What is the largest ocean in the world?",o:["Atlantic Ocean","Pacific Ocean","Indian Ocean","Arctic Ocean"],e:"The Pacific Ocean is the largest ocean on Earth."},
+fr:{q:"Quel est le plus grand océan du monde ?",o:["Océan Atlantique","Océan Pacifique","Océan Indien","Océan Arctique"],e:"L'océan Pacifique est le plus grand océan de la Terre."},
+es:{q:"¿Cuál es el océano más grande del mundo?",o:["Océano Atlántico","Océano Pacífico","Océano Índico","Océano Ártico"],e:"El océano Pacífico es el más grande de la Tierra."},
+de:{q:"Welcher ist der größte Ozean der Welt?",o:["Atlantischer Ozean","Pazifischer Ozean","Indischer Ozean","Arktischer Ozean"],e:"Der Pazifische Ozean ist der größte Ozean der Erde."},
+tr:{q:"Dünyanın en büyük okyanusu hangisidir?",o:["Atlas Okyanusu","Pasifik Okyanusu","Hint Okyanusu","Arktik Okyanusu"],e:"Pasifik Okyanusu, Dünya'nın en büyük okyanusudur."}
+}
+},
+{
+id:"geography-easy-002",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"في أي قارة تقع دولة مصر؟",o:["آسيا","أوروبا","أفريقيا","أمريكا الجنوبية"],e:"تقع معظم أراضي مصر في قارة أفريقيا، بينما تقع شبه جزيرة سيناء في آسيا."},
+en:{q:"On which continent is Egypt located?",o:["Asia","Europe","Africa","South America"],e:"Most of Egypt is in Africa, while the Sinai Peninsula is in Asia."},
+fr:{q:"Sur quel continent se trouve l'Égypte ?",o:["Asie","Europe","Afrique","Amérique du Sud"],e:"La majeure partie de l'Égypte se trouve en Afrique, tandis que la péninsule du Sinaï est en Asie."},
+es:{q:"¿En qué continente se encuentra Egipto?",o:["Asia","Europa","África","América del Sur"],e:"La mayor parte de Egipto está en África, mientras que la península del Sinaí está en Asia."},
+de:{q:"Auf welchem Kontinent liegt Ägypten?",o:["Asien","Europa","Afrika","Südamerika"],e:"Der größte Teil Ägyptens liegt in Afrika, während die Sinai-Halbinsel in Asien liegt."},
+tr:{q:"Mısır hangi kıtada yer alır?",o:["Asya","Avrupa","Afrika","Güney Amerika"],e:"Mısır'ın büyük bölümü Afrika'dadır; Sina Yarımadası ise Asya'da bulunur."}
+}
+},
+{
+id:"geography-easy-003",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"ما عاصمة فرنسا؟",o:["باريس","روما","مدريد","برلين"],e:"باريس هي عاصمة فرنسا وأكبر مدنها."},
+en:{q:"What is the capital of France?",o:["Paris","Rome","Madrid","Berlin"],e:"Paris is the capital and largest city of France."},
+fr:{q:"Quelle est la capitale de la France ?",o:["Paris","Rome","Madrid","Berlin"],e:"Paris est la capitale et la plus grande ville de France."},
+es:{q:"¿Cuál es la capital de Francia?",o:["París","Roma","Madrid","Berlín"],e:"París es la capital y la ciudad más grande de Francia."},
+de:{q:"Was ist die Hauptstadt Frankreichs?",o:["Paris","Rom","Madrid","Berlin"],e:"Paris ist die Hauptstadt und größte Stadt Frankreichs."},
+tr:{q:"Fransa'nın başkenti neresidir?",o:["Paris","Roma","Madrid","Berlin"],e:"Paris, Fransa'nın başkenti ve en büyük şehridir."}
+}
+},
+{
+id:"geography-easy-004",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"ما أعلى جبل في العالم فوق مستوى سطح البحر؟",o:["جبل كليمنجارو","جبل الألب","جبل إيفرست الصغير","جبل إيفرست"],e:"يُعد جبل إيفرست أعلى قمة جبلية فوق مستوى سطح البحر."},
+en:{q:"What is the highest mountain in the world above sea level?",o:["Mount Kilimanjaro","The Alps","A smaller Everest peak","Mount Everest"],e:"Mount Everest is the highest mountain peak above sea level."},
+fr:{q:"Quelle est la plus haute montagne du monde au-dessus du niveau de la mer ?",o:["Le Kilimandjaro","Les Alpes","Un sommet inférieur de l'Everest","L'Everest"],e:"L'Everest est le plus haut sommet du monde au-dessus du niveau de la mer."},
+es:{q:"¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",o:["Monte Kilimanjaro","Los Alpes","Una cima menor del Everest","Monte Everest"],e:"El Everest es la cumbre más alta del mundo sobre el nivel del mar."},
+de:{q:"Welcher Berg ist über dem Meeresspiegel der höchste der Welt?",o:["Kilimandscharo","Die Alpen","Ein niedrigerer Everest-Gipfel","Mount Everest"],e:"Der Mount Everest ist der höchste Berggipfel über dem Meeresspiegel."},
+tr:{q:"Deniz seviyesinden dünyanın en yüksek dağı hangisidir?",o:["Kilimanjaro Dağı","Alpler","Everest'in daha alçak bir zirvesi","Everest Dağı"],e:"Everest Dağı, deniz seviyesinden dünyanın en yüksek zirvesidir."}
+}
+},
+{
+id:"geography-easy-005",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"أي دولة تشتهر بشكلها الذي يشبه الحذاء على الخريطة؟",o:["اليونان","إيطاليا","البرتغال","النرويج"],e:"تشتهر إيطاليا بشكل شبه الجزيرة الإيطالية الذي يشبه الحذاء."},
+en:{q:"Which country is famous for having a boot-like shape on the map?",o:["Greece","Italy","Portugal","Norway"],e:"Italy is famous for the boot-like shape of the Italian Peninsula."},
+fr:{q:"Quel pays est célèbre pour sa forme de botte sur la carte ?",o:["La Grèce","L'Italie","Le Portugal","La Norvège"],e:"L'Italie est célèbre pour la forme de botte de sa péninsule."},
+es:{q:"¿Qué país es famoso por tener forma de bota en el mapa?",o:["Grecia","Italia","Portugal","Noruega"],e:"Italia es famosa por la forma de bota de su península."},
+de:{q:"Welches Land ist für seine Stiefelform auf der Karte bekannt?",o:["Griechenland","Italien","Portugal","Norwegen"],e:"Italien ist für die stiefelförmige Gestalt seiner Halbinsel bekannt."},
+tr:{q:"Haritada çizme şeklini andırmasıyla ünlü ülke hangisidir?",o:["Yunanistan","İtalya","Portekiz","Norveç"],e:"İtalya, yarımadasının çizme şeklini andırmasıyla ünlüdür."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-006",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة المملكة العربية السعودية؟",o:["جدة","مكة المكرمة","الرياض","الدمام"],e:"الرياض هي عاصمة المملكة العربية السعودية."},
+en:{q:"What is the capital of Saudi Arabia?",o:["Jeddah","Mecca","Riyadh","Dammam"],e:"Riyadh is the capital of Saudi Arabia."},
+fr:{q:"Quelle est la capitale de l'Arabie saoudite ?",o:["Djeddah","La Mecque","Riyad","Dammam"],e:"Riyad est la capitale de l'Arabie saoudite."},
+es:{q:"¿Cuál es la capital de Arabia Saudita?",o:["Yeda","La Meca","Riad","Dammam"],e:"Riad es la capital de Arabia Saudita."},
+de:{q:"Was ist die Hauptstadt Saudi-Arabiens?",o:["Dschidda","Mekka","Riad","Dammam"],e:"Riad ist die Hauptstadt Saudi-Arabiens."},
+tr:{q:"Suudi Arabistan'ın başkenti neresidir?",o:["Cidde","Mekke","Riyad","Dammam"],e:"Riyad, Suudi Arabistan'ın başkentidir."}
+}
+},
+{
+id:"geography-easy-007",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"ما القارة التي تقع فيها البرازيل؟",o:["أمريكا الجنوبية","أفريقيا","آسيا","أوروبا"],e:"تقع البرازيل في قارة أمريكا الجنوبية."},
+en:{q:"On which continent is Brazil located?",o:["South America","Africa","Asia","Europe"],e:"Brazil is located in South America."},
+fr:{q:"Sur quel continent se trouve le Brésil ?",o:["Amérique du Sud","Afrique","Asie","Europe"],e:"Le Brésil se trouve en Amérique du Sud."},
+es:{q:"¿En qué continente se encuentra Brasil?",o:["América del Sur","África","Asia","Europa"],e:"Brasil se encuentra en América del Sur."},
+de:{q:"Auf welchem Kontinent liegt Brasilien?",o:["Südamerika","Afrika","Asien","Europa"],e:"Brasilien liegt in Südamerika."},
+tr:{q:"Brezilya hangi kıtada yer alır?",o:["Güney Amerika","Afrika","Asya","Avrupa"],e:"Brezilya, Güney Amerika'da yer alır."}
+}
+},
+{
+id:"geography-easy-008",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"ما عاصمة اليابان؟",o:["أوساكا","كيوتو","هيروشيما","طوكيو"],e:"طوكيو هي عاصمة اليابان."},
+en:{q:"What is the capital of Japan?",o:["Osaka","Kyoto","Hiroshima","Tokyo"],e:"Tokyo is the capital of Japan."},
+fr:{q:"Quelle est la capitale du Japon ?",o:["Osaka","Kyoto","Hiroshima","Tokyo"],e:"Tokyo est la capitale du Japon."},
+es:{q:"¿Cuál es la capital de Japón?",o:["Osaka","Kioto","Hiroshima","Tokio"],e:"Tokio es la capital de Japón."},
+de:{q:"Was ist die Hauptstadt Japans?",o:["Osaka","Kyoto","Hiroshima","Tokio"],e:"Tokio ist die Hauptstadt Japans."},
+tr:{q:"Japonya'nın başkenti neresidir?",o:["Osaka","Kyoto","Hiroşima","Tokyo"],e:"Tokyo, Japonya'nın başkentidir."}
+}
+},
+{
+id:"geography-easy-009",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"أي بحر يفصل بين قارة أفريقيا وشبه الجزيرة العربية؟",o:["البحر المتوسط","البحر الأحمر","بحر قزوين","بحر العرب"],e:"يقع البحر الأحمر بين شمال شرق أفريقيا وشبه الجزيرة العربية."},
+en:{q:"Which sea separates Africa from the Arabian Peninsula?",o:["Mediterranean Sea","Red Sea","Caspian Sea","Arabian Sea"],e:"The Red Sea lies between northeastern Africa and the Arabian Peninsula."},
+fr:{q:"Quelle mer sépare l'Afrique de la péninsule Arabique ?",o:["La mer Méditerranée","La mer Rouge","La mer Caspienne","La mer d'Arabie"],e:"La mer Rouge se situe entre le nord-est de l'Afrique et la péninsule Arabique."},
+es:{q:"¿Qué mar separa África de la península arábiga?",o:["Mar Mediterráneo","Mar Rojo","Mar Caspio","Mar Arábigo"],e:"El mar Rojo se encuentra entre el noreste de África y la península arábiga."},
+de:{q:"Welches Meer trennt Afrika von der Arabischen Halbinsel?",o:["Mittelmeer","Rotes Meer","Kaspisches Meer","Arabisches Meer"],e:"Das Rote Meer liegt zwischen Nordostafrika und der Arabischen Halbinsel."},
+tr:{q:"Afrika ile Arap Yarımadası'nı hangi deniz ayırır?",o:["Akdeniz","Kızıldeniz","Hazar Denizi","Umman Denizi"],e:"Kızıldeniz, Afrika'nın kuzeydoğusu ile Arap Yarımadası arasında yer alır."}
+}
+},
+{
+id:"geography-easy-010",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة لبنان؟",o:["طرابلس","صيدا","بيروت","زحلة"],e:"بيروت هي عاصمة لبنان."},
+en:{q:"What is the capital of Lebanon?",o:["Tripoli","Sidon","Beirut","Zahle"],e:"Beirut is the capital of Lebanon."},
+fr:{q:"Quelle est la capitale du Liban ?",o:["Tripoli","Saïda","Beyrouth","Zahlé"],e:"Beyrouth est la capitale du Liban."},
+es:{q:"¿Cuál es la capital del Líbano?",o:["Trípoli","Sidón","Beirut","Zahle"],e:"Beirut es la capital del Líbano."},
+de:{q:"Was ist die Hauptstadt des Libanon?",o:["Tripoli","Sidon","Beirut","Zahle"],e:"Beirut ist die Hauptstadt des Libanon."},
+tr:{q:"Lübnan'ın başkenti neresidir?",o:["Trablus","Sayda","Beyrut","Zahle"],e:"Beyrut, Lübnan'ın başkentidir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-011",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما أكبر محيط في العالم؟",o:["المحيط الأطلسي","المحيط الهادئ","المحيط الهندي","المحيط المتجمد الشمالي"],e:"المحيط الهادئ هو أكبر محيطات العالم."},
+en:{q:"What is the largest ocean in the world?",o:["Atlantic Ocean","Pacific Ocean","Indian Ocean","Arctic Ocean"],e:"The Pacific Ocean is the largest ocean in the world."},
+fr:{q:"Quel est le plus grand océan du monde ?",o:["Océan Atlantique","Océan Pacifique","Océan Indien","Océan Arctique"],e:"L'océan Pacifique est le plus grand océan du monde."},
+es:{q:"¿Cuál es el océano más grande del mundo?",o:["Océano Atlántico","Océano Pacífico","Océano Índico","Océano Ártico"],e:"El océano Pacífico es el más grande del mundo."},
+de:{q:"Welcher ist der größte Ozean der Welt?",o:["Atlantischer Ozean","Pazifischer Ozean","Indischer Ozean","Arktischer Ozean"],e:"Der Pazifische Ozean ist der größte Ozean der Welt."},
+tr:{q:"Dünyanın en büyük okyanusu hangisidir?",o:["Atlas Okyanusu","Pasifik Okyanusu","Hint Okyanusu","Arktik Okyanusu"],e:"Pasifik Okyanusu dünyanın en büyük okyanusudur."}
+}
+},
+{
+id:"geography-easy-012",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"في أي قارة تقع مصر؟",o:["أفريقيا","آسيا","أوروبا","أمريكا الجنوبية"],e:"تقع معظم مساحة مصر في قارة أفريقيا."},
+en:{q:"On which continent is Egypt located?",o:["Africa","Asia","Europe","South America"],e:"Most of Egypt is located in Africa."},
+fr:{q:"Sur quel continent se trouve l'Égypte ?",o:["Afrique","Asie","Europe","Amérique du Sud"],e:"La majeure partie de l'Égypte se trouve en Afrique."},
+es:{q:"¿En qué continente se encuentra Egipto?",o:["África","Asia","Europa","América del Sur"],e:"La mayor parte de Egipto se encuentra en África."},
+de:{q:"Auf welchem Kontinent liegt Ägypten?",o:["Afrika","Asien","Europa","Südamerika"],e:"Der größte Teil Ägyptens liegt in Afrika."},
+tr:{q:"Mısır hangi kıtada yer alır?",o:["Afrika","Asya","Avrupa","Güney Amerika"],e:"Mısır'ın büyük bölümü Afrika'da yer alır."}
+}
+},
+{
+id:"geography-easy-013",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"في أي قارة يقع نهر الأمازون؟",o:["أفريقيا","آسيا","أمريكا الجنوبية","أوروبا"],e:"يجري نهر الأمازون في أمريكا الجنوبية."},
+en:{q:"On which continent is the Amazon River located?",o:["Africa","Asia","South America","Europe"],e:"The Amazon River flows through South America."},
+fr:{q:"Sur quel continent se trouve le fleuve Amazone ?",o:["Afrique","Asie","Amérique du Sud","Europe"],e:"Le fleuve Amazone traverse l'Amérique du Sud."},
+es:{q:"¿En qué continente se encuentra el río Amazonas?",o:["África","Asia","América del Sur","Europa"],e:"El río Amazonas atraviesa América del Sur."},
+de:{q:"Auf welchem Kontinent liegt der Amazonas?",o:["Afrika","Asien","Südamerika","Europa"],e:"Der Amazonas fließt durch Südamerika."},
+tr:{q:"Amazon Nehri hangi kıtada bulunur?",o:["Afrika","Asya","Güney Amerika","Avrupa"],e:"Amazon Nehri Güney Amerika'dan geçer."}
+}
+},
+{
+id:"geography-easy-014",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"في أي اتجاه تشرق الشمس؟",o:["الغرب","الشرق","الشمال","الجنوب"],e:"تشرق الشمس من جهة الشرق."},
+en:{q:"In which direction does the sun rise?",o:["West","East","North","South"],e:"The sun rises in the east."},
+fr:{q:"Dans quelle direction le soleil se lève-t-il ?",o:["Ouest","Est","Nord","Sud"],e:"Le soleil se lève à l'est."},
+es:{q:"¿En qué dirección sale el sol?",o:["Oeste","Este","Norte","Sur"],e:"El sol sale por el este."},
+de:{q:"In welcher Himmelsrichtung geht die Sonne auf?",o:["Westen","Osten","Norden","Süden"],e:"Die Sonne geht im Osten auf."},
+tr:{q:"Güneş hangi yönden doğar?",o:["Batı","Doğu","Kuzey","Güney"],e:"Güneş doğudan doğar."}
+}
+},
+{
+id:"geography-easy-015",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"ماذا نسمّي قطعة اليابسة المحاطة بالماء من جميع الجهات؟",o:["شبه جزيرة","سهل","وادي","جزيرة"],e:"الجزيرة قطعة يابسة تحيط بها المياه من جميع الجهات."},
+en:{q:"What do we call a piece of land surrounded by water on all sides?",o:["Peninsula","Plain","Valley","Island"],e:"An island is a piece of land surrounded by water on all sides."},
+fr:{q:"Comment appelle-t-on une terre entourée d'eau de tous les côtés ?",o:["Péninsule","Plaine","Vallée","Île"],e:"Une île est une terre entourée d'eau de tous les côtés."},
+es:{q:"¿Cómo se llama una porción de tierra rodeada de agua por todos lados?",o:["Península","Llanura","Valle","Isla"],e:"Una isla es una porción de tierra rodeada de agua por todos lados."},
+de:{q:"Wie nennt man ein Stück Land, das auf allen Seiten von Wasser umgeben ist?",o:["Halbinsel","Ebene","Tal","Insel"],e:"Eine Insel ist ein Stück Land, das vollständig von Wasser umgeben ist."},
+tr:{q:"Her tarafı sularla çevrili kara parçasına ne denir?",o:["Yarımada","Ova","Vadi","Ada"],e:"Ada, her tarafı sularla çevrili kara parçasıdır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-016",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما عاصمة فرنسا؟",o:["روما","باريس","مدريد","برلين"],e:"باريس هي عاصمة فرنسا."},
+en:{q:"What is the capital of France?",o:["Rome","Paris","Madrid","Berlin"],e:"Paris is the capital of France."},
+fr:{q:"Quelle est la capitale de la France ?",o:["Rome","Paris","Madrid","Berlin"],e:"Paris est la capitale de la France."},
+es:{q:"¿Cuál es la capital de Francia?",o:["Roma","París","Madrid","Berlín"],e:"París es la capital de Francia."},
+de:{q:"Was ist die Hauptstadt von Frankreich?",o:["Rom","Paris","Madrid","Berlin"],e:"Paris ist die Hauptstadt Frankreichs."},
+tr:{q:"Fransa'nın başkenti neresidir?",o:["Roma","Paris","Madrid","Berlin"],e:"Paris, Fransa'nın başkentidir."}
+}
+},
+{
+id:"geography-easy-017",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما أكبر قارة في العالم من حيث المساحة؟",o:["أفريقيا","أوروبا","آسيا","أستراليا"],e:"آسيا هي أكبر قارات العالم مساحةً."},
+en:{q:"What is the largest continent by area?",o:["Africa","Europe","Asia","Australia"],e:"Asia is the largest continent by area."},
+fr:{q:"Quel est le plus grand continent en superficie ?",o:["Afrique","Europe","Asie","Australie"],e:"L'Asie est le plus grand continent en superficie."},
+es:{q:"¿Cuál es el continente más grande por superficie?",o:["África","Europa","Asia","Australia"],e:"Asia es el continente más grande por superficie."},
+de:{q:"Welcher ist der flächenmäßig größte Kontinent?",o:["Afrika","Europa","Asien","Australien"],e:"Asien ist der flächenmäßig größte Kontinent."},
+tr:{q:"Yüzölçümü bakımından dünyanın en büyük kıtası hangisidir?",o:["Afrika","Avrupa","Asya","Avustralya"],e:"Asya, yüzölçümü bakımından dünyanın en büyük kıtasıdır."}
+}
+},
+{
+id:"geography-easy-018",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"ما عاصمة العراق؟",o:["بغداد","دمشق","عمّان","بيروت"],e:"بغداد هي عاصمة العراق."},
+en:{q:"What is the capital of Iraq?",o:["Baghdad","Damascus","Amman","Beirut"],e:"Baghdad is the capital of Iraq."},
+fr:{q:"Quelle est la capitale de l'Irak ?",o:["Bagdad","Damas","Amman","Beyrouth"],e:"Bagdad est la capitale de l'Irak."},
+es:{q:"¿Cuál es la capital de Irak?",o:["Bagdad","Damasco","Amán","Beirut"],e:"Bagdad es la capital de Irak."},
+de:{q:"Was ist die Hauptstadt des Irak?",o:["Bagdad","Damaskus","Amman","Beirut"],e:"Bagdad ist die Hauptstadt des Irak."},
+tr:{q:"Irak'ın başkenti neresidir?",o:["Bağdat","Şam","Amman","Beyrut"],e:"Bağdat, Irak'ın başkentidir."}
+}
+},
+{
+id:"geography-easy-019",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"أي دولة تُعرف بأنها بلد الأهرامات؟",o:["اليونان","الهند","المكسيك","مصر"],e:"تشتهر مصر بأهرامات الجيزة القديمة."},
+en:{q:"Which country is known as the land of the pyramids?",o:["Greece","India","Mexico","Egypt"],e:"Egypt is famous for the ancient Pyramids of Giza."},
+fr:{q:"Quel pays est connu comme le pays des pyramides ?",o:["Grèce","Inde","Mexique","Égypte"],e:"L'Égypte est célèbre pour les anciennes pyramides de Gizeh."},
+es:{q:"¿Qué país es conocido como el país de las pirámides?",o:["Grecia","India","México","Egipto"],e:"Egipto es famoso por las antiguas pirámides de Guiza."},
+de:{q:"Welches Land ist als das Land der Pyramiden bekannt?",o:["Griechenland","Indien","Mexiko","Ägypten"],e:"Ägypten ist berühmt für die alten Pyramiden von Gizeh."},
+tr:{q:"Piramitler ülkesi olarak bilinen ülke hangisidir?",o:["Yunanistan","Hindistan","Meksika","Mısır"],e:"Mısır, Gize'deki antik piramitleriyle ünlüdür."}
+}
+},
+{
+id:"geography-easy-020",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما البحر الذي يقع بين أوروبا وأفريقيا؟",o:["بحر العرب","البحر الأبيض المتوسط","بحر قزوين","بحر البلطيق"],e:"يقع البحر الأبيض المتوسط بين جنوب أوروبا وشمال أفريقيا."},
+en:{q:"Which sea lies between Europe and Africa?",o:["Arabian Sea","Mediterranean Sea","Caspian Sea","Baltic Sea"],e:"The Mediterranean Sea lies between southern Europe and northern Africa."},
+fr:{q:"Quelle mer se trouve entre l'Europe et l'Afrique ?",o:["Mer d'Arabie","Mer Méditerranée","Mer Caspienne","Mer Baltique"],e:"La mer Méditerranée se trouve entre le sud de l'Europe et le nord de l'Afrique."},
+es:{q:"¿Qué mar se encuentra entre Europa y África?",o:["Mar Arábigo","Mar Mediterráneo","Mar Caspio","Mar Báltico"],e:"El mar Mediterráneo se encuentra entre el sur de Europa y el norte de África."},
+de:{q:"Welches Meer liegt zwischen Europa und Afrika?",o:["Arabisches Meer","Mittelmeer","Kaspisches Meer","Ostsee"],e:"Das Mittelmeer liegt zwischen Südeuropa und Nordafrika."},
+tr:{q:"Avrupa ile Afrika arasında hangi deniz bulunur?",o:["Arap Denizi","Akdeniz","Hazar Denizi","Baltık Denizi"],e:"Akdeniz, Güney Avrupa ile Kuzey Afrika arasında bulunur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-021",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة إيطاليا؟",o:["باريس","أثينا","روما","لشبونة"],e:"روما هي عاصمة إيطاليا."},
+en:{q:"What is the capital of Italy?",o:["Paris","Athens","Rome","Lisbon"],e:"Rome is the capital of Italy."},
+fr:{q:"Quelle est la capitale de l'Italie ?",o:["Paris","Athènes","Rome","Lisbonne"],e:"Rome est la capitale de l'Italie."},
+es:{q:"¿Cuál es la capital de Italia?",o:["París","Atenas","Roma","Lisboa"],e:"Roma es la capital de Italia."},
+de:{q:"Was ist die Hauptstadt Italiens?",o:["Paris","Athen","Rom","Lissabon"],e:"Rom ist die Hauptstadt Italiens."},
+tr:{q:"İtalya'nın başkenti neresidir?",o:["Paris","Atina","Roma","Lizbon"],e:"Roma, İtalya'nın başkentidir."}
+}
+},
+{
+id:"geography-easy-022",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"أي دولة تقع فيها مدينة إسطنبول؟",o:["تركيا","اليونان","بلغاريا","مصر"],e:"تقع إسطنبول في تركيا، وتمتد على قارتي أوروبا وآسيا."},
+en:{q:"In which country is the city of Istanbul located?",o:["Turkey","Greece","Bulgaria","Egypt"],e:"Istanbul is in Turkey and extends across Europe and Asia."},
+fr:{q:"Dans quel pays se trouve la ville d'Istanbul ?",o:["Turquie","Grèce","Bulgarie","Égypte"],e:"Istanbul se trouve en Turquie et s'étend sur l'Europe et l'Asie."},
+es:{q:"¿En qué país se encuentra la ciudad de Estambul?",o:["Turquía","Grecia","Bulgaria","Egipto"],e:"Estambul está en Turquía y se extiende entre Europa y Asia."},
+de:{q:"In welchem Land liegt die Stadt Istanbul?",o:["Türkei","Griechenland","Bulgarien","Ägypten"],e:"Istanbul liegt in der Türkei und erstreckt sich über Europa und Asien."},
+tr:{q:"İstanbul hangi ülkede bulunur?",o:["Türkiye","Yunanistan","Bulgaristan","Mısır"],e:"İstanbul Türkiye'dedir ve Avrupa ile Asya'ya yayılır."}
+}
+},
+{
+id:"geography-easy-023",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما عاصمة الأردن؟",o:["دمشق","عمّان","الرياض","القاهرة"],e:"عمّان هي عاصمة المملكة الأردنية الهاشمية."},
+en:{q:"What is the capital of Jordan?",o:["Damascus","Amman","Riyadh","Cairo"],e:"Amman is the capital of the Hashemite Kingdom of Jordan."},
+fr:{q:"Quelle est la capitale de la Jordanie ?",o:["Damas","Amman","Riyad","Le Caire"],e:"Amman est la capitale du Royaume hachémite de Jordanie."},
+es:{q:"¿Cuál es la capital de Jordania?",o:["Damasco","Amán","Riad","El Cairo"],e:"Amán es la capital del Reino Hachemita de Jordania."},
+de:{q:"Was ist die Hauptstadt Jordaniens?",o:["Damaskus","Amman","Riad","Kairo"],e:"Amman ist die Hauptstadt des Haschemitischen Königreichs Jordanien."},
+tr:{q:"Ürdün'ün başkenti neresidir?",o:["Şam","Amman","Riyad","Kahire"],e:"Amman, Ürdün Haşimi Krallığı'nın başkentidir."}
+}
+},
+{
+id:"geography-easy-024",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"أي قارة تقع فيها دولة الأرجنتين؟",o:["أفريقيا","أوروبا","آسيا","أمريكا الجنوبية"],e:"تقع الأرجنتين في الجزء الجنوبي من قارة أمريكا الجنوبية."},
+en:{q:"On which continent is Argentina located?",o:["Africa","Europe","Asia","South America"],e:"Argentina is located in the southern part of South America."},
+fr:{q:"Sur quel continent se trouve l'Argentine ?",o:["Afrique","Europe","Asie","Amérique du Sud"],e:"L'Argentine se trouve dans la partie sud de l'Amérique du Sud."},
+es:{q:"¿En qué continente se encuentra Argentina?",o:["África","Europa","Asia","América del Sur"],e:"Argentina se encuentra en la parte sur de América del Sur."},
+de:{q:"Auf welchem Kontinent liegt Argentinien?",o:["Afrika","Europa","Asien","Südamerika"],e:"Argentinien liegt im südlichen Teil Südamerikas."},
+tr:{q:"Arjantin hangi kıtada yer alır?",o:["Afrika","Avrupa","Asya","Güney Amerika"],e:"Arjantin, Güney Amerika'nın güney bölümünde yer alır."}
+}
+},
+{
+id:"geography-easy-025",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"ما عاصمة ألمانيا؟",o:["برلين","فيينا","بروكسل","أمستردام"],e:"برلين هي عاصمة ألمانيا."},
+en:{q:"What is the capital of Germany?",o:["Berlin","Vienna","Brussels","Amsterdam"],e:"Berlin is the capital of Germany."},
+fr:{q:"Quelle est la capitale de l'Allemagne ?",o:["Berlin","Vienne","Bruxelles","Amsterdam"],e:"Berlin est la capitale de l'Allemagne."},
+es:{q:"¿Cuál es la capital de Alemania?",o:["Berlín","Viena","Bruselas","Ámsterdam"],e:"Berlín es la capital de Alemania."},
+de:{q:"Was ist die Hauptstadt Deutschlands?",o:["Berlin","Wien","Brüssel","Amsterdam"],e:"Berlin ist die Hauptstadt Deutschlands."},
+tr:{q:"Almanya'nın başkenti neresidir?",o:["Berlin","Viyana","Brüksel","Amsterdam"],e:"Berlin, Almanya'nın başkentidir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-026",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة إسبانيا؟",o:["برشلونة","إشبيلية","مدريد","فالنسيا"],e:"مدريد هي عاصمة إسبانيا."},
+en:{q:"What is the capital of Spain?",o:["Barcelona","Seville","Madrid","Valencia"],e:"Madrid is the capital of Spain."},
+fr:{q:"Quelle est la capitale de l'Espagne ?",o:["Barcelone","Séville","Madrid","Valence"],e:"Madrid est la capitale de l'Espagne."},
+es:{q:"¿Cuál es la capital de España?",o:["Barcelona","Sevilla","Madrid","Valencia"],e:"Madrid es la capital de España."},
+de:{q:"Was ist die Hauptstadt Spaniens?",o:["Barcelona","Sevilla","Madrid","Valencia"],e:"Madrid ist die Hauptstadt Spaniens."},
+tr:{q:"İspanya'nın başkenti neresidir?",o:["Barselona","Sevilla","Madrid","Valensiya"],e:"Madrid, İspanya'nın başkentidir."}
+}
+},
+{
+id:"geography-easy-027",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"أي دولة تشتهر ببرج إيفل؟",o:["إيطاليا","فرنسا","ألمانيا","بريطانيا"],e:"يقع برج إيفل في العاصمة الفرنسية باريس."},
+en:{q:"Which country is famous for the Eiffel Tower?",o:["Italy","France","Germany","Britain"],e:"The Eiffel Tower is located in Paris, France."},
+fr:{q:"Quel pays est célèbre pour la tour Eiffel ?",o:["Italie","France","Allemagne","Grande-Bretagne"],e:"La tour Eiffel se trouve à Paris, en France."},
+es:{q:"¿Qué país es famoso por la Torre Eiffel?",o:["Italia","Francia","Alemania","Reino Unido"],e:"La Torre Eiffel se encuentra en París, Francia."},
+de:{q:"Welches Land ist für den Eiffelturm bekannt?",o:["Italien","Frankreich","Deutschland","Großbritannien"],e:"Der Eiffelturm steht in Paris, Frankreich."},
+tr:{q:"Eyfel Kulesi ile ünlü ülke hangisidir?",o:["İtalya","Fransa","Almanya","Britanya"],e:"Eyfel Kulesi Fransa'nın Paris şehrindedir."}
+}
+},
+{
+id:"geography-easy-028",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"ما عاصمة الصين؟",o:["بكين","شنغهاي","هونغ كونغ","نانجينغ"],e:"بكين هي عاصمة الصين."},
+en:{q:"What is the capital of China?",o:["Beijing","Shanghai","Hong Kong","Nanjing"],e:"Beijing is the capital of China."},
+fr:{q:"Quelle est la capitale de la Chine ?",o:["Pékin","Shanghai","Hong Kong","Nankin"],e:"Pékin est la capitale de la Chine."},
+es:{q:"¿Cuál es la capital de China?",o:["Pekín","Shanghái","Hong Kong","Nankín"],e:"Pekín es la capital de China."},
+de:{q:"Was ist die Hauptstadt Chinas?",o:["Peking","Shanghai","Hongkong","Nanjing"],e:"Peking ist die Hauptstadt Chinas."},
+tr:{q:"Çin'in başkenti neresidir?",o:["Pekin","Şanghay","Hong Kong","Nankin"],e:"Pekin, Çin'in başkentidir."}
+}
+},
+{
+id:"geography-easy-029",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"ما اسم الخط الوهمي الذي يقسم الأرض إلى نصفين شمالي وجنوبي؟",o:["خط غرينتش","مدار السرطان","مدار الجدي","خط الاستواء"],e:"خط الاستواء يقسم الأرض إلى نصفين شمالي وجنوبي."},
+en:{q:"What is the imaginary line that divides Earth into Northern and Southern Hemispheres?",o:["Greenwich Meridian","Tropic of Cancer","Tropic of Capricorn","Equator"],e:"The Equator divides Earth into the Northern and Southern Hemispheres."},
+fr:{q:"Quelle ligne imaginaire divise la Terre en hémisphères Nord et Sud ?",o:["Méridien de Greenwich","Tropique du Cancer","Tropique du Capricorne","Équateur"],e:"L'équateur divise la Terre en hémisphères Nord et Sud."},
+es:{q:"¿Qué línea imaginaria divide la Tierra en los hemisferios norte y sur?",o:["Meridiano de Greenwich","Trópico de Cáncer","Trópico de Capricornio","Ecuador"],e:"El ecuador divide la Tierra en los hemisferios norte y sur."},
+de:{q:"Welche gedachte Linie teilt die Erde in Nord- und Südhalbkugel?",o:["Nullmeridian","Wendekreis des Krebses","Wendekreis des Steinbocks","Äquator"],e:"Der Äquator teilt die Erde in Nord- und Südhalbkugel."},
+tr:{q:"Dünya'yı Kuzey ve Güney Yarımküre'ye ayıran hayali çizgi hangisidir?",o:["Greenwich Meridyeni","Yengeç Dönencesi","Oğlak Dönencesi","Ekvator"],e:"Ekvator, Dünya'yı Kuzey ve Güney Yarımküre'ye ayırır."}
+}
+},
+{
+id:"geography-easy-030",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"أي دولة تقع فيها مدينة مراكش؟",o:["تونس","الجزائر","المغرب","ليبيا"],e:"تقع مدينة مراكش في المملكة المغربية."},
+en:{q:"In which country is the city of Marrakesh located?",o:["Tunisia","Algeria","Morocco","Libya"],e:"Marrakesh is located in the Kingdom of Morocco."},
+fr:{q:"Dans quel pays se trouve la ville de Marrakech ?",o:["Tunisie","Algérie","Maroc","Libye"],e:"Marrakech se trouve au Royaume du Maroc."},
+es:{q:"¿En qué país se encuentra la ciudad de Marrakech?",o:["Túnez","Argelia","Marruecos","Libia"],e:"Marrakech se encuentra en el Reino de Marruecos."},
+de:{q:"In welchem Land liegt die Stadt Marrakesch?",o:["Tunesien","Algerien","Marokko","Libyen"],e:"Marrakesch liegt im Königreich Marokko."},
+tr:{q:"Marakeş şehri hangi ülkede bulunur?",o:["Tunus","Cezayir","Fas","Libya"],e:"Marakeş, Fas Krallığı'nda bulunur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-031",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما عاصمة أستراليا؟",o:["سيدني","كانبيرا","ملبورن","بيرث"],e:"كانبيرا هي عاصمة أستراليا."},
+en:{q:"What is the capital of Australia?",o:["Sydney","Canberra","Melbourne","Perth"],e:"Canberra is the capital of Australia."},
+fr:{q:"Quelle est la capitale de l'Australie ?",o:["Sydney","Canberra","Melbourne","Perth"],e:"Canberra est la capitale de l'Australie."},
+es:{q:"¿Cuál es la capital de Australia?",o:["Sídney","Canberra","Melbourne","Perth"],e:"Canberra es la capital de Australia."},
+de:{q:"Was ist die Hauptstadt Australiens?",o:["Sydney","Canberra","Melbourne","Perth"],e:"Canberra ist die Hauptstadt Australiens."},
+tr:{q:"Avustralya'nın başkenti neresidir?",o:["Sidney","Canberra","Melbourne","Perth"],e:"Canberra, Avustralya'nın başkentidir."}
+}
+},
+{
+id:"geography-easy-032",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم القارة المتجمدة الواقعة في أقصى جنوب الأرض؟",o:["أنتاركتيكا","أوروبا","آسيا","أفريقيا"],e:"أنتاركتيكا هي القارة القطبية الجنوبية."},
+en:{q:"What is the frozen continent at the southernmost part of Earth called?",o:["Antarctica","Europe","Asia","Africa"],e:"Antarctica is the continent surrounding the South Pole."},
+fr:{q:"Comment s'appelle le continent glacé situé à l'extrême sud de la Terre ?",o:["Antarctique","Europe","Asie","Afrique"],e:"L'Antarctique est le continent qui entoure le pôle Sud."},
+es:{q:"¿Cómo se llama el continente helado situado en el extremo sur de la Tierra?",o:["Antártida","Europa","Asia","África"],e:"La Antártida es el continente que rodea el Polo Sur."},
+de:{q:"Wie heißt der eisige Kontinent am äußersten Süden der Erde?",o:["Antarktika","Europa","Asien","Afrika"],e:"Antarktika ist der Kontinent rund um den Südpol."},
+tr:{q:"Dünya'nın en güneyinde bulunan buzlarla kaplı kıtanın adı nedir?",o:["Antarktika","Avrupa","Asya","Afrika"],e:"Antarktika, Güney Kutbu'nu çevreleyen kıtadır."}
+}
+},
+{
+id:"geography-easy-033",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة البرتغال؟",o:["مدريد","روما","لشبونة","أثينا"],e:"لشبونة هي عاصمة البرتغال."},
+en:{q:"What is the capital of Portugal?",o:["Madrid","Rome","Lisbon","Athens"],e:"Lisbon is the capital of Portugal."},
+fr:{q:"Quelle est la capitale du Portugal ?",o:["Madrid","Rome","Lisbonne","Athènes"],e:"Lisbonne est la capitale du Portugal."},
+es:{q:"¿Cuál es la capital de Portugal?",o:["Madrid","Roma","Lisboa","Atenas"],e:"Lisboa es la capital de Portugal."},
+de:{q:"Was ist die Hauptstadt Portugals?",o:["Madrid","Rom","Lissabon","Athen"],e:"Lissabon ist die Hauptstadt Portugals."},
+tr:{q:"Portekiz'in başkenti neresidir?",o:["Madrid","Roma","Lizbon","Atina"],e:"Lizbon, Portekiz'in başkentidir."}
+}
+},
+{
+id:"geography-easy-034",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"أي محيط يقع بين أفريقيا وأستراليا؟",o:["المحيط الأطلسي","المحيط المتجمد الشمالي","المحيط الهادئ","المحيط الهندي"],e:"يقع المحيط الهندي بين شرق أفريقيا وغرب أستراليا."},
+en:{q:"Which ocean lies between Africa and Australia?",o:["Atlantic Ocean","Arctic Ocean","Pacific Ocean","Indian Ocean"],e:"The Indian Ocean lies between eastern Africa and western Australia."},
+fr:{q:"Quel océan se trouve entre l'Afrique et l'Australie ?",o:["Océan Atlantique","Océan Arctique","Océan Pacifique","Océan Indien"],e:"L'océan Indien se trouve entre l'est de l'Afrique et l'ouest de l'Australie."},
+es:{q:"¿Qué océano se encuentra entre África y Australia?",o:["Océano Atlántico","Océano Ártico","Océano Pacífico","Océano Índico"],e:"El océano Índico se encuentra entre el este de África y el oeste de Australia."},
+de:{q:"Welcher Ozean liegt zwischen Afrika und Australien?",o:["Atlantischer Ozean","Arktischer Ozean","Pazifischer Ozean","Indischer Ozean"],e:"Der Indische Ozean liegt zwischen Ostafrika und Westaustralien."},
+tr:{q:"Afrika ile Avustralya arasında hangi okyanus bulunur?",o:["Atlas Okyanusu","Arktik Okyanusu","Pasifik Okyanusu","Hint Okyanusu"],e:"Hint Okyanusu, Doğu Afrika ile Batı Avustralya arasında bulunur."}
+}
+},
+{
+id:"geography-easy-035",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما عاصمة تركيا؟",o:["إسطنبول","أنقرة","إزمير","أنطاليا"],e:"أنقرة هي عاصمة تركيا."},
+en:{q:"What is the capital of Turkey?",o:["Istanbul","Ankara","Izmir","Antalya"],e:"Ankara is the capital of Turkey."},
+fr:{q:"Quelle est la capitale de la Turquie ?",o:["Istanbul","Ankara","Izmir","Antalya"],e:"Ankara est la capitale de la Turquie."},
+es:{q:"¿Cuál es la capital de Turquía?",o:["Estambul","Ankara","Esmirna","Antalya"],e:"Ankara es la capital de Turquía."},
+de:{q:"Was ist die Hauptstadt der Türkei?",o:["Istanbul","Ankara","Izmir","Antalya"],e:"Ankara ist die Hauptstadt der Türkei."},
+tr:{q:"Türkiye'nin başkenti neresidir?",o:["İstanbul","Ankara","İzmir","Antalya"],e:"Ankara, Türkiye'nin başkentidir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-036",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة روسيا؟",o:["كييف","مينسك","موسكو","وارسو"],e:"موسكو هي عاصمة روسيا."},
+en:{q:"What is the capital of Russia?",o:["Kyiv","Minsk","Moscow","Warsaw"],e:"Moscow is the capital of Russia."},
+fr:{q:"Quelle est la capitale de la Russie ?",o:["Kyiv","Minsk","Moscou","Varsovie"],e:"Moscou est la capitale de la Russie."},
+es:{q:"¿Cuál es la capital de Rusia?",o:["Kiev","Minsk","Moscú","Varsovia"],e:"Moscú es la capital de Rusia."},
+de:{q:"Was ist die Hauptstadt Russlands?",o:["Kyjiw","Minsk","Moskau","Warschau"],e:"Moskau ist die Hauptstadt Russlands."},
+tr:{q:"Rusya'nın başkenti neresidir?",o:["Kiev","Minsk","Moskova","Varşova"],e:"Moskova, Rusya'nın başkentidir."}
+}
+},
+{
+id:"geography-easy-037",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"أي دولة تُعرف بأرض الشمس المشرقة؟",o:["اليابان","الصين","كوريا الجنوبية","تايلاند"],e:"تُعرف اليابان بلقب أرض الشمس المشرقة."},
+en:{q:"Which country is known as the Land of the Rising Sun?",o:["Japan","China","South Korea","Thailand"],e:"Japan is known as the Land of the Rising Sun."},
+fr:{q:"Quel pays est connu comme le pays du soleil levant ?",o:["Japon","Chine","Corée du Sud","Thaïlande"],e:"Le Japon est connu comme le pays du soleil levant."},
+es:{q:"¿Qué país es conocido como la Tierra del Sol Naciente?",o:["Japón","China","Corea del Sur","Tailandia"],e:"Japón es conocido como la Tierra del Sol Naciente."},
+de:{q:"Welches Land ist als Land der aufgehenden Sonne bekannt?",o:["Japan","China","Südkorea","Thailand"],e:"Japan ist als Land der aufgehenden Sonne bekannt."},
+tr:{q:"Güneşin Doğduğu Ülke olarak bilinen ülke hangisidir?",o:["Japonya","Çin","Güney Kore","Tayland"],e:"Japonya, Güneşin Doğduğu Ülke olarak bilinir."}
+}
+},
+{
+id:"geography-easy-038",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"ما عاصمة سويسرا؟",o:["جنيف","زيورخ","لوزان","برن"],e:"برن هي المدينة الفدرالية وعاصمة سويسرا."},
+en:{q:"What is the capital of Switzerland?",o:["Geneva","Zurich","Lausanne","Bern"],e:"Bern is the federal city and capital of Switzerland."},
+fr:{q:"Quelle est la capitale de la Suisse ?",o:["Genève","Zurich","Lausanne","Berne"],e:"Berne est la ville fédérale et la capitale de la Suisse."},
+es:{q:"¿Cuál es la capital de Suiza?",o:["Ginebra","Zúrich","Lausana","Berna"],e:"Berna es la ciudad federal y capital de Suiza."},
+de:{q:"Was ist die Hauptstadt der Schweiz?",o:["Genf","Zürich","Lausanne","Bern"],e:"Bern ist die Bundesstadt und Hauptstadt der Schweiz."},
+tr:{q:"İsviçre'nin başkenti neresidir?",o:["Cenevre","Zürih","Lozan","Bern"],e:"Bern, İsviçre'nin federal şehri ve başkentidir."}
+}
+},
+{
+id:"geography-easy-039",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"في أي قارة تقع دولة كينيا؟",o:["آسيا","أفريقيا","أوروبا","أمريكا الشمالية"],e:"تقع كينيا في شرق قارة أفريقيا."},
+en:{q:"On which continent is Kenya located?",o:["Asia","Africa","Europe","North America"],e:"Kenya is located in East Africa."},
+fr:{q:"Sur quel continent se trouve le Kenya ?",o:["Asie","Afrique","Europe","Amérique du Nord"],e:"Le Kenya se trouve en Afrique de l'Est."},
+es:{q:"¿En qué continente se encuentra Kenia?",o:["Asia","África","Europa","América del Norte"],e:"Kenia se encuentra en África oriental."},
+de:{q:"Auf welchem Kontinent liegt Kenia?",o:["Asien","Afrika","Europa","Nordamerika"],e:"Kenia liegt in Ostafrika."},
+tr:{q:"Kenya hangi kıtada bulunur?",o:["Asya","Afrika","Avrupa","Kuzey Amerika"],e:"Kenya, Doğu Afrika'da bulunur."}
+}
+},
+{
+id:"geography-easy-040",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة النرويج؟",o:["ستوكهولم","كوبنهاغن","أوسلو","هلسنكي"],e:"أوسلو هي عاصمة النرويج."},
+en:{q:"What is the capital of Norway?",o:["Stockholm","Copenhagen","Oslo","Helsinki"],e:"Oslo is the capital of Norway."},
+fr:{q:"Quelle est la capitale de la Norvège ?",o:["Stockholm","Copenhague","Oslo","Helsinki"],e:"Oslo est la capitale de la Norvège."},
+es:{q:"¿Cuál es la capital de Noruega?",o:["Estocolmo","Copenhague","Oslo","Helsinki"],e:"Oslo es la capital de Noruega."},
+de:{q:"Was ist die Hauptstadt Norwegens?",o:["Stockholm","Kopenhagen","Oslo","Helsinki"],e:"Oslo ist die Hauptstadt Norwegens."},
+tr:{q:"Norveç'in başkenti neresidir?",o:["Stockholm","Kopenhag","Oslo","Helsinki"],e:"Oslo, Norveç'in başkentidir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-041",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما عاصمة اليونان؟",o:["روما","أثينا","صوفيا","بلغراد"],e:"أثينا هي عاصمة اليونان."},
+en:{q:"What is the capital of Greece?",o:["Rome","Athens","Sofia","Belgrade"],e:"Athens is the capital of Greece."},
+fr:{q:"Quelle est la capitale de la Grèce ?",o:["Rome","Athènes","Sofia","Belgrade"],e:"Athènes est la capitale de la Grèce."},
+es:{q:"¿Cuál es la capital de Grecia?",o:["Roma","Atenas","Sofía","Belgrado"],e:"Atenas es la capital de Grecia."},
+de:{q:"Was ist die Hauptstadt Griechenlands?",o:["Rom","Athen","Sofia","Belgrad"],e:"Athen ist die Hauptstadt Griechenlands."},
+tr:{q:"Yunanistan'ın başkenti neresidir?",o:["Roma","Atina","Sofya","Belgrad"],e:"Atina, Yunanistan'ın başkentidir."}
+}
+},
+{
+id:"geography-easy-042",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"ما اسم المضيق الذي يفصل بين المغرب وإسبانيا؟",o:["مضيق جبل طارق","مضيق البوسفور","مضيق هرمز","مضيق باب المندب"],e:"يفصل مضيق جبل طارق بين شمال المغرب وجنوب إسبانيا."},
+en:{q:"What is the name of the strait separating Morocco and Spain?",o:["Strait of Gibraltar","Bosphorus Strait","Strait of Hormuz","Bab el-Mandeb Strait"],e:"The Strait of Gibraltar separates northern Morocco from southern Spain."},
+fr:{q:"Comment s'appelle le détroit qui sépare le Maroc et l'Espagne ?",o:["Détroit de Gibraltar","Détroit du Bosphore","Détroit d'Ormuz","Détroit de Bab el-Mandeb"],e:"Le détroit de Gibraltar sépare le nord du Maroc du sud de l'Espagne."},
+es:{q:"¿Cómo se llama el estrecho que separa Marruecos y España?",o:["Estrecho de Gibraltar","Estrecho del Bósforo","Estrecho de Ormuz","Estrecho de Bab el-Mandeb"],e:"El estrecho de Gibraltar separa el norte de Marruecos del sur de España."},
+de:{q:"Wie heißt die Meerenge zwischen Marokko und Spanien?",o:["Straße von Gibraltar","Bosporus","Straße von Hormus","Bab al-Mandab"],e:"Die Straße von Gibraltar trennt Nordmarokko von Südspanien."},
+tr:{q:"Fas ile İspanya'yı ayıran boğazın adı nedir?",o:["Cebelitarık Boğazı","İstanbul Boğazı","Hürmüz Boğazı","Babülmendep Boğazı"],e:"Cebelitarık Boğazı, Fas'ın kuzeyini İspanya'nın güneyinden ayırır."}
+}
+},
+{
+id:"geography-easy-043",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة كوريا الجنوبية؟",o:["طوكيو","بكين","سيول","بانكوك"],e:"سيول هي عاصمة كوريا الجنوبية."},
+en:{q:"What is the capital of South Korea?",o:["Tokyo","Beijing","Seoul","Bangkok"],e:"Seoul is the capital of South Korea."},
+fr:{q:"Quelle est la capitale de la Corée du Sud ?",o:["Tokyo","Pékin","Séoul","Bangkok"],e:"Séoul est la capitale de la Corée du Sud."},
+es:{q:"¿Cuál es la capital de Corea del Sur?",o:["Tokio","Pekín","Seúl","Bangkok"],e:"Seúl es la capital de Corea del Sur."},
+de:{q:"Was ist die Hauptstadt Südkoreas?",o:["Tokio","Peking","Seoul","Bangkok"],e:"Seoul ist die Hauptstadt Südkoreas."},
+tr:{q:"Güney Kore'nin başkenti neresidir?",o:["Tokyo","Pekin","Seul","Bangkok"],e:"Seul, Güney Kore'nin başkentidir."}
+}
+},
+{
+id:"geography-easy-044",c:"جغرافيا",level:"سهل",a:3,
+translations:{
+ar:{q:"ما أكبر دولة في قارة أفريقيا من حيث المساحة؟",o:["مصر","السودان","ليبيا","الجزائر"],e:"الجزائر هي أكبر دولة أفريقية من حيث المساحة."},
+en:{q:"What is the largest country in Africa by area?",o:["Egypt","Sudan","Libya","Algeria"],e:"Algeria is the largest country in Africa by area."},
+fr:{q:"Quel est le plus grand pays d'Afrique en superficie ?",o:["Égypte","Soudan","Libye","Algérie"],e:"L'Algérie est le plus grand pays d'Afrique en superficie."},
+es:{q:"¿Cuál es el país más grande de África por superficie?",o:["Egipto","Sudán","Libia","Argelia"],e:"Argelia es el país más grande de África por superficie."},
+de:{q:"Welches ist das flächenmäßig größte Land Afrikas?",o:["Ägypten","Sudan","Libyen","Algerien"],e:"Algerien ist das flächenmäßig größte Land Afrikas."},
+tr:{q:"Yüzölçümü bakımından Afrika'nın en büyük ülkesi hangisidir?",o:["Mısır","Sudan","Libya","Cezayir"],e:"Cezayir, yüzölçümü bakımından Afrika'nın en büyük ülkesidir."}
+}
+},
+{
+id:"geography-easy-045",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما عاصمة النمسا؟",o:["براغ","فيينا","بودابست","وارسو"],e:"فيينا هي عاصمة النمسا."},
+en:{q:"What is the capital of Austria?",o:["Prague","Vienna","Budapest","Warsaw"],e:"Vienna is the capital of Austria."},
+fr:{q:"Quelle est la capitale de l'Autriche ?",o:["Prague","Vienne","Budapest","Varsovie"],e:"Vienne est la capitale de l'Autriche."},
+es:{q:"¿Cuál es la capital de Austria?",o:["Praga","Viena","Budapest","Varsovia"],e:"Viena es la capital de Austria."},
+de:{q:"Was ist die Hauptstadt Österreichs?",o:["Prag","Wien","Budapest","Warschau"],e:"Wien ist die Hauptstadt Österreichs."},
+tr:{q:"Avusturya'nın başkenti neresidir?",o:["Prag","Viyana","Budapeşte","Varşova"],e:"Viyana, Avusturya'nın başkentidir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-easy-046",c:"جغرافيا",level:"سهل",a:2,
+translations:{
+ar:{q:"ما عاصمة هولندا؟",o:["بروكسل","أمستردام","لاهاي","روتردام"],e:"أمستردام هي عاصمة هولندا."},
+en:{q:"What is the capital of the Netherlands?",o:["Brussels","Amsterdam","The Hague","Rotterdam"],e:"Amsterdam is the capital of the Netherlands."},
+fr:{q:"Quelle est la capitale des Pays-Bas ?",o:["Bruxelles","Amsterdam","La Haye","Rotterdam"],e:"Amsterdam est la capitale des Pays-Bas."},
+es:{q:"¿Cuál es la capital de los Países Bajos?",o:["Bruselas","Ámsterdam","La Haya","Róterdam"],e:"Ámsterdam es la capital de los Países Bajos."},
+de:{q:"Was ist die Hauptstadt der Niederlande?",o:["Brüssel","Amsterdam","Den Haag","Rotterdam"],e:"Amsterdam ist die Hauptstadt der Niederlande."},
+tr:{q:"Hollanda'nın başkenti neresidir?",o:["Brüksel","Amsterdam","Lahey","Rotterdam"],e:"Amsterdam, Hollanda'nın başkentidir."}
+}
+},
+{
+id:"geography-easy-047",c:"جغرافيا",level:"سهل",a:0,
+translations:{
+ar:{q:"في أي قارة تقع دولة تشيلي؟",o:["أمريكا الجنوبية","أمريكا الشمالية","أفريقيا","أوروبا"],e:"تقع تشيلي على الساحل الغربي لأمريكا الجنوبية."},
+en:{q:"On which continent is Chile located?",o:["South America","North America","Africa","Europe"],e:"Chile is located on the western coast of South America."},
+fr:{q:"Sur quel continent se trouve le Chili ?",o:["Amérique du Sud","Amérique du Nord","Afrique","Europe"],e:"Le Chili se trouve sur la côte ouest de l'Amérique du Sud."},
+es:{q:"¿En qué continente se encuentra Chile?",o:["América del Sur","América del Norte","África","Europa"],e:"Chile se encuentra en la costa occidental de América del Sur."},
+de:{q:"Auf welchem Kontinent liegt Chile?",o:["Südamerika","Nordamerika","Afrika","Europa"],e:"Chile liegt an der Westküste Südamerikas."},
+tr:{q:"Şili hangi kıtada bulunur?",o:["Güney Amerika","Kuzey Amerika","Afrika","Avrupa"],e:"Şili, Güney Amerika'nın batı kıyısında bulunur."}
+}
+},
+{
+id:"geography-easy-048",c:"جغرافيا",level:"سهل",a:1,
+translations:{
+ar:{q:"ما عاصمة قطر؟",o:["المنامة","الدوحة","مسقط","أبوظبي"],e:"الدوحة هي عاصمة دولة قطر."},
+en:{q:"What is the capital of Qatar?",o:["Manama","Doha","Muscat","Abu Dhabi"],e:"Doha is the capital of Qatar."},
+fr:{q:"Quelle est la capitale du Qatar ?",o:["Manama","Doha","Mascate","Abou Dhabi"],e:"Doha est la capitale du Qatar."},
+es:{q:"¿Cuál es la capital de Catar?",o:["Manama","Doha","Mascate","Abu Dabi"],e:"Doha es la capital de Catar."},
+de:{q:"Was ist die Hauptstadt von Katar?",o:["Manama","Doha","Maskat","Abu Dhabi"],e:"Doha ist die Hauptstadt von Katar."},
+tr:{q:"Katar'ın başkenti neresidir?",o:["Manama","Doha","Maskat","Abu Dabi"],e:"Doha, Katar'ın başkentidir."}
 }
 }
 );
