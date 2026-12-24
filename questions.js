@@ -3400,3 +3400,1200 @@ tr:{q:"Yüzölçümü bakımından dünyanın en büyük adası hangisidir?",o:[
 }
 }
 );
+window.TahaddiBank.push(
+{
+id:"riddle-medium-001",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"إذا كان عمر الأب ثلاثة أضعاف عمر ابنه، وبعد 10 سنوات أصبح عمر الأب ضعف عمر ابنه، فكم عمر الابن الآن؟",o:["5 سنوات","8 سنوات","10 سنوات","15 سنة"],e:"إذا كان عمر الابن 10 والأب 30، فبعد 10 سنوات يصبحان 20 و40، أي ضعف العمر."},
+en:{q:"A father is three times as old as his son. In 10 years, he will be twice his son's age. How old is the son now?",o:["5 years","8 years","10 years","15 years"],e:"The son is 10 and the father is 30. In 10 years, they will be 20 and 40."},
+fr:{q:"Un père a trois fois l'âge de son fils. Dans 10 ans, il aura deux fois son âge. Quel âge a le fils aujourd'hui ?",o:["5 ans","8 ans","10 ans","15 ans"],e:"Le fils a 10 ans et le père 30. Dans 10 ans, ils auront 20 et 40 ans."},
+es:{q:"Un padre tiene el triple de la edad de su hijo. Dentro de 10 años tendrá el doble de su edad. ¿Cuántos años tiene ahora el hijo?",o:["5 años","8 años","10 años","15 años"],e:"El hijo tiene 10 años y el padre 30. Dentro de 10 años tendrán 20 y 40 años."},
+de:{q:"Ein Vater ist dreimal so alt wie sein Sohn. In 10 Jahren wird er doppelt so alt sein. Wie alt ist der Sohn jetzt?",o:["5 Jahre","8 Jahre","10 Jahre","15 Jahre"],e:"Der Sohn ist 10 und der Vater 30. In 10 Jahren sind sie 20 und 40 Jahre alt."},
+tr:{q:"Bir baba oğlunun yaşının üç katıdır. 10 yıl sonra oğlunun yaşının iki katı olacaktır. Oğlu şimdi kaç yaşındadır?",o:["5 yaş","8 yaş","10 yaş","15 yaş"],e:"Oğul 10, baba 30 yaşındadır. On yıl sonra yaşları 20 ve 40 olacaktır."}
+}
+},
+{
+id:"riddle-medium-002",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"في سباق، تجاوزتَ الشخص الذي يحتل المركز الثاني. في أي مركز أصبحت؟",o:["الأول","الثاني","الثالث","الرابع"],e:"عندما تتجاوز صاحب المركز الثاني، تأخذ مكانه وتصبح ثانياً."},
+en:{q:"In a race, you overtake the person in second place. What position are you now in?",o:["First","Second","Third","Fourth"],e:"You take the second person's position, so you are now second."},
+fr:{q:"Dans une course, vous dépassez la personne en deuxième position. Quelle est votre nouvelle place ?",o:["Première","Deuxième","Troisième","Quatrième"],e:"Vous prenez la place de la personne qui était deuxième."},
+es:{q:"En una carrera, adelantas a la persona que ocupa el segundo lugar. ¿En qué posición quedas?",o:["Primero","Segundo","Tercero","Cuarto"],e:"Al adelantar al segundo, ocupas su posición."},
+de:{q:"Bei einem Rennen überholst du die Person auf dem zweiten Platz. Auf welchem Platz bist du jetzt?",o:["Erster","Zweiter","Dritter","Vierter"],e:"Du nimmst den Platz der Person ein, die zuvor Zweite war."},
+tr:{q:"Bir yarışta ikinci sıradaki kişiyi geçersen kaçıncı sıraya yükselirsin?",o:["Birinci","İkinci","Üçüncü","Dördüncü"],e:"İkinci sıradaki kişiyi geçtiğinde onun yerini alırsın."}
+}
+},
+{
+id:"riddle-medium-003",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"لدى مزارع 17 خروفاً، ماتت كلها باستثناء 9. كم خروفاً بقي؟",o:["8","17","26","9"],e:"عبارة باستثناء 9 تعني أن التسعة بقيت حية."},
+en:{q:"A farmer has 17 sheep. All but 9 die. How many sheep remain?",o:["8","17","26","9"],e:"All but 9 means that 9 sheep remain."},
+fr:{q:"Un fermier possède 17 moutons. Tous meurent sauf 9. Combien en reste-t-il ?",o:["8","17","26","9"],e:"Tous sauf 9 signifie qu'il reste 9 moutons."},
+es:{q:"Un granjero tiene 17 ovejas. Todas mueren excepto 9. ¿Cuántas quedan?",o:["8","17","26","9"],e:"Todas excepto 9 significa que quedan 9 ovejas."},
+de:{q:"Ein Bauer hat 17 Schafe. Alle außer 9 sterben. Wie viele bleiben übrig?",o:["8","17","26","9"],e:"Alle außer 9 bedeutet, dass 9 Schafe übrig bleiben."},
+tr:{q:"Bir çiftçinin 17 koyunu vardır. 9'u dışında hepsi ölür. Kaç koyunu kalır?",o:["8","17","26","9"],e:"9'u dışında hepsi demek, geriye 9 koyun kaldığı anlamına gelir."}
+}
+},
+{
+id:"riddle-medium-004",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"إذا كانت 5 آلات تصنع 5 قطع في 5 دقائق، فكم تحتاج 100 آلة لصنع 100 قطعة؟",o:["5 دقائق","20 دقيقة","100 دقيقة","500 دقيقة"],e:"كل آلة تصنع قطعة واحدة في 5 دقائق، لذلك تصنع 100 آلة 100 قطعة في 5 دقائق."},
+en:{q:"If 5 machines make 5 items in 5 minutes, how long will 100 machines take to make 100 items?",o:["5 minutes","20 minutes","100 minutes","500 minutes"],e:"Each machine makes one item in 5 minutes, so 100 machines make 100 items in 5 minutes."},
+fr:{q:"Si 5 machines fabriquent 5 objets en 5 minutes, combien de temps faut-il à 100 machines pour fabriquer 100 objets ?",o:["5 minutes","20 minutes","100 minutes","500 minutes"],e:"Chaque machine fabrique un objet en 5 minutes. Les 100 machines en fabriquent donc 100 en 5 minutes."},
+es:{q:"Si 5 máquinas fabrican 5 objetos en 5 minutos, ¿cuánto tardarán 100 máquinas en fabricar 100 objetos?",o:["5 minutos","20 minutos","100 minutos","500 minutos"],e:"Cada máquina fabrica un objeto en 5 minutos, así que 100 máquinas fabrican 100 objetos en 5 minutos."},
+de:{q:"Wenn 5 Maschinen in 5 Minuten 5 Gegenstände herstellen, wie lange brauchen 100 Maschinen für 100 Gegenstände?",o:["5 Minuten","20 Minuten","100 Minuten","500 Minuten"],e:"Jede Maschine stellt in 5 Minuten einen Gegenstand her. Daher brauchen 100 Maschinen ebenfalls 5 Minuten."},
+tr:{q:"5 makine 5 dakikada 5 ürün yapıyorsa, 100 makine 100 ürünü kaç dakikada yapar?",o:["5 dakika","20 dakika","100 dakika","500 dakika"],e:"Her makine 5 dakikada bir ürün yapar. Bu nedenle 100 makine de 100 ürünü 5 dakikada yapar."}
+}
+},
+{
+id:"riddle-medium-005",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما العدد التالي في هذه السلسلة: 1، 4، 9، 16، 25، ؟",o:["30","32","36","49"],e:"الأعداد هي مربعات الأعداد الصحيحة: 1² و2² و3² و4² و5²، لذا التالي 6² ويساوي 36."},
+en:{q:"What is the next number in this sequence: 1, 4, 9, 16, 25, ?",o:["30","32","36","49"],e:"These are square numbers: 1², 2², 3², 4², 5². The next is 6² = 36."},
+fr:{q:"Quel est le nombre suivant dans cette suite : 1, 4, 9, 16, 25, ?",o:["30","32","36","49"],e:"Ce sont des carrés : 1², 2², 3², 4², 5². Le suivant est 6², soit 36."},
+es:{q:"¿Cuál es el siguiente número de esta secuencia: 1, 4, 9, 16, 25, ?",o:["30","32","36","49"],e:"Son números cuadrados: 1², 2², 3², 4² y 5². El siguiente es 6² = 36."},
+de:{q:"Welche Zahl kommt als Nächstes in dieser Folge: 1, 4, 9, 16, 25, ?",o:["30","32","36","49"],e:"Es sind Quadratzahlen: 1², 2², 3², 4², 5². Die nächste ist 6² = 36."},
+tr:{q:"Bu dizide sıradaki sayı nedir: 1, 4, 9, 16, 25, ?",o:["30","32","36","49"],e:"Bunlar tam kare sayılardır: 1², 2², 3², 4², 5². Sıradaki 6² yani 36'dır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-006",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"ساعة تدق 6 دقات خلال 5 ثوانٍ. كم ثانية تحتاج لتدق 12 دقة؟",o:["10 ثوانٍ","11 ثانية","12 ثانية","15 ثانية"],e:"بين 6 دقات توجد 5 فواصل زمنية، أي ثانية لكل فاصلة. وبين 12 دقة توجد 11 فاصلاً."},
+en:{q:"A clock strikes 6 times in 5 seconds. How many seconds does it take to strike 12 times?",o:["10 seconds","11 seconds","12 seconds","15 seconds"],e:"There are 5 intervals between 6 strikes. There are 11 intervals between 12 strikes."},
+fr:{q:"Une horloge sonne 6 coups en 5 secondes. Combien de secondes lui faut-il pour sonner 12 coups ?",o:["10 secondes","11 secondes","12 secondes","15 secondes"],e:"Il y a 5 intervalles entre 6 coups et 11 intervalles entre 12 coups."},
+es:{q:"Un reloj da 6 campanadas en 5 segundos. ¿Cuántos segundos necesita para dar 12 campanadas?",o:["10 segundos","11 segundos","12 segundos","15 segundos"],e:"Hay 5 intervalos entre 6 campanadas y 11 intervalos entre 12 campanadas."},
+de:{q:"Eine Uhr schlägt 6-mal in 5 Sekunden. Wie viele Sekunden braucht sie für 12 Schläge?",o:["10 Sekunden","11 Sekunden","12 Sekunden","15 Sekunden"],e:"Zwischen 6 Schlägen liegen 5 Abstände. Zwischen 12 Schlägen liegen 11 Abstände."},
+tr:{q:"Bir saat 5 saniyede 6 kez çalıyor. 12 kez çalması kaç saniye sürer?",o:["10 saniye","11 saniye","12 saniye","15 saniye"],e:"6 vuruş arasında 5 aralık, 12 vuruş arasında ise 11 aralık vardır."}
+}
+},
+{
+id:"riddle-medium-007",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"لديك 3 صناديق: الأول مكتوب عليه تفاح، والثاني برتقال، والثالث تفاح وبرتقال. كل الملصقات خاطئة. ما أقل عدد من الثمار تسحبها لتعرف محتوى الصناديق كلها؟",o:["ثلاث ثمرات","ثمرتان","لا يمكن تحديد ذلك","ثمرة واحدة"],e:"اسحب ثمرة واحدة من الصندوق المكتوب عليه تفاح وبرتقال؛ لأن ملصقه خاطئ فهو يحتوي نوعاً واحداً فقط، ومنه تستطيع تحديد الصندوقين الآخرين."},
+en:{q:"You have 3 boxes labeled Apples, Oranges, and Apples and Oranges. All labels are wrong. What is the minimum number of fruits you must draw to identify every box?",o:["Three fruits","Two fruits","It is impossible","One fruit"],e:"Draw one fruit from the box labeled Apples and Oranges. Since its label is wrong, it contains only one type, allowing you to identify the other boxes."},
+fr:{q:"Vous avez 3 boîtes étiquetées Pommes, Oranges et Pommes et Oranges. Toutes les étiquettes sont fausses. Combien de fruits devez-vous tirer au minimum pour identifier les trois boîtes ?",o:["Trois fruits","Deux fruits","C'est impossible","Un fruit"],e:"Tirez un fruit de la boîte étiquetée Pommes et Oranges. Comme l'étiquette est fausse, elle ne contient qu'un seul type de fruit."},
+es:{q:"Tienes 3 cajas etiquetadas Manzanas, Naranjas y Manzanas y Naranjas. Todas las etiquetas son incorrectas. ¿Cuál es el mínimo de frutas que debes sacar para identificar todas las cajas?",o:["Tres frutas","Dos frutas","Es imposible","Una fruta"],e:"Saca una fruta de la caja etiquetada Manzanas y Naranjas. Como la etiqueta es incorrecta, contiene un solo tipo de fruta."},
+de:{q:"Du hast 3 Kisten mit den falschen Etiketten Äpfel, Orangen und Äpfel und Orangen. Wie viele Früchte musst du mindestens ziehen, um alle Kisten zu bestimmen?",o:["Drei Früchte","Zwei Früchte","Das ist unmöglich","Eine Frucht"],e:"Ziehe eine Frucht aus der Kiste mit dem Etikett Äpfel und Orangen. Da das Etikett falsch ist, enthält sie nur eine Obstsorte."},
+tr:{q:"Üzerlerinde Elma, Portakal ve Elma-Portakal yazan 3 kutun var. Bütün etiketler yanlış. Tüm kutuları belirlemek için en az kaç meyve çekmelisin?",o:["Üç meyve","İki meyve","Bu imkânsız","Bir meyve"],e:"Elma-Portakal yazan kutudan bir meyve çek. Etiket yanlış olduğundan bu kutuda yalnızca tek tür meyve vardır."}
+}
+},
+{
+id:"riddle-medium-008",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"إذا كان اليوم الأربعاء، فما اليوم الذي سيكون بعد 100 يوم؟",o:["الجمعة","السبت","الأحد","الاثنين"],e:"100 ÷ 7 يبقى 2، وبعد يومين من الأربعاء يأتي الجمعة."},
+en:{q:"If today is Wednesday, what day will it be in 100 days?",o:["Friday","Saturday","Sunday","Monday"],e:"100 divided by 7 leaves a remainder of 2. Two days after Wednesday is Friday."},
+fr:{q:"Si nous sommes mercredi aujourd'hui, quel jour sera-t-on dans 100 jours ?",o:["Vendredi","Samedi","Dimanche","Lundi"],e:"100 divisé par 7 donne un reste de 2. Deux jours après mercredi, c'est vendredi."},
+es:{q:"Si hoy es miércoles, ¿qué día será dentro de 100 días?",o:["Viernes","Sábado","Domingo","Lunes"],e:"100 dividido entre 7 deja un resto de 2. Dos días después del miércoles es viernes."},
+de:{q:"Wenn heute Mittwoch ist, welcher Wochentag ist in 100 Tagen?",o:["Freitag","Samstag","Sonntag","Montag"],e:"100 geteilt durch 7 ergibt einen Rest von 2. Zwei Tage nach Mittwoch ist Freitag."},
+tr:{q:"Bugün çarşamba ise 100 gün sonra hangi gün olur?",o:["Cuma","Cumartesi","Pazar","Pazartesi"],e:"100 sayısının 7'ye bölümünden kalan 2'dir. Çarşambadan iki gün sonrası cumadır."}
+}
+},
+{
+id:"riddle-medium-009",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"في غرفة 4 زوايا، وفي كل زاوية قطة، وكل قطة ترى 3 قطط. كم قطة في الغرفة؟",o:["8","12","4","16"],e:"هناك قطة واحدة في كل زاوية، أي أربع قطط فقط، وكل واحدة ترى الثلاث الأخريات."},
+en:{q:"A room has 4 corners. There is one cat in each corner, and each cat sees 3 cats. How many cats are in the room?",o:["8","12","4","16"],e:"There is one cat in each corner, making 4 cats. Each sees the other three."},
+fr:{q:"Une pièce a 4 coins. Il y a un chat dans chaque coin et chaque chat voit 3 chats. Combien y a-t-il de chats ?",o:["8","12","4","16"],e:"Il y a un chat dans chaque coin, donc 4 chats. Chacun voit les trois autres."},
+es:{q:"Una habitación tiene 4 esquinas. Hay un gato en cada esquina y cada gato ve a 3 gatos. ¿Cuántos gatos hay?",o:["8","12","4","16"],e:"Hay un gato en cada esquina, es decir, 4 gatos. Cada uno ve a los otros tres."},
+de:{q:"Ein Raum hat 4 Ecken. In jeder Ecke sitzt eine Katze, und jede Katze sieht 3 Katzen. Wie viele Katzen sind im Raum?",o:["8","12","4","16"],e:"In jeder Ecke sitzt eine Katze, also sind es 4 Katzen. Jede sieht die drei anderen."},
+tr:{q:"Bir odanın 4 köşesi var. Her köşede bir kedi bulunuyor ve her kedi 3 kedi görüyor. Odada kaç kedi vardır?",o:["8","12","4","16"],e:"Her köşede bir kedi vardır, toplam 4 kedi. Her biri diğer üç kediyi görür."}
+}
+},
+{
+id:"riddle-medium-010",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"عدد إذا ضربته في نفسه ثم أضفت إليه العدد نفسه كان الناتج 30. ما هو؟",o:["4","5","6","10"],e:"5 × 5 + 5 = 25 + 5 = 30."},
+en:{q:"A number multiplied by itself and then added to itself equals 30. What is the number?",o:["4","5","6","10"],e:"5 × 5 + 5 = 25 + 5 = 30."},
+fr:{q:"Un nombre multiplié par lui-même, puis additionné à lui-même, donne 30. Quel est ce nombre ?",o:["4","5","6","10"],e:"5 × 5 + 5 = 25 + 5 = 30."},
+es:{q:"Un número multiplicado por sí mismo y luego sumado a sí mismo da 30. ¿Cuál es?",o:["4","5","6","10"],e:"5 × 5 + 5 = 25 + 5 = 30."},
+de:{q:"Eine Zahl wird mit sich selbst multipliziert und anschließend zu sich selbst addiert. Das Ergebnis ist 30. Welche Zahl ist es?",o:["4","5","6","10"],e:"5 × 5 + 5 = 25 + 5 = 30."},
+tr:{q:"Bir sayı kendisiyle çarpılıp sonra kendisiyle toplandığında sonuç 30 oluyor. Bu sayı kaçtır?",o:["4","5","6","10"],e:"5 × 5 + 5 = 25 + 5 = 30."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-011",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"لدى مزارع 20 خروفاً، هربت جميعها ما عدا 7. كم خروفاً بقي؟",o:["13","20","7","27"],e:"جميعها هربت ما عدا 7، إذن بقيت 7 خراف."},
+en:{q:"A farmer has 20 sheep. All but 7 run away. How many are left?",o:["13","20","7","27"],e:"All except 7 ran away, so 7 remain."},
+fr:{q:"Un fermier possède 20 moutons. Tous s'enfuient sauf 7. Combien en reste-t-il ?",o:["13","20","7","27"],e:"Tous sauf 7 se sont enfuis, donc il en reste 7."},
+es:{q:"Un granjero tiene 20 ovejas. Todas huyen excepto 7. ¿Cuántas quedan?",o:["13","20","7","27"],e:"Todas huyeron excepto 7, así que quedan 7."},
+de:{q:"Ein Bauer hat 20 Schafe. Alle außer 7 laufen weg. Wie viele bleiben übrig?",o:["13","20","7","27"],e:"Alle außer 7 sind weggelaufen, also bleiben 7 übrig."},
+tr:{q:"Bir çiftçinin 20 koyunu var. 7'si dışında hepsi kaçıyor. Kaç koyun kalır?",o:["13","20","7","27"],e:"7'si dışında hepsi kaçtığı için geriye 7 koyun kalır."}
+}
+},
+{
+id:"riddle-medium-012",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"إذا كان نصف العدد يساوي ثلثه زائد 6، فما العدد؟",o:["36","24","18","12"],e:"نصف 36 يساوي 18، وثلثه 12، والفرق بينهما 6."},
+en:{q:"If half of a number equals one third of it plus 6, what is the number?",o:["36","24","18","12"],e:"Half of 36 is 18, one third is 12, and the difference is 6."},
+fr:{q:"Si la moitié d'un nombre est égale à son tiers plus 6, quel est ce nombre ?",o:["36","24","18","12"],e:"La moitié de 36 est 18, son tiers est 12, et la différence est 6."},
+es:{q:"Si la mitad de un número es igual a su tercera parte más 6, ¿cuál es el número?",o:["36","24","18","12"],e:"La mitad de 36 es 18, su tercera parte es 12 y la diferencia es 6."},
+de:{q:"Wenn die Hälfte einer Zahl gleich einem Drittel dieser Zahl plus 6 ist, wie lautet die Zahl?",o:["36","24","18","12"],e:"Die Hälfte von 36 ist 18, ein Drittel ist 12, und die Differenz beträgt 6."},
+tr:{q:"Bir sayının yarısı, üçte birinden 6 fazlaysa bu sayı kaçtır?",o:["36","24","18","12"],e:"36'nın yarısı 18, üçte biri 12'dir. Aralarındaki fark 6'dır."}
+}
+},
+{
+id:"riddle-medium-013",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"لديك 8 كرات متشابهة، واحدة منها أثقل قليلاً. باستخدام ميزان ذي كفتين، ما أقل عدد من الوزنات اللازمة لتحديد الكرة الأثقل؟",o:["وزنة واحدة","4 وزنات","3 وزنات","وزنتان"],e:"قسّم الكرات إلى مجموعات من 3 و3 و2. زن مجموعتين من 3، ثم استخدم وزنة ثانية لتحديد الكرة الأثقل من المجموعة المشتبه بها."},
+en:{q:"You have 8 identical-looking balls, but one is slightly heavier. What is the minimum number of weighings on a balance scale needed to find it?",o:["One","Four","Three","Two"],e:"Divide them into groups of 3, 3, and 2. Weigh two groups of 3, then use a second weighing to identify the heavier ball."},
+fr:{q:"Vous avez 8 boules identiques, mais l'une est légèrement plus lourde. Quel est le nombre minimum de pesées nécessaires avec une balance à deux plateaux ?",o:["Une pesée","Quatre pesées","Trois pesées","Deux pesées"],e:"Séparez les boules en groupes de 3, 3 et 2. Pesez deux groupes de 3, puis effectuez une deuxième pesée pour trouver la boule la plus lourde."},
+es:{q:"Tienes 8 bolas iguales, pero una pesa un poco más. ¿Cuál es el mínimo de pesadas necesarias con una balanza de dos platos para encontrarla?",o:["Una pesada","Cuatro pesadas","Tres pesadas","Dos pesadas"],e:"Divide las bolas en grupos de 3, 3 y 2. Pesa dos grupos de 3 y luego realiza una segunda pesada para identificar la bola más pesada."},
+de:{q:"Du hast 8 gleich aussehende Kugeln, aber eine ist etwas schwerer. Wie viele Wägungen brauchst du mindestens mit einer Balkenwaage?",o:["Eine Wägung","Vier Wägungen","Drei Wägungen","Zwei Wägungen"],e:"Teile die Kugeln in Gruppen von 3, 3 und 2. Wiege zwei Dreiergruppen und bestimme danach mit einer zweiten Wägung die schwerere Kugel."},
+tr:{q:"Birbirine benzeyen 8 topun biri biraz daha ağır. İki kefeli teraziyle ağır topu bulmak için en az kaç tartım gerekir?",o:["Bir tartım","Dört tartım","Üç tartım","İki tartım"],e:"Topları 3, 3 ve 2 şeklinde ayır. İki üçlü grubu tart, ardından ikinci tartımla ağır topu belirle."}
+}
+},
+{
+id:"riddle-medium-014",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما العدد التالي في المتتالية: 3، 6، 12، 24، ؟",o:["36","48","42","30"],e:"كل عدد يساوي العدد السابق مضروباً في 2، لذلك 24 × 2 = 48."},
+en:{q:"What is the next number in the sequence: 3, 6, 12, 24, ?",o:["36","48","42","30"],e:"Each number is twice the previous one, so 24 × 2 = 48."},
+fr:{q:"Quel est le nombre suivant dans la suite : 3, 6, 12, 24, ?",o:["36","48","42","30"],e:"Chaque nombre est le double du précédent, donc 24 × 2 = 48."},
+es:{q:"¿Cuál es el siguiente número de la serie: 3, 6, 12, 24, ?",o:["36","48","42","30"],e:"Cada número es el doble del anterior, así que 24 × 2 = 48."},
+de:{q:"Welche Zahl kommt als Nächstes: 3, 6, 12, 24, ?",o:["36","48","42","30"],e:"Jede Zahl ist doppelt so groß wie die vorherige, also 24 × 2 = 48."},
+tr:{q:"3, 6, 12, 24, ? dizisindeki sonraki sayı nedir?",o:["36","48","42","30"],e:"Her sayı bir öncekinin iki katıdır. Bu nedenle 24 × 2 = 48."}
+}
+},
+{
+id:"riddle-medium-015",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"إذا كان 5 عمال ينجزون عملاً في 12 يوماً، فكم يوماً يحتاج 10 عمال لإنجاز العمل نفسه بالمعدل نفسه؟",o:["12 يوماً","10 أيام","6 أيام","5 أيام"],e:"مضاعفة عدد العمال إلى 10 تقلل الزمن إلى النصف: 12 ÷ 2 = 6 أيام."},
+en:{q:"If 5 workers complete a job in 12 days, how many days will 10 workers need at the same rate?",o:["12 days","10 days","6 days","5 days"],e:"Doubling the workers halves the time: 12 ÷ 2 = 6 days."},
+fr:{q:"Si 5 ouvriers terminent un travail en 12 jours, combien de jours faut-il à 10 ouvriers au même rythme ?",o:["12 jours","10 jours","6 jours","5 jours"],e:"Doubler le nombre d'ouvriers réduit le temps de moitié : 12 ÷ 2 = 6 jours."},
+es:{q:"Si 5 trabajadores terminan un trabajo en 12 días, ¿cuántos días necesitarán 10 trabajadores al mismo ritmo?",o:["12 días","10 días","6 días","5 días"],e:"Al duplicar los trabajadores, el tiempo se reduce a la mitad: 12 ÷ 2 = 6 días."},
+de:{q:"Wenn 5 Arbeiter eine Aufgabe in 12 Tagen erledigen, wie viele Tage brauchen 10 Arbeiter bei gleicher Leistung?",o:["12 Tage","10 Tage","6 Tage","5 Tage"],e:"Die doppelte Arbeiterzahl halbiert die Zeit: 12 ÷ 2 = 6 Tage."},
+tr:{q:"5 işçi bir işi 12 günde bitiriyorsa aynı hızla çalışan 10 işçi kaç günde bitirir?",o:["12 gün","10 gün","6 gün","5 gün"],e:"İşçi sayısı iki katına çıkınca süre yarıya iner: 12 ÷ 2 = 6 gün."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-016",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"ثلاثة أعداد صحيحة متتالية مجموعها 72. ما العدد الأوسط؟",o:["23","24","25","26"],e:"الأعداد هي 23 و24 و25، ومجموعها 72."},
+en:{q:"Three consecutive integers add up to 72. What is the middle number?",o:["23","24","25","26"],e:"The numbers are 23, 24, and 25, whose sum is 72."},
+fr:{q:"Trois entiers consécutifs ont une somme de 72. Quel est le nombre du milieu ?",o:["23","24","25","26"],e:"Les nombres sont 23, 24 et 25, et leur somme est 72."},
+es:{q:"Tres números enteros consecutivos suman 72. ¿Cuál es el número del medio?",o:["23","24","25","26"],e:"Los números son 23, 24 y 25, y su suma es 72."},
+de:{q:"Drei aufeinanderfolgende ganze Zahlen ergeben zusammen 72. Welche ist die mittlere Zahl?",o:["23","24","25","26"],e:"Die Zahlen sind 23, 24 und 25. Ihre Summe ist 72."},
+tr:{q:"Ardışık üç tam sayının toplamı 72'dir. Ortadaki sayı kaçtır?",o:["23","24","25","26"],e:"Sayılar 23, 24 ve 25'tir. Toplamları 72 eder."}
+}
+},
+{
+id:"riddle-medium-017",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"في سباق، تجاوزت المتسابق الموجود في المركز الثالث. في أي مركز أصبحت؟",o:["الأول","الثاني","الثالث","الرابع"],e:"عندما تتجاوز صاحب المركز الثالث، تأخذ مكانه وتصبح في المركز الثالث."},
+en:{q:"In a race, you overtake the runner in third place. What position are you now in?",o:["First","Second","Third","Fourth"],e:"When you overtake the runner in third place, you take their position and become third."},
+fr:{q:"Dans une course, vous dépassez le coureur qui est troisième. Quelle place occupez-vous maintenant ?",o:["Premier","Deuxième","Troisième","Quatrième"],e:"En dépassant le troisième, vous prenez sa place et devenez troisième."},
+es:{q:"En una carrera, adelantas al corredor que va tercero. ¿En qué posición quedas?",o:["Primero","Segundo","Tercero","Cuarto"],e:"Al adelantar al tercero, ocupas su puesto y quedas tercero."},
+de:{q:"Bei einem Rennen überholst du den Läufer auf Platz drei. Auf welchem Platz bist du jetzt?",o:["Erster","Zweiter","Dritter","Vierter"],e:"Wenn du den Dritten überholst, nimmst du seinen Platz ein und bist Dritter."},
+tr:{q:"Bir yarışta üçüncü sıradaki koşucuyu geçiyorsun. Şimdi kaçıncı sıradasın?",o:["Birinci","İkinci","Üçüncü","Dördüncü"],e:"Üçüncü sıradaki kişiyi geçince onun yerini alır ve üçüncü olursun."}
+}
+},
+{
+id:"riddle-medium-018",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"أم عمرها 40 سنة وابنتها 10 سنوات. بعد كم سنة يصبح عمر الأم ثلاثة أضعاف عمر ابنتها؟",o:["5 سنوات","10 سنوات","15 سنة","20 سنة"],e:"بعد 5 سنوات تصبح الأم 45 والابنة 15، و45 تساوي ثلاثة أضعاف 15."},
+en:{q:"A mother is 40 years old and her daughter is 10. In how many years will the mother be three times her daughter's age?",o:["5 years","10 years","15 years","20 years"],e:"In 5 years, they will be 45 and 15. Forty-five is three times fifteen."},
+fr:{q:"Une mère a 40 ans et sa fille en a 10. Dans combien d'années la mère aura-t-elle trois fois l'âge de sa fille ?",o:["5 ans","10 ans","15 ans","20 ans"],e:"Dans 5 ans, elles auront 45 et 15 ans. 45 est trois fois 15."},
+es:{q:"Una madre tiene 40 años y su hija 10. ¿Dentro de cuántos años la madre tendrá el triple de la edad de su hija?",o:["5 años","10 años","15 años","20 años"],e:"Dentro de 5 años tendrán 45 y 15 años. 45 es el triple de 15."},
+de:{q:"Eine Mutter ist 40 Jahre alt und ihre Tochter 10. In wie vielen Jahren wird die Mutter dreimal so alt sein wie ihre Tochter?",o:["5 Jahre","10 Jahre","15 Jahre","20 Jahre"],e:"In 5 Jahren sind sie 45 und 15 Jahre alt. 45 ist das Dreifache von 15."},
+tr:{q:"Bir anne 40, kızı 10 yaşındadır. Kaç yıl sonra annenin yaşı kızının yaşının üç katı olur?",o:["5 yıl","10 yıl","15 yıl","20 yıl"],e:"5 yıl sonra yaşları 45 ve 15 olur. 45, 15'in üç katıdır."}
+}
+},
+{
+id:"riddle-medium-019",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"لديك 10 شموع مشتعلة، أطفأت 3 منها. إذا احترقت الشموع الأخرى بالكامل، فكم شمعة ستبقى؟",o:["10","7","3","لا شيء"],e:"الشموع الثلاث التي أطفأتها ستبقى، أما البقية فستحترق بالكامل."},
+en:{q:"You have 10 burning candles and extinguish 3. If the other candles burn completely, how many candles will remain?",o:["10","7","3","None"],e:"The 3 extinguished candles remain; the others burn completely."},
+fr:{q:"Vous avez 10 bougies allumées et vous en éteignez 3. Si les autres brûlent entièrement, combien de bougies resteront ?",o:["10","7","3","Aucune"],e:"Les 3 bougies éteintes resteront, tandis que les autres brûleront entièrement."},
+es:{q:"Tienes 10 velas encendidas y apagas 3. Si las demás se consumen por completo, ¿cuántas quedarán?",o:["10","7","3","Ninguna"],e:"Las 3 velas apagadas permanecerán; las demás se consumirán por completo."},
+de:{q:"Du hast 10 brennende Kerzen und löschst 3 davon. Wenn die anderen vollständig abbrennen, wie viele bleiben übrig?",o:["10","7","3","Keine"],e:"Die 3 gelöschten Kerzen bleiben übrig, während die anderen vollständig abbrennen."},
+tr:{q:"10 yanan mumun var ve 3 tanesini söndürüyorsun. Diğerleri tamamen yanarsa kaç mum kalır?",o:["10","7","3","Hiçbiri"],e:"Söndürdüğün 3 mum kalır, diğerleri tamamen yanar."}
+}
+},
+{
+id:"riddle-medium-020",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"إذا كانت 4 قطط تصطاد 4 فئران في 4 دقائق، فكم قطة نحتاج لصيد 100 فأر في 100 دقيقة بالمعدل نفسه؟",o:["100","4","25","10"],e:"كل قطة تصطاد فأراً واحداً كل 4 دقائق، وفي 100 دقيقة تصطاد 25 فأراً. لذلك نحتاج 4 قطط لصيد 100 فأر."},
+en:{q:"If 4 cats catch 4 mice in 4 minutes, how many cats are needed to catch 100 mice in 100 minutes at the same rate?",o:["100","4","25","10"],e:"Each cat catches one mouse every 4 minutes, so in 100 minutes it catches 25 mice. Four cats catch 100 mice."},
+fr:{q:"Si 4 chats attrapent 4 souris en 4 minutes, combien de chats faut-il pour attraper 100 souris en 100 minutes au même rythme ?",o:["100","4","25","10"],e:"Chaque chat attrape une souris toutes les 4 minutes, soit 25 souris en 100 minutes. Il faut donc 4 chats."},
+es:{q:"Si 4 gatos cazan 4 ratones en 4 minutos, ¿cuántos gatos se necesitan para cazar 100 ratones en 100 minutos al mismo ritmo?",o:["100","4","25","10"],e:"Cada gato caza un ratón cada 4 minutos, es decir, 25 en 100 minutos. Se necesitan 4 gatos."},
+de:{q:"Wenn 4 Katzen in 4 Minuten 4 Mäuse fangen, wie viele Katzen braucht man für 100 Mäuse in 100 Minuten bei gleicher Rate?",o:["100","4","25","10"],e:"Jede Katze fängt alle 4 Minuten eine Maus, also 25 in 100 Minuten. Daher reichen 4 Katzen."},
+tr:{q:"4 kedi 4 dakikada 4 fare yakalıyorsa, aynı hızla 100 dakikada 100 fare yakalamak için kaç kedi gerekir?",o:["100","4","25","10"],e:"Her kedi 4 dakikada bir fare yakalar; 100 dakikada 25 fare yakalar. Bu nedenle 4 kedi gerekir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-021",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"عدد مكوّن من رقمين، مجموع رقميه 9، وإذا عكست الرقمين زاد العدد 27. ما العدد؟",o:["36","45","36","63"],e:"العدد هو 36، وعكسه 63، والفرق بينهما 27. مجموع الرقمين 9."},
+en:{q:"A two-digit number has digits that add up to 9. Reversing its digits makes it 27 larger. What is the number?",o:["27","45","36","63"],e:"The number is 36. Reversing it gives 63, which is 27 larger. Its digits add up to 9."},
+fr:{q:"Un nombre à deux chiffres a des chiffres dont la somme est 9. En inversant les chiffres, le nombre augmente de 27. Quel est ce nombre ?",o:["27","45","36","63"],e:"Le nombre est 36. Son inverse est 63, soit 27 de plus. La somme des chiffres est 9."},
+es:{q:"Un número de dos cifras tiene dígitos cuya suma es 9. Al invertirlos, el número aumenta en 27. ¿Cuál es el número?",o:["27","45","36","63"],e:"El número es 36. Al invertirlo se obtiene 63, que es 27 más. Sus cifras suman 9."},
+de:{q:"Eine zweistellige Zahl hat Ziffern, deren Summe 9 beträgt. Vertauscht man die Ziffern, wird die Zahl um 27 größer. Welche Zahl ist es?",o:["27","45","36","63"],e:"Die Zahl ist 36. Umgekehrt ergibt sie 63, also 27 mehr. Die Ziffern ergeben zusammen 9."},
+tr:{q:"İki basamaklı bir sayının rakamları toplamı 9'dur. Rakamları ters çevrilince sayı 27 artıyor. Bu sayı kaçtır?",o:["27","45","36","63"],e:"Sayı 36'dır. Tersi 63 olur ve 27 fazladır. Rakamlarının toplamı 9'dur."}
+}
+},
+{
+id:"riddle-medium-022",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"لديك إبريق سعته 5 لترات وآخر سعته 3 لترات، ولا توجد عليهما علامات قياس. كيف تحصل على 4 لترات بالضبط؟",o:["املأ إبريق 5 لترات، واسكب منه في إبريق 3 لترات، ثم أفرغ إبريق 3 لترات وانقل إليه اللترين المتبقيين، ثم املأ إبريق 5 لترات واسكب منه لترًا واحدًا لإكمال إبريق 3 لترات؛ فيبقى 4 لترات","املأ إبريق 3 لترات مرتين","املأ الإبريقين معاً","لا يمكن ذلك"],e:"بعد نقل اللترين إلى إبريق 3 لترات، أعد ملء إبريق 5 لترات. يحتاج إبريق 3 لترات إلى لتر واحد فقط ليكتمل، فيتبقى 4 لترات في إبريق 5."},
+en:{q:"You have a 5-liter jug and a 3-liter jug, with no measuring marks. How can you get exactly 4 liters?",o:["Fill the 5-liter jug, pour into the 3-liter jug, empty the 3-liter jug and transfer the remaining 2 liters into it, refill the 5-liter jug, then pour 1 liter into the 3-liter jug; 4 liters remain","Fill the 3-liter jug twice","Fill both jugs together","It is impossible"],e:"After transferring 2 liters into the 3-liter jug, refill the 5-liter jug. Only 1 liter is needed to fill the smaller jug, leaving exactly 4 liters."},
+fr:{q:"Vous avez un récipient de 5 litres et un autre de 3 litres, sans graduations. Comment obtenir exactement 4 litres ?",o:["Remplissez le récipient de 5 litres, versez dans celui de 3 litres, videz ce dernier et transférez-y les 2 litres restants. Remplissez à nouveau le récipient de 5 litres et versez 1 litre dans le petit récipient : il reste 4 litres","Remplissez deux fois le récipient de 3 litres","Remplissez les deux récipients ensemble","C'est impossible"],e:"Après avoir transféré 2 litres dans le petit récipient, remplissez à nouveau le grand. Il ne faut qu'un litre pour remplir le petit, donc il reste 4 litres."},
+es:{q:"Tienes una jarra de 5 litros y otra de 3 litros, sin marcas de medida. ¿Cómo consigues exactamente 4 litros?",o:["Llena la jarra de 5 litros y vierte en la de 3. Vacía la de 3 y pasa a ella los 2 litros restantes. Vuelve a llenar la de 5 y vierte 1 litro en la pequeña: quedan 4 litros","Llena dos veces la jarra de 3 litros","Llena ambas jarras a la vez","Es imposible"],e:"Después de pasar 2 litros a la jarra pequeña, vuelve a llenar la grande. Solo hace falta 1 litro para llenar la pequeña, por lo que quedan 4 litros."},
+de:{q:"Du hast einen 5-Liter-Krug und einen 3-Liter-Krug ohne Markierungen. Wie bekommst du genau 4 Liter?",o:["Fülle den 5-Liter-Krug und gieße in den 3-Liter-Krug. Leere den kleinen Krug und fülle die verbleibenden 2 Liter hinein. Fülle den großen erneut und gieße 1 Liter in den kleinen: 4 Liter bleiben übrig","Fülle den 3-Liter-Krug zweimal","Fülle beide Krüge gleichzeitig","Das ist unmöglich"],e:"Nach dem Umfüllen der 2 Liter in den kleinen Krug füllst du den großen erneut. Der kleine braucht nur noch 1 Liter, sodass 4 Liter übrig bleiben."},
+tr:{q:"Üzerlerinde ölçü çizgisi olmayan 5 litrelik ve 3 litrelik iki sürahin var. Tam olarak 4 litreyi nasıl elde edersin?",o:["5 litrelik sürahiyi doldur ve 3 litrelik olana dök. Küçük sürahiyi boşaltıp kalan 2 litreyi içine aktar. Büyük sürahiyi yeniden doldur ve küçük sürahiyi tamamlamak için 1 litre dök; geriye 4 litre kalır","3 litrelik sürahiyi iki kez doldur","İki sürahiyi aynı anda doldur","Bu mümkün değildir"],e:"Küçük sürahide 2 litre kaldıktan sonra büyük sürahiyi yeniden doldur. Küçük sürahiyi tamamlamak için 1 litre gerekir; büyükte 4 litre kalır."}
+}
+},
+{
+id:"riddle-medium-023",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما العدد الذي إذا أضفت إليه ربعه أصبح 25؟",o:["15","20","18","16"],e:"ربع 20 هو 5، و20 + 5 = 25."},
+en:{q:"What number becomes 25 when you add one quarter of itself to it?",o:["15","20","18","16"],e:"One quarter of 20 is 5, and 20 + 5 = 25."},
+fr:{q:"Quel nombre devient 25 lorsqu'on lui ajoute son quart ?",o:["15","20","18","16"],e:"Le quart de 20 est 5, et 20 + 5 = 25."},
+es:{q:"¿Qué número se convierte en 25 al sumarle su cuarta parte?",o:["15","20","18","16"],e:"La cuarta parte de 20 es 5, y 20 + 5 = 25."},
+de:{q:"Welche Zahl ergibt 25, wenn man ein Viertel von ihr zu ihr addiert?",o:["15","20","18","16"],e:"Ein Viertel von 20 ist 5, und 20 + 5 = 25."},
+tr:{q:"Bir sayının dörtte biri kendisine eklendiğinde sonuç 25 oluyor. Bu sayı kaçtır?",o:["15","20","18","16"],e:"20'nin dörtte biri 5'tir. 20 + 5 = 25."}
+}
+},
+{
+id:"riddle-medium-024",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"في عائلة، لكل بنت عدد الإخوة الذكور نفسه الذي لديها من الأخوات، ولكل ولد عدد الأخوات ضعف عدد إخوته الذكور. كم بنتاً وكم ولداً في العائلة؟",o:["3 بنات و4 أولاد","4 بنات و3 أولاد","5 بنات و2 ولدين","4 بنات و4 أولاد"],e:"هناك 4 بنات و3 أولاد: كل بنت لديها 3 أخوات و3 إخوة، وكل ولد لديه 4 أخوات وأخوان، أي ضعف عدد إخوته الذكور."},
+en:{q:"In a family, each girl has as many brothers as sisters. Each boy has twice as many sisters as brothers. How many girls and boys are there?",o:["3 girls and 4 boys","4 girls and 3 boys","5 girls and 2 boys","4 girls and 4 boys"],e:"There are 4 girls and 3 boys. Each girl has 3 sisters and 3 brothers. Each boy has 4 sisters and 2 brothers."},
+fr:{q:"Dans une famille, chaque fille a autant de frères que de sœurs. Chaque garçon a deux fois plus de sœurs que de frères. Combien y a-t-il de filles et de garçons ?",o:["3 filles et 4 garçons","4 filles et 3 garçons","5 filles et 2 garçons","4 filles et 4 garçons"],e:"Il y a 4 filles et 3 garçons. Chaque fille a 3 sœurs et 3 frères. Chaque garçon a 4 sœurs et 2 frères."},
+es:{q:"En una familia, cada niña tiene tantos hermanos como hermanas. Cada niño tiene el doble de hermanas que de hermanos. ¿Cuántas niñas y niños hay?",o:["3 niñas y 4 niños","4 niñas y 3 niños","5 niñas y 2 niños","4 niñas y 4 niños"],e:"Hay 4 niñas y 3 niños. Cada niña tiene 3 hermanas y 3 hermanos. Cada niño tiene 4 hermanas y 2 hermanos."},
+de:{q:"In einer Familie hat jedes Mädchen genauso viele Brüder wie Schwestern. Jeder Junge hat doppelt so viele Schwestern wie Brüder. Wie viele Mädchen und Jungen gibt es?",o:["3 Mädchen und 4 Jungen","4 Mädchen und 3 Jungen","5 Mädchen und 2 Jungen","4 Mädchen und 4 Jungen"],e:"Es gibt 4 Mädchen und 3 Jungen. Jedes Mädchen hat 3 Schwestern und 3 Brüder. Jeder Junge hat 4 Schwestern und 2 Brüder."},
+tr:{q:"Bir ailede her kızın erkek kardeş sayısı kız kardeş sayısına eşittir. Her erkeğin kız kardeş sayısı erkek kardeşlerinin iki katıdır. Ailede kaç kız ve kaç erkek vardır?",o:["3 kız ve 4 erkek","4 kız ve 3 erkek","5 kız ve 2 erkek","4 kız ve 4 erkek"],e:"Ailede 4 kız ve 3 erkek vardır. Her kızın 3 kız kardeşi ve 3 erkek kardeşi vardır. Her erkeğin 4 kız kardeşi ve 2 erkek kardeşi vardır."}
+}
+},
+{
+id:"riddle-medium-025",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"إذا استغرق بناء جدار 6 عمال 8 أيام، فكم يوماً يحتاج 12 عاملاً لإنجاز الجدار نفسه بالمعدل نفسه؟",o:["4 أيام","6 أيام","8 أيام","12 يوماً"],e:"عند مضاعفة عدد العمال من 6 إلى 12، ينخفض الوقت إلى النصف: 8 ÷ 2 = 4 أيام."},
+en:{q:"If 6 workers take 8 days to build a wall, how many days will 12 workers need at the same rate?",o:["4 days","6 days","8 days","12 days"],e:"Doubling the workers from 6 to 12 halves the time: 8 ÷ 2 = 4 days."},
+fr:{q:"Si 6 ouvriers mettent 8 jours à construire un mur, combien de jours faudra-t-il à 12 ouvriers au même rythme ?",o:["4 jours","6 jours","8 jours","12 jours"],e:"Doubler le nombre d'ouvriers réduit le temps de moitié : 8 ÷ 2 = 4 jours."},
+es:{q:"Si 6 trabajadores tardan 8 días en construir un muro, ¿cuántos días necesitarán 12 trabajadores al mismo ritmo?",o:["4 días","6 días","8 días","12 días"],e:"Duplicar el número de trabajadores reduce el tiempo a la mitad: 8 ÷ 2 = 4 días."},
+de:{q:"Wenn 6 Arbeiter 8 Tage brauchen, um eine Mauer zu bauen, wie viele Tage benötigen 12 Arbeiter bei gleicher Leistung?",o:["4 Tage","6 Tage","8 Tage","12 Tage"],e:"Die doppelte Arbeiterzahl halbiert die Zeit: 8 ÷ 2 = 4 Tage."},
+tr:{q:"6 işçi bir duvarı 8 günde yapıyorsa aynı hızla çalışan 12 işçi kaç günde bitirir?",o:["4 gün","6 gün","8 gün","12 gün"],e:"İşçi sayısı iki katına çıkınca süre yarıya iner: 8 ÷ 2 = 4 gün."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-026",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما العدد التالي في المتتالية: 2، 6، 12، 20، 30، ؟",o:["36","40","42","44"],e:"الفروق هي 4 ثم 6 ثم 8 ثم 10، لذا الفرق التالي 12، والناتج 42."},
+en:{q:"What is the next number in the sequence: 2, 6, 12, 20, 30, ?",o:["36","40","42","44"],e:"The differences are 4, 6, 8, and 10. The next difference is 12, giving 42."},
+fr:{q:"Quel est le nombre suivant dans la suite : 2, 6, 12, 20, 30, ?",o:["36","40","42","44"],e:"Les différences sont 4, 6, 8 et 10. La suivante est 12, ce qui donne 42."},
+es:{q:"¿Cuál es el siguiente número de la serie: 2, 6, 12, 20, 30, ?",o:["36","40","42","44"],e:"Las diferencias son 4, 6, 8 y 10. La siguiente es 12, por lo que el resultado es 42."},
+de:{q:"Welche Zahl kommt als Nächstes: 2, 6, 12, 20, 30, ?",o:["36","40","42","44"],e:"Die Abstände sind 4, 6, 8 und 10. Der nächste Abstand ist 12, also ergibt sich 42."},
+tr:{q:"2, 6, 12, 20, 30, ? dizisindeki sonraki sayı nedir?",o:["36","40","42","44"],e:"Farklar 4, 6, 8 ve 10'dur. Sonraki fark 12 olur ve sonuç 42'dir."}
+}
+},
+{
+id:"riddle-medium-027",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"ثمن كتاب وقلم معاً 110 آلاف ليرة. الكتاب أغلى من القلم بـ100 ألف ليرة. كم ثمن القلم؟",o:["10 آلاف ليرة","5 آلاف ليرة","15 ألف ليرة","20 ألف ليرة"],e:"إذا كان القلم 5 آلاف، فالكتاب 105 آلاف، ومجموعهما 110 آلاف، والفرق 100 ألف."},
+en:{q:"A book and a pen cost 110,000 pounds together. The book costs 100,000 pounds more than the pen. How much does the pen cost?",o:["10,000 pounds","5,000 pounds","15,000 pounds","20,000 pounds"],e:"If the pen costs 5,000, the book costs 105,000. Together they cost 110,000, and the difference is 100,000."},
+fr:{q:"Un livre et un stylo coûtent ensemble 110 000 livres. Le livre coûte 100 000 livres de plus que le stylo. Combien coûte le stylo ?",o:["10 000 livres","5 000 livres","15 000 livres","20 000 livres"],e:"Si le stylo coûte 5 000, le livre coûte 105 000. Ensemble, ils coûtent 110 000 et la différence est de 100 000."},
+es:{q:"Un libro y un bolígrafo cuestan juntos 110.000 libras. El libro cuesta 100.000 libras más que el bolígrafo. ¿Cuánto cuesta el bolígrafo?",o:["10.000 libras","5.000 libras","15.000 libras","20.000 libras"],e:"Si el bolígrafo cuesta 5.000, el libro cuesta 105.000. Juntos suman 110.000 y la diferencia es 100.000."},
+de:{q:"Ein Buch und ein Stift kosten zusammen 110.000 Pfund. Das Buch kostet 100.000 Pfund mehr als der Stift. Wie viel kostet der Stift?",o:["10.000 Pfund","5.000 Pfund","15.000 Pfund","20.000 Pfund"],e:"Wenn der Stift 5.000 kostet, kostet das Buch 105.000. Zusammen sind es 110.000, und der Unterschied beträgt 100.000."},
+tr:{q:"Bir kitap ve bir kalem toplam 110.000 lira tutuyor. Kitap kalemden 100.000 lira daha pahalı. Kalem kaç liradır?",o:["10.000 lira","5.000 lira","15.000 lira","20.000 lira"],e:"Kalem 5.000 liraysa kitap 105.000 liradır. Toplamları 110.000, aralarındaki fark 100.000 liradır."}
+}
+},
+{
+id:"riddle-medium-028",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"لديك 9 نقاط مرتبة في مربع من 3 صفوف و3 أعمدة. ما أقل عدد من الخطوط المستقيمة المتصلة اللازمة لتمرير القلم على النقاط التسع كلها دون رفعه؟",o:["3 خطوط","5 خطوط","6 خطوط","4 خطوط"],e:"يمكن وصل النقاط التسع بأربعة خطوط مستقيمة متصلة إذا امتدت بعض الخطوط خارج حدود المربع."},
+en:{q:"You have 9 dots arranged in a 3-by-3 grid. What is the minimum number of connected straight lines needed to pass through all 9 dots without lifting the pen?",o:["3 lines","5 lines","6 lines","4 lines"],e:"All nine dots can be connected with four continuous straight lines if some lines extend beyond the grid."},
+fr:{q:"Vous avez 9 points disposés en grille de 3 sur 3. Quel est le nombre minimum de lignes droites continues pour passer par les 9 points sans lever le crayon ?",o:["3 lignes","5 lignes","6 lignes","4 lignes"],e:"Les neuf points peuvent être reliés par quatre lignes droites continues si certaines lignes dépassent la grille."},
+es:{q:"Tienes 9 puntos colocados en una cuadrícula de 3 por 3. ¿Cuál es el mínimo de líneas rectas conectadas para pasar por los 9 puntos sin levantar el lápiz?",o:["3 líneas","5 líneas","6 líneas","4 líneas"],e:"Los nueve puntos pueden unirse con cuatro líneas rectas continuas si algunas se prolongan fuera de la cuadrícula."},
+de:{q:"Du hast 9 Punkte in einem Raster aus 3 Reihen und 3 Spalten. Wie viele zusammenhängende gerade Linien brauchst du mindestens, um alle Punkte zu treffen, ohne den Stift abzusetzen?",o:["3 Linien","5 Linien","6 Linien","4 Linien"],e:"Alle neun Punkte lassen sich mit vier zusammenhängenden geraden Linien verbinden, wenn einige Linien über das Raster hinausgehen."},
+tr:{q:"3'e 3'lük bir düzende 9 noktan var. Kalemi kaldırmadan tüm noktalardan geçmek için en az kaç bağlantılı düz çizgi gerekir?",o:["3 çizgi","5 çizgi","6 çizgi","4 çizgi"],e:"Bazı çizgiler kare düzeninin dışına taşırılırsa dokuz nokta dört bağlantılı düz çizgiyle birleştirilebilir."}
+}
+},
+{
+id:"riddle-medium-029",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"عدد إذا قسمته على 2 ثم أضفت إليه 7 أصبح 19. ما العدد؟",o:["24","22","26","28"],e:"24 ÷ 2 = 12، و12 + 7 = 19."},
+en:{q:"A number divided by 2 and then increased by 7 becomes 19. What is the number?",o:["24","22","26","28"],e:"24 ÷ 2 = 12, and 12 + 7 = 19."},
+fr:{q:"Un nombre divisé par 2 puis augmenté de 7 donne 19. Quel est ce nombre ?",o:["24","22","26","28"],e:"24 ÷ 2 = 12, puis 12 + 7 = 19."},
+es:{q:"Un número dividido entre 2 y luego aumentado en 7 da 19. ¿Cuál es el número?",o:["24","22","26","28"],e:"24 ÷ 2 = 12 y 12 + 7 = 19."},
+de:{q:"Eine Zahl wird durch 2 geteilt und anschließend um 7 erhöht. Das Ergebnis ist 19. Welche Zahl ist es?",o:["24","22","26","28"],e:"24 ÷ 2 = 12 und 12 + 7 = 19."},
+tr:{q:"Bir sayı 2'ye bölünüp 7 eklendiğinde sonuç 19 oluyor. Bu sayı kaçtır?",o:["24","22","26","28"],e:"24 ÷ 2 = 12 ve 12 + 7 = 19."}
+}
+},
+{
+id:"riddle-medium-030",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"لدى شخص 3 بنات، ولكل بنت أخ واحد مشترك بينهن. كم عدد أولاده؟",o:["6","5","4","3"],e:"لديه ثلاث بنات وأخ واحد مشترك بينهن، أي أربعة أطفال."},
+en:{q:"A person has 3 daughters, and each daughter has the same one brother. How many children does the person have?",o:["6","4","5","3"],e:"There are three daughters and one brother shared by all of them, making four children."},
+fr:{q:"Une personne a 3 filles, et chacune a le même frère. Combien d'enfants cette personne a-t-elle ?",o:["6","4","5","3"],e:"Il y a trois filles et un frère commun, soit quatre enfants."},
+es:{q:"Una persona tiene 3 hijas y cada una tiene el mismo hermano. ¿Cuántos hijos tiene en total?",o:["6","4","5","3"],e:"Hay tres hijas y un hermano compartido por todas, en total cuatro hijos."},
+de:{q:"Eine Person hat 3 Töchter, und jede hat denselben Bruder. Wie viele Kinder hat die Person insgesamt?",o:["6","4","5","3"],e:"Es gibt drei Töchter und einen gemeinsamen Bruder, also insgesamt vier Kinder."},
+tr:{q:"Bir kişinin 3 kızı var ve her kızın aynı erkek kardeşi var. Bu kişinin toplam kaç çocuğu vardır?",o:["6","4","5","3"],e:"Üç kız ve hepsinin ortak bir erkek kardeşi vardır. Toplam dört çocuk eder."}
+}
+},
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-031",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"إذا كان 3 أقلام ودفتران يساويان 16، وكان القلم الواحد يساوي 2، فما ثمن الدفتر الواحد؟",o:["4","5","6","7"],e:"ثمن 3 أقلام هو 6، ويتبقى 10 للدفترين، أي 5 لكل دفتر."},
+en:{q:"If 3 pens and 2 notebooks cost 16, and one pen costs 2, how much does one notebook cost?",o:["4","5","6","7"],e:"Three pens cost 6, leaving 10 for two notebooks, or 5 each."},
+fr:{q:"Si 3 stylos et 2 cahiers coûtent 16, et qu'un stylo coûte 2, combien coûte un cahier ?",o:["4","5","6","7"],e:"Les trois stylos coûtent 6. Il reste 10 pour les deux cahiers, soit 5 chacun."},
+es:{q:"Si 3 bolígrafos y 2 cuadernos cuestan 16, y un bolígrafo cuesta 2, ¿cuánto cuesta un cuaderno?",o:["4","5","6","7"],e:"Los tres bolígrafos cuestan 6. Quedan 10 para los dos cuadernos, es decir, 5 cada uno."},
+de:{q:"Wenn 3 Stifte und 2 Hefte zusammen 16 kosten und ein Stift 2 kostet, wie viel kostet ein Heft?",o:["4","5","6","7"],e:"Drei Stifte kosten 6. Für zwei Hefte bleiben 10, also kostet jedes 5."},
+tr:{q:"3 kalem ve 2 defter toplam 16 ediyorsa ve bir kalem 2 ise bir defter kaçtır?",o:["4","5","6","7"],e:"Üç kalem 6 eder. İki defter için 10 kalır; bir defter 5 eder."}
+}
+},
+{
+id:"riddle-medium-032",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما العدد المكوّن من رقمين الذي إذا ضربت رقميه كان الناتج 24، وإذا جمعتهما كان الناتج 10؟",o:["46","38","64","82"],e:"الرقمان هما 6 و4؛ حاصل ضربهما 24 ومجموعهما 10. العدد المختار هو 64."},
+en:{q:"Which two-digit number has digits whose product is 24 and whose sum is 10?",o:["46","38","64","82"],e:"The digits are 6 and 4. Their product is 24 and their sum is 10. The chosen number is 64."},
+fr:{q:"Quel nombre à deux chiffres possède des chiffres dont le produit est 24 et la somme est 10 ?",o:["46","38","64","82"],e:"Les chiffres sont 6 et 4. Leur produit est 24 et leur somme est 10. Le nombre choisi est 64."},
+es:{q:"¿Qué número de dos cifras tiene dígitos cuyo producto es 24 y cuya suma es 10?",o:["46","38","64","82"],e:"Los dígitos son 6 y 4. Su producto es 24 y su suma es 10. El número elegido es 64."},
+de:{q:"Welche zweistellige Zahl hat Ziffern, deren Produkt 24 und deren Summe 10 ist?",o:["46","38","64","82"],e:"Die Ziffern sind 6 und 4. Ihr Produkt ist 24 und ihre Summe ist 10. Die gewählte Zahl ist 64."},
+tr:{q:"Rakamlarının çarpımı 24, toplamı 10 olan iki basamaklı sayı hangisidir?",o:["46","38","64","82"],e:"Rakamlar 6 ve 4'tür. Çarpımları 24, toplamları 10'dur. Seçilen sayı 64'tür."}
+}
+},
+{
+id:"riddle-medium-033",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"في درج 5 جوارب سوداء و5 جوارب بيضاء. ما أقل عدد من الجوارب تسحبه في الظلام لتضمن الحصول على زوج من اللون نفسه؟",o:["3","2","4","5"],e:"بسحب 3 جوارب على الأقل، لا بد أن يكون اثنان منها من اللون نفسه، لأن هناك لونين فقط."},
+en:{q:"A drawer contains 5 black socks and 5 white socks. What is the minimum number you must draw in the dark to guarantee a matching pair?",o:["3","2","4","5"],e:"With 3 socks, at least two must have the same color because there are only two colors."},
+fr:{q:"Un tiroir contient 5 chaussettes noires et 5 blanches. Combien faut-il en tirer au minimum dans le noir pour garantir une paire de même couleur ?",o:["3","2","4","5"],e:"Avec 3 chaussettes, au moins deux seront de la même couleur puisqu'il n'y a que deux couleurs."},
+es:{q:"Un cajón contiene 5 calcetines negros y 5 blancos. ¿Cuál es el mínimo que debes sacar a oscuras para garantizar un par del mismo color?",o:["3","2","4","5"],e:"Al sacar 3 calcetines, al menos dos serán del mismo color, porque solo hay dos colores."},
+de:{q:"Eine Schublade enthält 5 schwarze und 5 weiße Socken. Wie viele musst du im Dunkeln mindestens herausnehmen, um sicher ein gleichfarbiges Paar zu haben?",o:["3","2","4","5"],e:"Bei 3 Socken müssen mindestens zwei dieselbe Farbe haben, da es nur zwei Farben gibt."},
+tr:{q:"Bir çekmecede 5 siyah ve 5 beyaz çorap var. Karanlıkta aynı renkten bir çift garanti etmek için en az kaç çorap çekmelisin?",o:["3","2","4","5"],e:"3 çorap çekildiğinde en az ikisi aynı renkte olur, çünkü yalnızca iki renk vardır."}
+}
+},
+{
+id:"riddle-medium-034",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"إذا كان مجموع عددين 50 والفرق بينهما 10، فما العدد الأكبر؟",o:["20","25","35","30"],e:"العددان هما 30 و20؛ مجموعهما 50 والفرق بينهما 10."},
+en:{q:"Two numbers add up to 50, and their difference is 10. What is the larger number?",o:["20","25","35","30"],e:"The numbers are 30 and 20. Their sum is 50 and their difference is 10."},
+fr:{q:"La somme de deux nombres est 50 et leur différence est 10. Quel est le plus grand nombre ?",o:["20","25","35","30"],e:"Les nombres sont 30 et 20. Leur somme est 50 et leur différence est 10."},
+es:{q:"Dos números suman 50 y su diferencia es 10. ¿Cuál es el mayor?",o:["20","25","35","30"],e:"Los números son 30 y 20. Su suma es 50 y su diferencia es 10."},
+de:{q:"Zwei Zahlen ergeben zusammen 50, und ihre Differenz beträgt 10. Welche ist die größere Zahl?",o:["20","25","35","30"],e:"Die Zahlen sind 30 und 20. Ihre Summe ist 50 und ihre Differenz ist 10."},
+tr:{q:"İki sayının toplamı 50, farkları 10'dur. Büyük sayı kaçtır?",o:["20","25","35","30"],e:"Sayılar 30 ve 20'dir. Toplamları 50, farkları 10'dur."}
+}
+},
+{
+id:"riddle-medium-035",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"رجل ينظر إلى صورة ويقول: ليس لدي إخوة أو أخوات، لكن والد هذا الشخص هو ابن أبي. من الشخص الموجود في الصورة؟",o:["والده","ابنه","عمه","جده"],e:"بما أنه ليس لديه إخوة، فإن عبارة ابن أبي تشير إليه هو نفسه؛ لذلك فهو والد الشخص الموجود في الصورة، أي أن الصورة لابنه."},
+en:{q:"A man looks at a picture and says: I have no brothers or sisters, but this person's father is my father's son. Who is in the picture?",o:["His father","His son","His uncle","His grandfather"],e:"Since he has no siblings, his father's son is himself. Therefore, he is the father of the person in the picture: his son."},
+fr:{q:"Un homme regarde une photo et dit : Je n'ai ni frères ni sœurs, mais le père de cette personne est le fils de mon père. Qui est sur la photo ?",o:["Son père","Son fils","Son oncle","Son grand-père"],e:"Comme il n'a pas de frères et sœurs, le fils de son père est lui-même. La personne sur la photo est donc son fils."},
+es:{q:"Un hombre mira una fotografía y dice: No tengo hermanos ni hermanas, pero el padre de esta persona es el hijo de mi padre. ¿Quién aparece en la foto?",o:["Su padre","Su hijo","Su tío","Su abuelo"],e:"Como no tiene hermanos, el hijo de su padre es él mismo. Por tanto, la persona de la foto es su hijo."},
+de:{q:"Ein Mann betrachtet ein Foto und sagt: Ich habe keine Geschwister, aber der Vater dieser Person ist der Sohn meines Vaters. Wer ist auf dem Foto?",o:["Sein Vater","Sein Sohn","Sein Onkel","Sein Großvater"],e:"Da er keine Geschwister hat, ist der Sohn seines Vaters er selbst. Die Person auf dem Foto ist also sein Sohn."},
+tr:{q:"Bir adam fotoğrafa bakıp şöyle diyor: Kardeşim yok ama bu kişinin babası benim babamın oğludur. Fotoğraftaki kişi kimdir?",o:["Babası","Oğlu","Amcası","Dedesi"],e:"Kardeşi olmadığı için babasının oğlu kendisidir. Bu nedenle fotoğraftaki kişi onun oğludur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-031",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"إذا كان 3 أقلام ودفتران يساويان 16، وكان القلم الواحد يساوي 2، فما ثمن الدفتر الواحد؟",o:["4","5","6","7"],e:"ثمن 3 أقلام هو 6، ويتبقى 10 للدفترين، أي 5 لكل دفتر."},
+en:{q:"If 3 pens and 2 notebooks cost 16, and one pen costs 2, how much does one notebook cost?",o:["4","5","6","7"],e:"Three pens cost 6, leaving 10 for two notebooks, or 5 each."},
+fr:{q:"Si 3 stylos et 2 cahiers coûtent 16, et qu'un stylo coûte 2, combien coûte un cahier ?",o:["4","5","6","7"],e:"Les trois stylos coûtent 6. Il reste 10 pour les deux cahiers, soit 5 chacun."},
+es:{q:"Si 3 bolígrafos y 2 cuadernos cuestan 16, y un bolígrafo cuesta 2, ¿cuánto cuesta un cuaderno?",o:["4","5","6","7"],e:"Los tres bolígrafos cuestan 6. Quedan 10 para los dos cuadernos, es decir, 5 cada uno."},
+de:{q:"Wenn 3 Stifte und 2 Hefte zusammen 16 kosten und ein Stift 2 kostet, wie viel kostet ein Heft?",o:["4","5","6","7"],e:"Drei Stifte kosten 6. Für zwei Hefte bleiben 10, also kostet jedes 5."},
+tr:{q:"3 kalem ve 2 defter toplam 16 ediyorsa ve bir kalem 2 ise bir defter kaçtır?",o:["4","5","6","7"],e:"Üç kalem 6 eder. İki defter için 10 kalır; bir defter 5 eder."}
+}
+},
+{
+id:"riddle-medium-032",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما العدد المكوّن من رقمين الذي إذا ضربت رقميه كان الناتج 24، وإذا جمعتهما كان الناتج 10؟",o:["46","38","64","82"],e:"الرقمان هما 6 و4؛ حاصل ضربهما 24 ومجموعهما 10. العدد المختار هو 64."},
+en:{q:"Which two-digit number has digits whose product is 24 and whose sum is 10?",o:["46","38","64","82"],e:"The digits are 6 and 4. Their product is 24 and their sum is 10. The chosen number is 64."},
+fr:{q:"Quel nombre à deux chiffres possède des chiffres dont le produit est 24 et la somme est 10 ?",o:["46","38","64","82"],e:"Les chiffres sont 6 et 4. Leur produit est 24 et leur somme est 10. Le nombre choisi est 64."},
+es:{q:"¿Qué número de dos cifras tiene dígitos cuyo producto es 24 y cuya suma es 10?",o:["46","38","64","82"],e:"Los dígitos son 6 y 4. Su producto es 24 y su suma es 10. El número elegido es 64."},
+de:{q:"Welche zweistellige Zahl hat Ziffern, deren Produkt 24 und deren Summe 10 ist?",o:["46","38","64","82"],e:"Die Ziffern sind 6 und 4. Ihr Produkt ist 24 und ihre Summe ist 10. Die gewählte Zahl ist 64."},
+tr:{q:"Rakamlarının çarpımı 24, toplamı 10 olan iki basamaklı sayı hangisidir?",o:["46","38","64","82"],e:"Rakamlar 6 ve 4'tür. Çarpımları 24, toplamları 10'dur. Seçilen sayı 64'tür."}
+}
+},
+{
+id:"riddle-medium-033",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"في درج 5 جوارب سوداء و5 جوارب بيضاء. ما أقل عدد من الجوارب تسحبه في الظلام لتضمن الحصول على زوج من اللون نفسه؟",o:["3","2","4","5"],e:"بسحب 3 جوارب على الأقل، لا بد أن يكون اثنان منها من اللون نفسه، لأن هناك لونين فقط."},
+en:{q:"A drawer contains 5 black socks and 5 white socks. What is the minimum number you must draw in the dark to guarantee a matching pair?",o:["3","2","4","5"],e:"With 3 socks, at least two must have the same color because there are only two colors."},
+fr:{q:"Un tiroir contient 5 chaussettes noires et 5 blanches. Combien faut-il en tirer au minimum dans le noir pour garantir une paire de même couleur ?",o:["3","2","4","5"],e:"Avec 3 chaussettes, au moins deux seront de la même couleur puisqu'il n'y a que deux couleurs."},
+es:{q:"Un cajón contiene 5 calcetines negros y 5 blancos. ¿Cuál es el mínimo que debes sacar a oscuras para garantizar un par del mismo color?",o:["3","2","4","5"],e:"Al sacar 3 calcetines, al menos dos serán del mismo color, porque solo hay dos colores."},
+de:{q:"Eine Schublade enthält 5 schwarze und 5 weiße Socken. Wie viele musst du im Dunkeln mindestens herausnehmen, um sicher ein gleichfarbiges Paar zu haben?",o:["3","2","4","5"],e:"Bei 3 Socken müssen mindestens zwei dieselbe Farbe haben, da es nur zwei Farben gibt."},
+tr:{q:"Bir çekmecede 5 siyah ve 5 beyaz çorap var. Karanlıkta aynı renkten bir çift garanti etmek için en az kaç çorap çekmelisin?",o:["3","2","4","5"],e:"3 çorap çekildiğinde en az ikisi aynı renkte olur, çünkü yalnızca iki renk vardır."}
+}
+},
+{
+id:"riddle-medium-034",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"إذا كان مجموع عددين 50 والفرق بينهما 10، فما العدد الأكبر؟",o:["20","25","35","30"],e:"العددان هما 30 و20؛ مجموعهما 50 والفرق بينهما 10."},
+en:{q:"Two numbers add up to 50, and their difference is 10. What is the larger number?",o:["20","25","35","30"],e:"The numbers are 30 and 20. Their sum is 50 and their difference is 10."},
+fr:{q:"La somme de deux nombres est 50 et leur différence est 10. Quel est le plus grand nombre ?",o:["20","25","35","30"],e:"Les nombres sont 30 et 20. Leur somme est 50 et leur différence est 10."},
+es:{q:"Dos números suman 50 y su diferencia es 10. ¿Cuál es el mayor?",o:["20","25","35","30"],e:"Los números son 30 y 20. Su suma es 50 y su diferencia es 10."},
+de:{q:"Zwei Zahlen ergeben zusammen 50, und ihre Differenz beträgt 10. Welche ist die größere Zahl?",o:["20","25","35","30"],e:"Die Zahlen sind 30 und 20. Ihre Summe ist 50 und ihre Differenz ist 10."},
+tr:{q:"İki sayının toplamı 50, farkları 10'dur. Büyük sayı kaçtır?",o:["20","25","35","30"],e:"Sayılar 30 ve 20'dir. Toplamları 50, farkları 10'dur."}
+}
+},
+{
+id:"riddle-medium-035",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"رجل ينظر إلى صورة ويقول: ليس لدي إخوة أو أخوات، لكن والد هذا الشخص هو ابن أبي. من الشخص الموجود في الصورة؟",o:["والده","ابنه","عمه","جده"],e:"بما أنه ليس لديه إخوة، فإن عبارة ابن أبي تشير إليه هو نفسه؛ لذلك فهو والد الشخص الموجود في الصورة، أي أن الصورة لابنه."},
+en:{q:"A man looks at a picture and says: I have no brothers or sisters, but this person's father is my father's son. Who is in the picture?",o:["His father","His son","His uncle","His grandfather"],e:"Since he has no siblings, his father's son is himself. Therefore, he is the father of the person in the picture: his son."},
+fr:{q:"Un homme regarde une photo et dit : Je n'ai ni frères ni sœurs, mais le père de cette personne est le fils de mon père. Qui est sur la photo ?",o:["Son père","Son fils","Son oncle","Son grand-père"],e:"Comme il n'a pas de frères et sœurs, le fils de son père est lui-même. La personne sur la photo est donc son fils."},
+es:{q:"Un hombre mira una fotografía y dice: No tengo hermanos ni hermanas, pero el padre de esta persona es el hijo de mi padre. ¿Quién aparece en la foto?",o:["Su padre","Su hijo","Su tío","Su abuelo"],e:"Como no tiene hermanos, el hijo de su padre es él mismo. Por tanto, la persona de la foto es su hijo."},
+de:{q:"Ein Mann betrachtet ein Foto und sagt: Ich habe keine Geschwister, aber der Vater dieser Person ist der Sohn meines Vaters. Wer ist auf dem Foto?",o:["Sein Vater","Sein Sohn","Sein Onkel","Sein Großvater"],e:"Da er keine Geschwister hat, ist der Sohn seines Vaters er selbst. Die Person auf dem Foto ist also sein Sohn."},
+tr:{q:"Bir adam fotoğrafa bakıp şöyle diyor: Kardeşim yok ama bu kişinin babası benim babamın oğludur. Fotoğraftaki kişi kimdir?",o:["Babası","Oğlu","Amcası","Dedesi"],e:"Kardeşi olmadığı için babasının oğlu kendisidir. Bu nedenle fotoğraftaki kişi onun oğludur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-036",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"إذا كان عمر أحمد ضعف عمر أخيه، وبعد 10 سنوات سيكون مجموع عمريهما 50 سنة، فكم عمر أحمد الآن؟",o:["10","15","20","25"],e:"مجموع عمريهما الآن 30، وعمر أحمد ضعف عمر أخيه؛ إذن عمر أحمد 20 وأخيه 10."},
+en:{q:"Ahmed is twice as old as his brother. In 10 years, their ages will total 50. How old is Ahmed now?",o:["10","15","20","25"],e:"Their current ages total 30. Ahmed is twice his brother's age, so Ahmed is 20 and his brother is 10."},
+fr:{q:"Ahmed a deux fois l'âge de son frère. Dans 10 ans, la somme de leurs âges sera de 50 ans. Quel âge a Ahmed aujourd'hui ?",o:["10","15","20","25"],e:"Leurs âges actuels totalisent 30 ans. Ahmed a 20 ans et son frère 10 ans."},
+es:{q:"Ahmed tiene el doble de edad que su hermano. Dentro de 10 años, la suma de sus edades será 50. ¿Cuántos años tiene Ahmed ahora?",o:["10","15","20","25"],e:"Sus edades actuales suman 30. Ahmed tiene 20 años y su hermano 10."},
+de:{q:"Ahmed ist doppelt so alt wie sein Bruder. In 10 Jahren werden ihre Alterszahlen zusammen 50 ergeben. Wie alt ist Ahmed jetzt?",o:["10","15","20","25"],e:"Ihre jetzigen Alterszahlen ergeben zusammen 30. Ahmed ist 20 und sein Bruder 10 Jahre alt."},
+tr:{q:"Ahmed erkek kardeşinin yaşının iki katıdır. 10 yıl sonra yaşlarının toplamı 50 olacak. Ahmed şimdi kaç yaşındadır?",o:["10","15","20","25"],e:"Şimdiki yaşlarının toplamı 30'dur. Ahmed 20, kardeşi 10 yaşındadır."}
+}
+},
+{
+id:"riddle-medium-037",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"لديك 12 قطعة نقدية متشابهة، واحدة منها مزيفة وأخف وزناً. ما أقل عدد من الوزنات بميزان ذي كفتين لتحديد القطعة المزيفة؟",o:["3 وزنات","4 وزنات","5 وزنات","وزنتان"],e:"يمكن تحديد القطعة الأخف من بين 12 قطعة بثلاث وزنات باستخدام تقسيمات مدروسة إلى مجموعات."},
+en:{q:"You have 12 identical-looking coins, but one is counterfeit and lighter. What is the minimum number of balance-scale weighings needed to find it?",o:["3 weighings","4 weighings","5 weighings","2 weighings"],e:"The lighter coin among 12 can be identified in three weighings using carefully chosen groups."},
+fr:{q:"Vous avez 12 pièces identiques, mais l'une est fausse et plus légère. Quel est le nombre minimum de pesées nécessaires avec une balance à deux plateaux ?",o:["3 pesées","4 pesées","5 pesées","2 pesées"],e:"La pièce plus légère parmi 12 peut être identifiée en trois pesées grâce à une répartition réfléchie."},
+es:{q:"Tienes 12 monedas aparentemente iguales, pero una es falsa y pesa menos. ¿Cuál es el mínimo de pesadas necesarias para encontrarla?",o:["3 pesadas","4 pesadas","5 pesadas","2 pesadas"],e:"La moneda más ligera entre 12 puede identificarse en tres pesadas mediante una división cuidadosa en grupos."},
+de:{q:"Du hast 12 gleich aussehende Münzen, aber eine ist gefälscht und leichter. Wie viele Wägungen brauchst du mindestens, um sie zu finden?",o:["3 Wägungen","4 Wägungen","5 Wägungen","2 Wägungen"],e:"Die leichtere Münze unter 12 Münzen lässt sich mit drei sorgfältig geplanten Wägungen finden."},
+tr:{q:"Birbirine benzeyen 12 madeni paradan biri sahtedir ve daha hafiftir. İki kefeli terazide sahte parayı bulmak için en az kaç tartım gerekir?",o:["3 tartım","4 tartım","5 tartım","2 tartım"],e:"Dikkatli grup ayırma yöntemiyle 12 para arasındaki hafif olan para üç tartımda bulunabilir."}
+}
+},
+{
+id:"riddle-medium-038",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما العدد التالي في المتتالية: 1، 1، 2، 3، 5، 8، ؟",o:["11","12","15","13"],e:"كل عدد يساوي مجموع العددين السابقين له؛ 5 + 8 = 13."},
+en:{q:"What is the next number in the sequence: 1, 1, 2, 3, 5, 8, ?",o:["11","12","15","13"],e:"Each number is the sum of the two preceding numbers: 5 + 8 = 13."},
+fr:{q:"Quel est le nombre suivant dans la suite : 1, 1, 2, 3, 5, 8, ?",o:["11","12","15","13"],e:"Chaque nombre est la somme des deux précédents : 5 + 8 = 13."},
+es:{q:"¿Cuál es el siguiente número de la serie: 1, 1, 2, 3, 5, 8, ?",o:["11","12","15","13"],e:"Cada número es la suma de los dos anteriores: 5 + 8 = 13."},
+de:{q:"Welche Zahl kommt als Nächstes: 1, 1, 2, 3, 5, 8, ?",o:["11","12","15","13"],e:"Jede Zahl ist die Summe der beiden vorherigen Zahlen: 5 + 8 = 13."},
+tr:{q:"1, 1, 2, 3, 5, 8, ? dizisindeki sonraki sayı nedir?",o:["11","12","15","13"],e:"Her sayı kendisinden önceki iki sayının toplamıdır: 5 + 8 = 13."}
+}
+},
+{
+id:"riddle-medium-039",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"في مزرعة دجاج وأرانب، يوجد 10 رؤوس و28 رجلاً. كم أرنباً في المزرعة؟",o:["4","4","6","8"],e:"إذا كان عدد الأرانب 4، فلديها 16 رجلاً، والدجاج 6 وله 12 رجلاً، والمجموع 28. الإجابة 4 أرانب."},
+en:{q:"A farm has chickens and rabbits. There are 10 heads and 28 legs. How many rabbits are there?",o:["2","4","6","8"],e:"Four rabbits have 16 legs, and six chickens have 12 legs. Together they have 28 legs."},
+fr:{q:"Une ferme compte des poules et des lapins. Il y a 10 têtes et 28 pattes. Combien y a-t-il de lapins ?",o:["2","4","6","8"],e:"Quatre lapins ont 16 pattes et six poules en ont 12. Cela fait 28 pattes."},
+es:{q:"En una granja hay gallinas y conejos. Hay 10 cabezas y 28 patas. ¿Cuántos conejos hay?",o:["2","4","6","8"],e:"Cuatro conejos tienen 16 patas y seis gallinas tienen 12. En total son 28 patas."},
+de:{q:"Auf einem Bauernhof gibt es Hühner und Kaninchen. Es gibt 10 Köpfe und 28 Beine. Wie viele Kaninchen gibt es?",o:["2","4","6","8"],e:"Vier Kaninchen haben 16 Beine und sechs Hühner haben 12 Beine. Zusammen sind es 28."},
+tr:{q:"Bir çiftlikte tavuklar ve tavşanlar var. Toplam 10 kafa ve 28 ayak bulunuyor. Kaç tavşan vardır?",o:["2","4","6","8"],e:"Dört tavşanın 16, altı tavuğun 12 ayağı vardır. Toplam 28 ayak eder."}
+}
+},
+{
+id:"riddle-medium-040",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"عدد إذا ضربته في 3 ثم طرحت منه 4 كان الناتج 20. ما العدد؟",o:["6","7","8","9"],e:"8 × 3 = 24، ثم 24 - 4 = 20."},
+en:{q:"A number multiplied by 3 and then reduced by 4 gives 20. What is the number?",o:["6","7","8","9"],e:"8 × 3 = 24, and 24 - 4 = 20."},
+fr:{q:"Un nombre multiplié par 3 puis diminué de 4 donne 20. Quel est ce nombre ?",o:["6","7","8","9"],e:"8 × 3 = 24, puis 24 - 4 = 20."},
+es:{q:"Un número multiplicado por 3 y luego reducido en 4 da 20. ¿Cuál es el número?",o:["6","7","8","9"],e:"8 × 3 = 24 y 24 - 4 = 20."},
+de:{q:"Eine Zahl wird mit 3 multipliziert und anschließend um 4 verringert. Das Ergebnis ist 20. Welche Zahl ist es?",o:["6","7","8","9"],e:"8 × 3 = 24 und 24 - 4 = 20."},
+tr:{q:"Bir sayı 3 ile çarpılıp 4 çıkarıldığında sonuç 20 oluyor. Bu sayı kaçtır?",o:["6","7","8","9"],e:"8 × 3 = 24 ve 24 - 4 = 20."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-041",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"عدد إذا ضربناه في 4 ثم طرحنا منه 6 كان الناتج 26، فما العدد؟",o:["6","7","8","9"],e:"نضيف 6 إلى 26 فنحصل على 32، ثم نقسم على 4، فيكون العدد 8."},
+en:{q:"A number multiplied by 4 and then reduced by 6 equals 26. What is the number?",o:["6","7","8","9"],e:"Add 6 to 26 to get 32, then divide by 4. The number is 8."},
+fr:{q:"Un nombre multiplié par 4 puis diminué de 6 donne 26. Quel est ce nombre ?",o:["6","7","8","9"],e:"On ajoute 6 à 26 pour obtenir 32, puis on divise par 4. Le nombre est 8."},
+es:{q:"Un número multiplicado por 4 y luego reducido en 6 da 26. ¿Cuál es el número?",o:["6","7","8","9"],e:"Sumamos 6 a 26 y obtenemos 32; después dividimos entre 4. El número es 8."},
+de:{q:"Eine Zahl wird mit 4 multipliziert und anschließend um 6 vermindert. Das Ergebnis ist 26. Wie lautet die Zahl?",o:["6","7","8","9"],e:"Addiert man 6 zu 26, erhält man 32. Geteilt durch 4 ergibt das 8."},
+tr:{q:"Bir sayı 4 ile çarpılıp 6 çıkarıldığında sonuç 26 oluyor. Bu sayı kaçtır?",o:["6","7","8","9"],e:"26'ya 6 ekleyince 32 bulunur. 32'yi 4'e bölersek 8 elde ederiz."}
+}
+},
+{
+id:"riddle-medium-042",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"إذا صافح 6 أشخاص بعضهم بعضاً مرة واحدة فقط، فكم مصافحة تحدث؟",o:["10","15","18","30"],e:"كل شخص يصافح خمسة أشخاص، لكن كل مصافحة تُحسب مرة واحدة فقط: 6×5÷2 = 15."},
+en:{q:"If 6 people each shake hands with every other person exactly once, how many handshakes occur?",o:["10","15","18","30"],e:"Each person shakes hands with 5 others, but each handshake is counted once: 6×5÷2 = 15."},
+fr:{q:"Si 6 personnes se serrent la main une seule fois chacune, combien de poignées de main ont lieu ?",o:["10","15","18","30"],e:"Chaque personne serre 5 mains, mais chaque poignée est comptée une seule fois : 6×5÷2 = 15."},
+es:{q:"Si 6 personas se dan la mano entre sí una sola vez, ¿cuántos apretones de manos hay?",o:["10","15","18","30"],e:"Cada persona saluda a otras 5, pero cada saludo se cuenta una sola vez: 6×5÷2 = 15."},
+de:{q:"Wenn 6 Personen sich jeweils genau einmal gegenseitig die Hand geben, wie viele Händedrücke gibt es?",o:["10","15","18","30"],e:"Jede Person gibt 5 anderen die Hand. Jeder Händedruck wird nur einmal gezählt: 6×5÷2 = 15."},
+tr:{q:"6 kişi birbirleriyle yalnızca birer kez tokalaşırsa toplam kaç tokalaşma olur?",o:["10","15","18","30"],e:"Her kişi 5 kişiyle tokalaşır, ancak her tokalaşma bir kez sayılır: 6×5÷2 = 15."}
+}
+},
+{
+id:"riddle-medium-043",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما العدد التالي في هذه المتتالية: 1، 4، 9، 16، ؟",o:["20","24","30","25"],e:"الأعداد هي مربعات الأعداد الطبيعية: 1²، 2²، 3²، 4²، لذلك التالي 5² = 25."},
+en:{q:"What is the next number in this sequence: 1, 4, 9, 16, ?",o:["20","24","30","25"],e:"These are squares of natural numbers: 1², 2², 3², 4². The next is 5² = 25."},
+fr:{q:"Quel est le nombre suivant dans cette suite : 1, 4, 9, 16, ?",o:["20","24","30","25"],e:"Ce sont les carrés des nombres naturels : 1², 2², 3², 4². Le suivant est 5² = 25."},
+es:{q:"¿Cuál es el siguiente número de esta secuencia: 1, 4, 9, 16, ?",o:["20","24","30","25"],e:"Son los cuadrados de los números naturales: 1², 2², 3², 4². El siguiente es 5² = 25."},
+de:{q:"Welche Zahl folgt in dieser Zahlenfolge: 1, 4, 9, 16, ?",o:["20","24","30","25"],e:"Es sind die Quadratzahlen: 1², 2², 3², 4². Als Nächstes kommt 5² = 25."},
+tr:{q:"Bu dizide sıradaki sayı hangisidir: 1, 4, 9, 16, ?",o:["20","24","30","25"],e:"Bunlar doğal sayıların kareleridir: 1², 2², 3², 4². Sıradaki 5² = 25'tir."}
+}
+},
+{
+id:"riddle-medium-044",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"ذهب أب وابنه وجدّهما للصيد. اصطاد كل واحد سمكة واحدة، فكم سمكة اصطادوا بالمجموع؟",o:["2","4","5","3"],e:"هم ثلاثة أشخاص فقط: الجد والأب والابن، لذلك اصطادوا 3 سمكات."},
+en:{q:"A grandfather, a father, and a son went fishing. Each caught one fish. How many fish did they catch altogether?",o:["2","4","5","3"],e:"There are only three people: the grandfather, the father, and the son. They caught 3 fish."},
+fr:{q:"Un grand-père, un père et un fils sont allés pêcher. Chacun a attrapé un poisson. Combien de poissons ont-ils attrapés au total ?",o:["2","4","5","3"],e:"Il n'y a que trois personnes : le grand-père, le père et le fils. Ils ont attrapé 3 poissons."},
+es:{q:"Un abuelo, un padre y un hijo fueron a pescar. Cada uno pescó un pez. ¿Cuántos peces pescaron en total?",o:["2","4","5","3"],e:"Solo hay tres personas: el abuelo, el padre y el hijo. Pescaron 3 peces."},
+de:{q:"Ein Großvater, ein Vater und ein Sohn gingen angeln. Jeder fing einen Fisch. Wie viele Fische fingen sie insgesamt?",o:["2","4","5","3"],e:"Es sind nur drei Personen: Großvater, Vater und Sohn. Sie fingen insgesamt 3 Fische."},
+tr:{q:"Bir dede, bir baba ve bir oğul balık tutmaya gitti. Her biri bir balık tuttu. Toplam kaç balık tuttular?",o:["2","4","5","3"],e:"Toplam üç kişi vardır: dede, baba ve oğul. Üç balık tuttular."}
+}
+},
+{
+id:"riddle-medium-045",c:"ألغاز وذكاء",level:"متوسط",a:0,
+translations:{
+ar:{q:"طاولة مربعة لها أربعة أركان. إذا قطعنا ركناً واحداً بخط مستقيم، فكم ركناً يصبح لها؟",o:["5","3","4","6"],e:"قطع ركن واحد يزيل ركناً، لكنه ينشئ ركنين جديدين، فيصبح المجموع خمسة."},
+en:{q:"A square table has four corners. If one corner is cut off with a straight line, how many corners will it have?",o:["5","3","4","6"],e:"Cutting off one corner removes one corner but creates two new ones, making five in total."},
+fr:{q:"Une table carrée a quatre coins. Si on coupe un coin avec une ligne droite, combien de coins aura-t-elle ?",o:["5","3","4","6"],e:"Couper un coin en supprime un, mais en crée deux nouveaux : il y en aura donc cinq."},
+es:{q:"Una mesa cuadrada tiene cuatro esquinas. Si cortamos una esquina con una línea recta, ¿cuántas esquinas tendrá?",o:["5","3","4","6"],e:"Al cortar una esquina se elimina una, pero se crean dos nuevas. En total quedan cinco."},
+de:{q:"Ein quadratischer Tisch hat vier Ecken. Wenn man eine Ecke mit einer geraden Linie abschneidet, wie viele Ecken hat er dann?",o:["5","3","4","6"],e:"Beim Abschneiden einer Ecke verschwindet eine Ecke, aber es entstehen zwei neue. Insgesamt sind es fünf."},
+tr:{q:"Kare bir masanın dört köşesi vardır. Bir köşesi düz bir çizgiyle kesilirse kaç köşesi kalır?",o:["5","3","4","6"],e:"Bir köşe kesilince bir köşe kaybolur, ancak iki yeni köşe oluşur. Toplam beş köşe kalır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"riddle-medium-046",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"لدى مزارع 17 شجرة، زرعها في 3 صفوف متساوية، بحيث يحتوي كل صف على 6 أشجار. كيف يمكن ذلك؟",o:["مستحيل","بترتيب مثلثي تشترك فيه الأشجار بين الصفوف","بحذف شجرة","بزيادة شجرة"],e:"يمكن ترتيب الأشجار على شكل مثلث، بحيث تشترك بعض الأشجار في أكثر من صف."},
+en:{q:"A farmer has 17 trees and wants 3 rows with 6 trees in each row. How can this be done?",o:["Impossible","By arranging them in a triangle with shared trees between rows","By removing a tree","By adding a tree"],e:"The trees can be arranged in a triangular pattern so that some trees belong to more than one row."},
+fr:{q:"Un agriculteur possède 17 arbres et veut former 3 rangées de 6 arbres chacune. Comment est-ce possible ?",o:["C'est impossible","En les disposant en triangle avec des arbres partagés entre les rangées","En retirant un arbre","En ajoutant un arbre"],e:"On peut disposer les arbres en triangle, de sorte que certains arbres appartiennent à plusieurs rangées."},
+es:{q:"Un agricultor tiene 17 árboles y quiere formar 3 filas de 6 árboles cada una. ¿Cómo puede hacerlo?",o:["Es imposible","Colocándolos en un triángulo con árboles compartidos entre filas","Quitando un árbol","Añadiendo un árbol"],e:"Los árboles pueden colocarse en forma de triángulo, compartiendo algunos entre varias filas."},
+de:{q:"Ein Bauer hat 17 Bäume und möchte 3 Reihen mit jeweils 6 Bäumen bilden. Wie ist das möglich?",o:["Unmöglich","Durch eine Dreiecksanordnung, bei der Bäume zu mehreren Reihen gehören","Indem er einen Baum entfernt","Indem er einen Baum hinzufügt"],e:"Die Bäume können dreieckig angeordnet werden, sodass einige Bäume zu mehreren Reihen gehören."},
+tr:{q:"Bir çiftçinin 17 ağacı var ve her birinde 6 ağaç bulunan 3 sıra oluşturmak istiyor. Bunu nasıl yapabilir?",o:["İmkânsız","Bazı ağaçların birden fazla sırada yer aldığı üçgen düzenle","Bir ağaç çıkararak","Bir ağaç ekleyerek"],e:"Ağaçlar üçgen biçiminde dizilebilir ve bazı ağaçlar birden fazla sırada sayılabilir."}
+}
+},
+{
+id:"riddle-medium-047",c:"ألغاز وذكاء",level:"متوسط",a:2,
+translations:{
+ar:{q:"إذا كان اليوم هو الاثنين، فما اليوم الذي سيكون بعد 45 يوماً؟",o:["الثلاثاء","الأربعاء","الخميس","الجمعة"],e:"45 ÷ 7 يبقى 3، وبعد ثلاثة أيام من الاثنين يكون الخميس."},
+en:{q:"If today is Monday, what day will it be in 45 days?",o:["Tuesday","Wednesday","Thursday","Friday"],e:"45 divided by 7 leaves a remainder of 3. Three days after Monday is Thursday."},
+fr:{q:"Si nous sommes lundi aujourd'hui, quel jour sera-t-on dans 45 jours ?",o:["Mardi","Mercredi","Jeudi","Vendredi"],e:"45 divisé par 7 donne un reste de 3. Trois jours après lundi, c'est jeudi."},
+es:{q:"Si hoy es lunes, ¿qué día será dentro de 45 días?",o:["Martes","Miércoles","Jueves","Viernes"],e:"45 dividido entre 7 deja un resto de 3. Tres días después del lunes es jueves."},
+de:{q:"Wenn heute Montag ist, welcher Wochentag ist in 45 Tagen?",o:["Dienstag","Mittwoch","Donnerstag","Freitag"],e:"45 geteilt durch 7 ergibt einen Rest von 3. Drei Tage nach Montag ist Donnerstag."},
+tr:{q:"Bugün pazartesi ise 45 gün sonra hangi gün olur?",o:["Salı","Çarşamba","Perşembe","Cuma"],e:"45'i 7'ye böldüğümüzde kalan 3'tür. Pazartesiden üç gün sonrası perşembedir."}
+}
+},
+{
+id:"riddle-medium-048",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"ثلاثة أعداد متتالية مجموعها  90؟",o:["30 و31 و32","29 و30 و31","28 و29 و30","31 و32 و33"],e:"هذه الأعداد يجب أن يكون متوسطها 30، لذلك هي 29 و30 و31."},
+en:{q:"Three consecutive integers have a sum of 90. Which are they?",o:["30, 31, 32","29, 30, 31","28, 29, 30","31, 32, 33"],e:"Their average must be 30, so the numbers are 29, 30, and 31."},
+fr:{q:"Trois entiers consécutifs ont une somme de 90. Quels sont-ils ?",o:["30, 31, 32","29, 30, 31","28, 29, 30","31, 32, 33"],e:"Leur moyenne est 30. Les nombres sont donc 29, 30 et 31."},
+es:{q:"Tres números enteros consecutivos suman 90. ¿Cuáles son?",o:["30, 31, 32","29, 30, 31","28, 29, 30","31, 32, 33"],e:"Su promedio es 30, por lo que los números son 29, 30 y 31."},
+de:{q:"Drei aufeinanderfolgende ganze Zahlen ergeben zusammen 90. Welche sind es?",o:["30, 31, 32","29, 30, 31","28, 29, 30","31, 32, 33"],e:"Ihr Durchschnitt ist 30. Die Zahlen sind also 29, 30 und 31."},
+tr:{q:"Ardışık üç tam sayının toplamı 90'dır. Bu sayılar hangileridir?",o:["30, 31, 32","29, 30, 31","28, 29, 30","31, 32, 33"],e:"Sayıların ortalaması 30'dur. Bu nedenle sayılar 29, 30 ve 31'dir."}
+}
+},
+{
+id:"riddle-medium-049",c:"ألغاز وذكاء",level:"متوسط",a:3,
+translations:{
+ar:{q:"في سباق، إذا تجاوزت المتسابق الأخير، فما المركز الذي تصبح فيه؟",o:["الأول","الثاني","الأخير","لا يمكن تجاوز الأخير إذا كنت خلفه"],e:"لا يمكنك أن تكون خلف المتسابق الأخير في سباق عادي، لذلك لا يمكن تجاوزه بهذه الطريقة."},
+en:{q:"In a race, if you overtake the last-place runner, what position do you take?",o:["First","Second","Last","You cannot overtake the last runner if you are behind them"],e:"In a normal race, you cannot be behind the last-place runner and overtake them."},
+fr:{q:"Dans une course, si vous dépassez le dernier coureur, quelle place obtenez-vous ?",o:["Premier","Deuxième","Dernier","On ne peut pas dépasser le dernier si l'on est derrière lui"],e:"Dans une course normale, on ne peut pas être derrière le dernier coureur et le dépasser."},
+es:{q:"En una carrera, si adelantas al último corredor, ¿qué posición ocupas?",o:["Primero","Segundo","Último","No puedes adelantar al último si estás detrás de él"],e:"En una carrera normal, no puedes estar detrás del último corredor y adelantarlo."},
+de:{q:"Wenn du bei einem Rennen den Letzten überholst, welchen Platz erreichst du?",o:["Ersten","Zweiten","Letzten","Man kann den Letzten nicht überholen, wenn man hinter ihm ist"],e:"Bei einem normalen Rennen kann man nicht hinter dem Letzten sein und ihn überholen."},
+tr:{q:"Bir yarışta en sonuncu koşucuyu geçersen hangi sıraya yerleşirsin?",o:["Birinci","İkinci","Sonuncu","Arkadaysan sonuncu koşucuyu geçemezsin"],e:"Normal bir yarışta sonuncunun arkasında olup onu geçmek mümkün değildir."}
+}
+},
+{
+id:"riddle-medium-050",c:"ألغاز وذكاء",level:"متوسط",a:1,
+translations:{
+ar:{q:"لديك 3 مفاتيح خارج غرفة مغلقة، وداخلها مصباح واحد. يمكنك دخول الغرفة مرة واحدة فقط. كيف تعرف أي مفتاح يشغّل المصباح؟",o:["تشغيل المفاتيح الثلاثة معاً","تشغيل الأول قليلاً ثم إطفاؤه، وتشغيل الثاني، ثم الدخول وفحص الضوء والحرارة","تشغيل الثاني فقط","تبديل المفاتيح عشوائياً"],e:"شغّل الأول دقائق ثم أطفئه، وشغّل الثاني وادخل. إذا كان المصباح مضيئاً فالثاني، وإذا كان مطفأً ودافئاً فالأول، وإذا كان مطفأً وبارداً فالثالث."},
+en:{q:"You have 3 switches outside a closed room and one bulb inside. You may enter the room only once. How can you identify the correct switch?",o:["Turn on all three switches together","Turn on the first for a while, turn it off, turn on the second, then enter and check the light and warmth","Turn on only the second","Change the switches randomly"],e:"Turn on the first switch for a few minutes, then turn it off. Turn on the second and enter. If the bulb is lit, it is the second; if it is off but warm, it is the first; if it is off and cold, it is the third."},
+fr:{q:"Vous avez 3 interrupteurs à l'extérieur d'une pièce fermée et une ampoule à l'intérieur. Vous ne pouvez entrer qu'une seule fois. Comment trouver le bon interrupteur ?",o:["Allumer les trois interrupteurs ensemble","Allumer le premier un moment, l'éteindre, allumer le deuxième, puis entrer et vérifier la lumière et la chaleur","Allumer seulement le deuxième","Changer les interrupteurs au hasard"],e:"Allumez le premier quelques minutes, puis éteignez-le. Allumez le deuxième et entrez. Si l'ampoule est allumée, c'est le deuxième ; si elle est éteinte mais chaude, c'est le premier ; si elle est froide, c'est le troisième."},
+es:{q:"Tienes 3 interruptores fuera de una habitación cerrada y una bombilla dentro. Solo puedes entrar una vez. ¿Cómo identificas el interruptor correcto?",o:["Encender los tres a la vez","Encender el primero un rato, apagarlo, encender el segundo y entrar para comprobar la luz y el calor","Encender solo el segundo","Cambiar los interruptores al azar"],e:"Enciende el primero durante unos minutos y apágalo. Enciende el segundo y entra. Si la bombilla está encendida, es el segundo; si está apagada pero caliente, es el primero; si está fría, es el tercero."},
+de:{q:"Du hast 3 Schalter außerhalb eines geschlossenen Raums und eine Glühbirne darin. Du darfst den Raum nur einmal betreten. Wie findest du den richtigen Schalter?",o:["Alle drei Schalter gleichzeitig einschalten","Den ersten eine Weile einschalten, ausschalten, den zweiten einschalten und dann Licht und Wärme prüfen","Nur den zweiten einschalten","Die Schalter zufällig wechseln"],e:"Schalte den ersten Schalter einige Minuten ein und dann aus. Schalte den zweiten ein und betrete den Raum. Leuchtet die Lampe, ist es der zweite; ist sie aus, aber warm, ist es der erste; ist sie kalt, ist es der dritte."},
+tr:{q:"Kapalı bir odanın dışında 3 anahtar, içinde ise bir ampul var. Odaya yalnızca bir kez girebilirsin. Doğru anahtarı nasıl bulursun?",o:["Üç anahtarı aynı anda açarak","İlkini bir süre açıp kapatmak, ikincisini açmak ve odaya girip ışığı ve sıcaklığı kontrol etmek","Yalnızca ikinciyi açarak","Anahtarları rastgele değiştirerek"],e:"İlk anahtarı birkaç dakika açıp kapat. İkinciyi aç ve odaya gir. Ampul yanıyorsa ikinci, sönük ama sıcaksa birinci, sönük ve soğuksa üçüncü anahtardır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-001",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"أي مدينة كانت عاصمة الإمبراطورية البيزنطية لقرون طويلة؟",o:["روما","أثينا","القسطنطينية","الإسكندرية"],e:"كانت القسطنطينية عاصمة الإمبراطورية البيزنطية ومركزاً سياسياً وثقافياً مهماً."},
+en:{q:"Which city was the capital of the Byzantine Empire for many centuries?",o:["Rome","Athens","Constantinople","Alexandria"],e:"Constantinople was the capital of the Byzantine Empire and an important political and cultural center."},
+fr:{q:"Quelle ville fut la capitale de l'Empire byzantin pendant de nombreux siècles ?",o:["Rome","Athènes","Constantinople","Alexandrie"],e:"Constantinople était la capitale de l'Empire byzantin et un centre politique et culturel majeur."},
+es:{q:"¿Qué ciudad fue la capital del Imperio bizantino durante muchos siglos?",o:["Roma","Atenas","Constantinopla","Alejandría"],e:"Constantinopla fue la capital del Imperio bizantino y un importante centro político y cultural."},
+de:{q:"Welche Stadt war viele Jahrhunderte lang die Hauptstadt des Byzantinischen Reiches?",o:["Rom","Athen","Konstantinopel","Alexandria"],e:"Konstantinopel war die Hauptstadt des Byzantinischen Reiches und ein bedeutendes politisches und kulturelles Zentrum."},
+tr:{q:"Yüzyıllar boyunca Bizans İmparatorluğu'nun başkenti hangi şehirdi?",o:["Roma","Atina","Konstantinopolis","İskenderiye"],e:"Konstantinopolis, Bizans İmparatorluğu'nun başkenti ve önemli bir siyasi ve kültürel merkezdi."}
+}
+},
+{
+id:"history-medium-002",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"من هو القائد القرطاجي الذي عبر جبال الألب لمواجهة روما؟",o:["حنبعل","يوليوس قيصر","الإسكندر الأكبر","نيرون"],e:"قاد حنبعل جيش قرطاج وعبر جبال الألب خلال الحرب البونيقية الثانية ضد روما."},
+en:{q:"Which Carthaginian general crossed the Alps to confront Rome?",o:["Hannibal","Julius Caesar","Alexander the Great","Nero"],e:"Hannibal led the Carthaginian army across the Alps during the Second Punic War against Rome."},
+fr:{q:"Quel général carthaginois a traversé les Alpes pour affronter Rome ?",o:["Hannibal","Jules César","Alexandre le Grand","Néron"],e:"Hannibal a conduit l'armée carthaginoise à travers les Alpes pendant la deuxième guerre punique contre Rome."},
+es:{q:"¿Qué general cartaginés cruzó los Alpes para enfrentarse a Roma?",o:["Aníbal","Julio César","Alejandro Magno","Nerón"],e:"Aníbal dirigió al ejército cartaginés a través de los Alpes durante la segunda guerra púnica contra Roma."},
+de:{q:"Welcher karthagische Feldherr überquerte die Alpen, um Rom entgegenzutreten?",o:["Hannibal","Julius Caesar","Alexander der Große","Nero"],e:"Hannibal führte das karthagische Heer während des Zweiten Punischen Krieges über die Alpen gegen Rom."},
+tr:{q:"Roma'ya karşı savaşmak için Alpleri aşan Kartacalı komutan kimdi?",o:["Hannibal","Jül Sezar","Büyük İskender","Neron"],e:"Hannibal, İkinci Pön Savaşı sırasında Kartaca ordusuna Alpleri aşarak Roma'ya karşı liderlik etti."}
+}
+},
+{
+id:"history-medium-003",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"أي حضارة قديمة اشتهرت ببناء مدينة ماتشو بيتشو؟",o:["المايا","الأزتيك","الرومان","الإنكا"],e:"بنى شعب الإنكا مدينة ماتشو بيتشو في جبال الأنديز في بيرو."},
+en:{q:"Which ancient civilization is famous for building Machu Picchu?",o:["Maya","Aztec","Roman","Inca"],e:"The Inca built Machu Picchu in the Andes Mountains of Peru."},
+fr:{q:"Quelle ancienne civilisation est célèbre pour avoir construit le Machu Picchu ?",o:["Les Mayas","Les Aztèques","Les Romains","Les Incas"],e:"Les Incas ont construit le Machu Picchu dans les Andes, au Pérou."},
+es:{q:"¿Qué antigua civilización es famosa por construir Machu Picchu?",o:["Los mayas","Los aztecas","Los romanos","Los incas"],e:"Los incas construyeron Machu Picchu en la cordillera de los Andes, en Perú."},
+de:{q:"Welche antike Zivilisation ist für den Bau von Machu Picchu bekannt?",o:["Maya","Azteken","Römer","Inka"],e:"Die Inka errichteten Machu Picchu in den Anden im heutigen Peru."},
+tr:{q:"Machu Picchu'yu inşa etmesiyle tanınan eski uygarlık hangisidir?",o:["Mayalar","Aztekler","Romalılar","İnkalar"],e:"İnkalar, Machu Picchu'yu Peru'daki And Dağları'nda inşa etti."}
+}
+},
+{
+id:"history-medium-004",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"في أي عام سقطت القسطنطينية بيد العثمانيين؟",o:["1204","1453","1492","1517"],e:"سقطت القسطنطينية عام 1453 في عهد السلطان العثماني محمد الفاتح."},
+en:{q:"In which year did Constantinople fall to the Ottomans?",o:["1204","1453","1492","1517"],e:"Constantinople fell in 1453 during the reign of Ottoman Sultan Mehmed II."},
+fr:{q:"En quelle année Constantinople est-elle tombée aux mains des Ottomans ?",o:["1204","1453","1492","1517"],e:"Constantinople est tombée en 1453 sous le règne du sultan ottoman Mehmed II."},
+es:{q:"¿En qué año cayó Constantinopla en manos de los otomanos?",o:["1204","1453","1492","1517"],e:"Constantinopla cayó en 1453 durante el reinado del sultán otomano Mehmed II."},
+de:{q:"In welchem Jahr fiel Konstantinopel an die Osmanen?",o:["1204","1453","1492","1517"],e:"Konstantinopel fiel 1453 während der Herrschaft des osmanischen Sultans Mehmed II."},
+tr:{q:"Konstantinopolis Osmanlıların eline hangi yılda geçti?",o:["1204","1453","1492","1517"],e:"Konstantinopolis, Osmanlı Padişahı II. Mehmed döneminde 1453 yılında fethedildi."}
+}
+},
+{
+id:"history-medium-005",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"أي معاهدة أنهت الحرب العالمية الأولى رسمياً بين ألمانيا والحلفاء؟",o:["معاهدة فرساي","معاهدة باريس","معاهدة روما","معاهدة أوترخت"],e:"وُقعت معاهدة فرساي عام 1919 بين ألمانيا والحلفاء، وأقرت شروط السلام بعد الحرب العالمية الأولى."},
+en:{q:"Which treaty officially ended World War I between Germany and the Allies?",o:["Treaty of Versailles","Treaty of Paris","Treaty of Rome","Treaty of Utrecht"],e:"The Treaty of Versailles was signed in 1919 between Germany and the Allies, establishing peace terms after World War I."},
+fr:{q:"Quel traité a officiellement mis fin à la Première Guerre mondiale entre l'Allemagne et les Alliés ?",o:["Traité de Versailles","Traité de Paris","Traité de Rome","Traité d'Utrecht"],e:"Le traité de Versailles a été signé en 1919 entre l'Allemagne et les Alliés, fixant les conditions de paix après la Première Guerre mondiale."},
+es:{q:"¿Qué tratado puso fin oficialmente a la Primera Guerra Mundial entre Alemania y los Aliados?",o:["Tratado de Versalles","Tratado de París","Tratado de Roma","Tratado de Utrecht"],e:"El Tratado de Versalles se firmó en 1919 entre Alemania y los Aliados y estableció las condiciones de paz tras la Primera Guerra Mundial."},
+de:{q:"Welcher Vertrag beendete offiziell den Ersten Weltkrieg zwischen Deutschland und den Alliierten?",o:["Vertrag von Versailles","Vertrag von Paris","Vertrag von Rom","Vertrag von Utrecht"],e:"Der Vertrag von Versailles wurde 1919 zwischen Deutschland und den Alliierten unterzeichnet und legte die Friedensbedingungen nach dem Ersten Weltkrieg fest."},
+tr:{q:"Almanya ile Müttefikler arasında Birinci Dünya Savaşı'nı resmen sona erdiren antlaşma hangisidir?",o:["Versay Antlaşması","Paris Antlaşması","Roma Antlaşması","Utrecht Antlaşması"],e:"Versay Antlaşması 1919'da Almanya ile Müttefikler arasında imzalandı ve Birinci Dünya Savaşı sonrasındaki barış şartlarını belirledi."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-006",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"من هو مؤسس الدولة الأموية؟",o:["عمر بن الخطاب","عبد الملك بن مروان","معاوية بن أبي سفيان","هارون الرشيد"],e:"أسس معاوية بن أبي سفيان الدولة الأموية واتخذ دمشق عاصمة لها."},
+en:{q:"Who founded the Umayyad Caliphate?",o:["Umar ibn al-Khattab","Abd al-Malik ibn Marwan","Muawiya ibn Abi Sufyan","Harun al-Rashid"],e:"Muawiya ibn Abi Sufyan founded the Umayyad Caliphate and made Damascus its capital."},
+fr:{q:"Qui a fondé le califat omeyyade ?",o:["Omar ibn al-Khattab","Abd al-Malik ibn Marwan","Muawiya ibn Abi Sufyan","Haroun al-Rachid"],e:"Muawiya ibn Abi Sufyan a fondé le califat omeyyade et a fait de Damas sa capitale."},
+es:{q:"¿Quién fundó el califato omeya?",o:["Umar ibn al-Jattab","Abd al-Malik ibn Marwan","Muawiya ibn Abi Sufyan","Harún al-Rashid"],e:"Muawiya ibn Abi Sufyan fundó el califato omeya y estableció Damasco como su capital."},
+de:{q:"Wer gründete das Umayyaden-Kalifat?",o:["Umar ibn al-Chattab","Abd al-Malik ibn Marwan","Muawiya ibn Abi Sufyan","Harun ar-Raschid"],e:"Muawiya ibn Abi Sufyan gründete das Umayyaden-Kalifat und machte Damaskus zu seiner Hauptstadt."},
+tr:{q:"Emevi Halifeliği'ni kim kurdu?",o:["Ömer bin Hattab","Abdülmelik bin Mervan","Muaviye bin Ebu Süfyan","Harun Reşid"],e:"Muaviye bin Ebu Süfyan Emevi Halifeliği'ni kurdu ve Şam'ı başkent yaptı."}
+}
+},
+{
+id:"history-medium-007",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"أي حضارة قديمة استخدمت نظام الكتابة الهيروغليفية؟",o:["الرومانية","المصرية القديمة","الفارسية","الفينيقية"],e:"استخدم المصريون القدماء الكتابة الهيروغليفية في المعابد والمقابر والنقوش."},
+en:{q:"Which ancient civilization used hieroglyphic writing?",o:["Roman","Ancient Egyptian","Persian","Phoenician"],e:"Ancient Egyptians used hieroglyphic writing in temples, tombs, and inscriptions."},
+fr:{q:"Quelle civilisation ancienne utilisait l'écriture hiéroglyphique ?",o:["Romaine","Égyptienne ancienne","Perse","Phénicienne"],e:"Les anciens Égyptiens utilisaient les hiéroglyphes dans les temples, les tombeaux et les inscriptions."},
+es:{q:"¿Qué civilización antigua utilizaba la escritura jeroglífica?",o:["Romana","Egipcia antigua","Persa","Fenicia"],e:"Los antiguos egipcios utilizaban jeroglíficos en templos, tumbas e inscripciones."},
+de:{q:"Welche antike Zivilisation verwendete Hieroglyphenschrift?",o:["Römische","Altägyptische","Persische","Phönizische"],e:"Die alten Ägypter verwendeten Hieroglyphen in Tempeln, Gräbern und Inschriften."},
+tr:{q:"Hiyeroglif yazısını hangi eski uygarlık kullanmıştır?",o:["Roma","Antik Mısır","Pers","Fenike"],e:"Eski Mısırlılar hiyeroglif yazısını tapınaklarda, mezarlarda ve yazıtlarda kullandı."}
+}
+},
+{
+id:"history-medium-008",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"من هو الرحالة المغربي الذي اشتهر برحلاته الواسعة في العالم الإسلامي؟",o:["ابن بطوطة","المسعودي","الإدريسي","ابن خلدون"],e:"ابن بطوطة رحالة مغربي جاب مناطق واسعة من العالم ودوّن مشاهداته في رحلته."},
+en:{q:"Which Moroccan traveler became famous for his extensive journeys across the Islamic world?",o:["Ibn Battuta","Al-Masudi","Al-Idrisi","Ibn Khaldun"],e:"Ibn Battuta was a Moroccan traveler who visited vast regions and recorded his experiences."},
+fr:{q:"Quel voyageur marocain est célèbre pour ses longs voyages dans le monde islamique ?",o:["Ibn Battuta","Al-Masudi","Al-Idrisi","Ibn Khaldoun"],e:"Ibn Battuta était un voyageur marocain qui a parcouru de vastes régions et consigné ses expériences."},
+es:{q:"¿Qué viajero marroquí se hizo famoso por sus extensos viajes por el mundo islámico?",o:["Ibn Battuta","Al-Masudi","Al-Idrisi","Ibn Jaldún"],e:"Ibn Battuta fue un viajero marroquí que recorrió amplias regiones y registró sus experiencias."},
+de:{q:"Welcher marokkanische Reisende wurde durch seine ausgedehnten Reisen in der islamischen Welt berühmt?",o:["Ibn Battuta","Al-Masudi","Al-Idrisi","Ibn Chaldun"],e:"Ibn Battuta war ein marokkanischer Reisender, der weite Gebiete besuchte und seine Erlebnisse festhielt."},
+tr:{q:"İslam dünyasındaki geniş seyahatleriyle tanınan Faslı gezgin kimdir?",o:["İbn Battuta","Mesudi","İdrisi","İbn Haldun"],e:"İbn Battuta, geniş bölgeleri gezen ve gözlemlerini yazıya geçiren Faslı bir gezgindi."}
+}
+},
+{
+id:"history-medium-009",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"في أي دولة تقع مدينة قرطاج الأثرية؟",o:["تونس","الجزائر","ليبيا","المغرب"],e:"تقع آثار قرطاج قرب العاصمة التونسية، وكانت مركزاً مهماً للحضارة القرطاجية."},
+en:{q:"In which country is the ancient city of Carthage located?",o:["Tunisia","Algeria","Libya","Morocco"],e:"The ruins of Carthage are near Tunisia's capital and were an important center of Carthaginian civilization."},
+fr:{q:"Dans quel pays se trouve l'ancienne cité de Carthage ?",o:["Tunisie","Algérie","Libye","Maroc"],e:"Les ruines de Carthage se trouvent près de la capitale tunisienne et furent un centre important de la civilisation carthaginoise."},
+es:{q:"¿En qué país se encuentra la antigua ciudad de Cartago?",o:["Túnez","Argelia","Libia","Marruecos"],e:"Las ruinas de Cartago están cerca de la capital de Túnez y fueron un centro importante de la civilización cartaginesa."},
+de:{q:"In welchem Land liegt die antike Stadt Karthago?",o:["Tunesien","Algerien","Libyen","Marokko"],e:"Die Ruinen von Karthago liegen nahe der tunesischen Hauptstadt und waren ein bedeutendes Zentrum der karthagischen Zivilisation."},
+tr:{q:"Antik Kartaca şehri hangi ülkede bulunur?",o:["Tunus","Cezayir","Libya","Fas"],e:"Kartaca kalıntıları Tunus'un başkenti yakınındadır ve Kartaca uygarlığının önemli bir merkeziydi."}
+}
+},
+{
+id:"history-medium-010",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم المعركة التي هزم فيها العثمانيون المماليك وسيطروا على مصر عام 1517؟",o:["معركة حطين","معركة اليرموك","معركة الريدانية","معركة عين جالوت"],e:"وقعت معركة الريدانية عام 1517، وانتهت بهزيمة المماليك ودخول العثمانيين مصر."},
+en:{q:"What was the battle in which the Ottomans defeated the Mamluks and took control of Egypt in 1517?",o:["Battle of Hattin","Battle of Yarmouk","Battle of Ridaniya","Battle of Ain Jalut"],e:"The Battle of Ridaniya took place in 1517 and ended with the Mamluk defeat and Ottoman control of Egypt."},
+fr:{q:"Quelle bataille a permis aux Ottomans de vaincre les Mamelouks et de prendre le contrôle de l'Égypte en 1517 ?",o:["Bataille de Hattin","Bataille de Yarmouk","Bataille de Ridaniya","Bataille d'Aïn Djalout"],e:"La bataille de Ridaniya eut lieu en 1517 et se termina par la défaite des Mamelouks et la prise de contrôle de l'Égypte par les Ottomans."},
+es:{q:"¿En qué batalla derrotaron los otomanos a los mamelucos y tomaron el control de Egipto en 1517?",o:["Batalla de Hattin","Batalla de Yarmuk","Batalla de Ridaniya","Batalla de Ain Jalut"],e:"La batalla de Ridaniya tuvo lugar en 1517 y terminó con la derrota de los mamelucos y el control otomano de Egipto."},
+de:{q:"In welcher Schlacht besiegten die Osmanen 1517 die Mamluken und übernahmen die Kontrolle über Ägypten?",o:["Schlacht von Hattin","Schlacht am Jarmuk","Schlacht von Ridaniya","Schlacht von Ain Dschalut"],e:"Die Schlacht von Ridaniya fand 1517 statt und endete mit der Niederlage der Mamluken und der osmanischen Kontrolle über Ägypten."},
+tr:{q:"Osmanlılar 1517'de Memlükleri hangi savaşta yenerek Mısır'ın kontrolünü ele geçirdi?",o:["Hıttin Savaşı","Yermük Savaşı","Ridaniye Savaşı","Ayn Calut Savaşı"],e:"Ridaniye Savaşı 1517'de gerçekleşti ve Memlüklerin yenilgisiyle Mısır Osmanlıların kontrolüne geçti."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-011",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"من هو العالم المسلم الذي ارتبط اسمه بتأسيس علم الاجتماع في كتاب المقدمة؟",o:["ابن سينا","ابن خلدون","الخوارزمي","الرازي"],e:"اشتهر ابن خلدون بكتاب المقدمة الذي تناول فيه العمران البشري والمجتمع والتاريخ."},
+en:{q:"Which Muslim scholar is associated with the foundations of sociology through his book Al-Muqaddimah?",o:["Ibn Sina","Ibn Khaldun","Al-Khwarizmi","Al-Razi"],e:"Ibn Khaldun is famous for Al-Muqaddimah, which discusses human society, civilization, and history."},
+fr:{q:"Quel savant musulman est associé aux fondements de la sociologie grâce à son ouvrage Al-Muqaddima ?",o:["Ibn Sina","Ibn Khaldoun","Al-Khwarizmi","Al-Razi"],e:"Ibn Khaldoun est célèbre pour Al-Muqaddima, consacré à la société humaine, à la civilisation et à l'histoire."},
+es:{q:"¿Qué erudito musulmán está asociado con los fundamentos de la sociología gracias a su libro Al-Muqaddima?",o:["Ibn Sina","Ibn Jaldún","Al-Juarismi","Al-Razi"],e:"Ibn Jaldún es conocido por Al-Muqaddima, una obra sobre la sociedad humana, la civilización y la historia."},
+de:{q:"Welcher muslimische Gelehrte wird durch sein Werk Al-Muqaddima mit den Grundlagen der Soziologie verbunden?",o:["Ibn Sina","Ibn Chaldun","Al-Chwarizmi","Al-Razi"],e:"Ibn Chaldun ist für Al-Muqaddima bekannt, ein Werk über menschliche Gesellschaft, Zivilisation und Geschichte."},
+tr:{q:"Mukaddime adlı eseriyle sosyolojinin temelleriyle ilişkilendirilen Müslüman düşünür kimdir?",o:["İbn Sina","İbn Haldun","Harezmi","Razi"],e:"İbn Haldun, toplum, uygarlık ve tarihi ele aldığı Mukaddime adlı eseriyle tanınır."}
+}
+},
+{
+id:"history-medium-012",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"أي ملك إنجليزي وقّع الوثيقة المعروفة باسم الماغنا كارتا عام 1215؟",o:["هنري الثامن","ريتشارد الأول","إدوارد الثالث","جون"],e:"وقّع الملك جون الماغنا كارتا عام 1215، وهي وثيقة حدّت من بعض سلطات الملك."},
+en:{q:"Which English king sealed the document known as Magna Carta in 1215?",o:["Henry VIII","Richard I","Edward III","John"],e:"King John sealed Magna Carta in 1215, a document that limited some royal powers."},
+fr:{q:"Quel roi d'Angleterre a scellé le document connu sous le nom de Magna Carta en 1215 ?",o:["Henri VIII","Richard Ier","Édouard III","Jean"],e:"Le roi Jean a scellé la Magna Carta en 1215, un document qui limitait certains pouvoirs royaux."},
+es:{q:"¿Qué rey inglés selló el documento conocido como la Carta Magna en 1215?",o:["Enrique VIII","Ricardo I","Eduardo III","Juan"],e:"El rey Juan selló la Carta Magna en 1215, un documento que limitó algunos poderes reales."},
+de:{q:"Welcher englische König besiegelte 1215 das Dokument, das als Magna Carta bekannt ist?",o:["Heinrich VIII.","Richard I.","Eduard III.","Johann"],e:"König Johann besiegelte 1215 die Magna Carta, ein Dokument, das einige königliche Machtbefugnisse einschränkte."},
+tr:{q:"1215 yılında Magna Carta olarak bilinen belgeyi hangi İngiliz kralı mühürledi?",o:["VIII. Henry","I. Richard","III. Edward","John"],e:"Kral John, bazı kraliyet yetkilerini sınırlayan Magna Carta'yı 1215 yılında mühürledi."}
+}
+},
+{
+id:"history-medium-013",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم الطريق التجاري القديم الذي ربط الصين بمناطق غرب آسيا والبحر المتوسط؟",o:["طريق الحرير","طريق التوابل فقط","طريق الذهب","طريق العنبر"],e:"كان طريق الحرير شبكة من الطرق التجارية التي ربطت شرق آسيا بوسطها وغربها ووصلت إلى مناطق البحر المتوسط."},
+en:{q:"What was the name of the ancient trade route network connecting China with West Asia and the Mediterranean?",o:["Silk Road","Spice Route only","Gold Road","Amber Road"],e:"The Silk Road was a network of trade routes connecting East, Central, and West Asia with regions near the Mediterranean."},
+fr:{q:"Comment s'appelait l'ancien réseau commercial reliant la Chine à l'Asie occidentale et à la Méditerranée ?",o:["Route de la soie","Route des épices uniquement","Route de l'or","Route de l'ambre"],e:"La route de la soie était un réseau de voies commerciales reliant l'Asie orientale, centrale et occidentale aux régions méditerranéennes."},
+es:{q:"¿Cómo se llamaba la antigua red comercial que conectaba China con Asia occidental y el Mediterráneo?",o:["Ruta de la Seda","Solo Ruta de las Especias","Ruta del Oro","Ruta del Ámbar"],e:"La Ruta de la Seda era una red de rutas comerciales que conectaba Asia oriental, central y occidental con regiones del Mediterráneo."},
+de:{q:"Wie hieß das antike Handelswegenetz, das China mit Westasien und dem Mittelmeer verband?",o:["Seidenstraße","Nur Gewürzroute","Goldstraße","Bernsteinstraße"],e:"Die Seidenstraße war ein Netz von Handelswegen, das Ost-, Zentral- und Westasien mit Regionen am Mittelmeer verband."},
+tr:{q:"Çin'i Batı Asya ve Akdeniz bölgelerine bağlayan eski ticaret yolları ağına ne ad verilirdi?",o:["İpek Yolu","Yalnızca Baharat Yolu","Altın Yolu","Kehribar Yolu"],e:"İpek Yolu, Doğu, Orta ve Batı Asya'yı Akdeniz çevresindeki bölgelere bağlayan ticaret yolları ağıydı."}
+}
+},
+{
+id:"history-medium-014",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"في أي مدينة إيطالية بدأت حركة النهضة الأوروبية في بداياتها؟",o:["روما","البندقية","فلورنسا","ميلانو"],e:"كانت فلورنسا من أبرز مراكز النهضة الإيطالية المبكرة، ومنها انتشرت أفكارها الفنية والفكرية."},
+en:{q:"In which Italian city did the European Renaissance first develop?",o:["Rome","Venice","Florence","Milan"],e:"Florence was one of the leading early centers of the Italian Renaissance, from which artistic and intellectual ideas spread."},
+fr:{q:"Dans quelle ville italienne la Renaissance européenne a-t-elle commencé à se développer ?",o:["Rome","Venise","Florence","Milan"],e:"Florence fut l'un des principaux centres de la Renaissance italienne naissante, d'où se sont diffusées des idées artistiques et intellectuelles."},
+es:{q:"¿En qué ciudad italiana comenzó a desarrollarse el Renacimiento europeo?",o:["Roma","Venecia","Florencia","Milán"],e:"Florencia fue uno de los principales centros del Renacimiento italiano temprano, desde donde se difundieron ideas artísticas e intelectuales."},
+de:{q:"In welcher italienischen Stadt entwickelte sich die europäische Renaissance zuerst?",o:["Rom","Venedig","Florenz","Mailand"],e:"Florenz war eines der wichtigsten frühen Zentren der italienischen Renaissance, von dem sich künstlerische und geistige Ideen verbreiteten."},
+tr:{q:"Avrupa Rönesansı ilk olarak hangi İtalyan şehrinde gelişmeye başladı?",o:["Roma","Venedik","Floransa","Milano"],e:"Floransa, erken İtalyan Rönesansı'nın başlıca merkezlerinden biriydi ve sanatsal ve düşünsel fikirler buradan yayıldı."}
+}
+},
+{
+id:"history-medium-015",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم الإمبراطورية التي كانت عاصمتها مدينة تينوختيتلان في المكسيك؟",o:["الإنكا","الأزتيك","المايا","الفينيقيون"],e:"كانت تينوختيتلان عاصمة إمبراطورية الأزتيك، وتقع في موقع مدينة مكسيكو الحالية."},
+en:{q:"Which empire had Tenochtitlan as its capital in present-day Mexico?",o:["Inca","Aztec","Maya","Phoenician"],e:"Tenochtitlan was the capital of the Aztec Empire, located at the site of present-day Mexico City."},
+fr:{q:"Quel empire avait Tenochtitlan pour capitale, dans l'actuel Mexique ?",o:["Inca","Aztèque","Maya","Phénicien"],e:"Tenochtitlan était la capitale de l'empire aztèque, à l'emplacement de l'actuelle ville de Mexico."},
+es:{q:"¿Qué imperio tenía Tenochtitlan como capital en el actual México?",o:["Inca","Azteca","Maya","Fenicio"],e:"Tenochtitlan era la capital del Imperio azteca y estaba situada donde hoy se encuentra Ciudad de México."},
+de:{q:"Welches Reich hatte Tenochtitlan im heutigen Mexiko als Hauptstadt?",o:["Inka","Azteken","Maya","Phönizier"],e:"Tenochtitlan war die Hauptstadt des Aztekenreiches und lag am Ort des heutigen Mexiko-Stadt."},
+tr:{q:"Günümüz Meksika'sında Tenochtitlan hangi imparatorluğun başkentiydi?",o:["İnka","Aztek","Maya","Fenike"],e:"Tenochtitlan, Aztek İmparatorluğu'nun başkentiydi ve bugünkü Meksiko şehrinin bulunduğu yerdeydi."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-016",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"من هو الإمبراطور الروماني الذي أصدر مرسوم ميلانو عام 313م مع ليسينيوس؟",o:["نيرون","أغسطس","تراجان","قسطنطين الأول"],e:"ارتبط مرسوم ميلانو بقسطنطين الأول وليسينيوس، وأعلن التسامح الديني مع المسيحيين في الإمبراطورية."},
+en:{q:"Which Roman emperor issued the Edict of Milan in 313 CE together with Licinius?",o:["Nero","Augustus","Trajan","Constantine I"],e:"The Edict of Milan was issued by Constantine I and Licinius and granted religious toleration to Christians in the empire."},
+fr:{q:"Quel empereur romain a publié l'édit de Milan en 313 avec Licinius ?",o:["Néron","Auguste","Trajan","Constantin Ier"],e:"L'édit de Milan fut proclamé par Constantin Ier et Licinius et accorda la tolérance religieuse aux chrétiens de l'Empire."},
+es:{q:"¿Qué emperador romano promulgó el Edicto de Milán en 313 junto con Licinio?",o:["Nerón","Augusto","Trajano","Constantino I"],e:"El Edicto de Milán fue promulgado por Constantino I y Licinio y concedió tolerancia religiosa a los cristianos del Imperio."},
+de:{q:"Welcher römische Kaiser erließ 313 gemeinsam mit Licinius das Edikt von Mailand?",o:["Nero","Augustus","Trajan","Konstantin I."],e:"Das Edikt von Mailand wurde von Konstantin I. und Licinius erlassen und gewährte Christen im Reich religiöse Toleranz."},
+tr:{q:"Licinius ile birlikte 313 yılında Milano Fermanı'nı çıkaran Roma imparatoru kimdi?",o:["Neron","Augustus","Traianus","I. Konstantin"],e:"Milano Fermanı, I. Konstantin ve Licinius tarafından çıkarıldı ve imparatorlukta Hristiyanlara din özgürlüğü tanıdı."}
+}
+},
+{
+id:"history-medium-017",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"أي شعب قديم اشتهر بتطوير الأبجدية التي أثرت في أنظمة كتابة كثيرة حول البحر المتوسط؟",o:["الفينيقيون","الفرس","الآشوريون","المغول"],e:"أسهم الفينيقيون في نشر أبجديتهم، التي أثرت في الأبجديات اليونانية واللاتينية وغيرها."},
+en:{q:"Which ancient people were famous for developing an alphabet that influenced many writing systems around the Mediterranean?",o:["Phoenicians","Persians","Assyrians","Mongols"],e:"The Phoenicians helped spread their alphabet, which influenced Greek, Latin, and other alphabets."},
+fr:{q:"Quel peuple ancien est célèbre pour avoir développé un alphabet qui a influencé de nombreux systèmes d'écriture autour de la Méditerranée ?",o:["Phéniciens","Perses","Assyriens","Mongols"],e:"Les Phéniciens ont contribué à diffuser leur alphabet, qui a influencé les alphabets grec, latin et d'autres."},
+es:{q:"¿Qué pueblo antiguo destacó por desarrollar un alfabeto que influyó en muchos sistemas de escritura del Mediterráneo?",o:["Fenicios","Persas","Asirios","Mongoles"],e:"Los fenicios contribuyeron a difundir su alfabeto, que influyó en los alfabetos griego, latino y otros."},
+de:{q:"Welches antike Volk entwickelte ein Alphabet, das viele Schriftsysteme im Mittelmeerraum beeinflusste?",o:["Phönizier","Perser","Assyrer","Mongolen"],e:"Die Phönizier verbreiteten ihr Alphabet, das das griechische, lateinische und weitere Alphabete beeinflusste."},
+tr:{q:"Akdeniz çevresindeki birçok yazı sistemini etkileyen alfabeyi geliştirmesiyle tanınan eski halk hangisidir?",o:["Fenikeliler","Persler","Asurlular","Moğollar"],e:"Fenikeliler alfabelerini yaydı; bu alfabe Yunan, Latin ve başka alfabeleri etkiledi."}
+}
+},
+{
+id:"history-medium-018",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم المعركة التي انتصر فيها صلاح الدين الأيوبي على الصليبيين عام 1187؟",o:["حطين","اليرموك","بلاط الشهداء","عين جالوت"],e:"انتصر صلاح الدين الأيوبي في معركة حطين عام 1187، ومهّد ذلك لاستعادة القدس."},
+en:{q:"What was the battle in which Saladin defeated the Crusaders in 1187?",o:["Hattin","Yarmouk","Tours","Ain Jalut"],e:"Saladin won the Battle of Hattin in 1187, paving the way for the recovery of Jerusalem."},
+fr:{q:"Quelle bataille a vu Saladin vaincre les croisés en 1187 ?",o:["Hattin","Yarmouk","Poitiers","Aïn Djalout"],e:"Saladin remporta la bataille de Hattin en 1187, ouvrant la voie à la reprise de Jérusalem."},
+es:{q:"¿En qué batalla derrotó Saladino a los cruzados en 1187?",o:["Hattin","Yarmuk","Tours","Ain Jalut"],e:"Saladino venció en la batalla de Hattin en 1187, lo que facilitó la recuperación de Jerusalén."},
+de:{q:"In welcher Schlacht besiegte Saladin 1187 die Kreuzfahrer?",o:["Hattin","Jarmuk","Tours","Ain Dschalut"],e:"Saladin siegte 1187 in der Schlacht von Hattin und schuf damit die Voraussetzungen für die Rückeroberung Jerusalems."},
+tr:{q:"Selahaddin Eyyubi 1187 yılında Haçlıları hangi savaşta yendi?",o:["Hıttin","Yermük","Puvatya","Ayn Calut"],e:"Selahaddin Eyyubi 1187'de Hıttin Savaşı'nı kazandı ve Kudüs'ün geri alınmasının yolunu açtı."}
+}
+},
+{
+id:"history-medium-019",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"أي أسرة حاكمة بنت معظم أجزاء سور الصين العظيم التي نراها اليوم؟",o:["أسرة هان","أسرة مينغ","أسرة تانغ","أسرة تشين"],e:"شُيّدت أجزاء كبيرة من سور الصين العظيم بصورته الحالية خلال عهد أسرة مينغ."},
+en:{q:"Which dynasty built much of the Great Wall of China as it appears today?",o:["Han dynasty","Ming dynasty","Tang dynasty","Qin dynasty"],e:"Large sections of the Great Wall in their present form were built during the Ming dynasty."},
+fr:{q:"Quelle dynastie a construit une grande partie de la Grande Muraille de Chine telle qu'on la voit aujourd'hui ?",o:["Dynastie Han","Dynastie Ming","Dynastie Tang","Dynastie Qin"],e:"Une grande partie de la Grande Muraille dans sa forme actuelle a été construite sous la dynastie Ming."},
+es:{q:"¿Qué dinastía construyó gran parte de la Gran Muralla China tal como la vemos hoy?",o:["Dinastía Han","Dinastía Ming","Dinastía Tang","Dinastía Qin"],e:"Grandes tramos de la Gran Muralla en su forma actual se construyeron durante la dinastía Ming."},
+de:{q:"Welche Dynastie errichtete einen großen Teil der Chinesischen Mauer in ihrer heutigen Form?",o:["Han-Dynastie","Ming-Dynastie","Tang-Dynastie","Qin-Dynastie"],e:"Große Teile der Chinesischen Mauer in ihrer heutigen Form wurden während der Ming-Dynastie gebaut."},
+tr:{q:"Çin Seddi'nin bugün gördüğümüz bölümlerinin büyük kısmını hangi hanedan inşa etti?",o:["Han Hanedanı","Ming Hanedanı","Tang Hanedanı","Qin Hanedanı"],e:"Çin Seddi'nin bugünkü biçimindeki büyük bölümleri Ming Hanedanı döneminde inşa edildi."}
+}
+},
+{
+id:"history-medium-020",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"في أي عام بدأت الثورة الفرنسية؟",o:["1776","1815","1848","1789"],e:"بدأت الثورة الفرنسية عام 1789، وكانت من الأحداث المفصلية في تاريخ أوروبا الحديث."},
+en:{q:"In which year did the French Revolution begin?",o:["1776","1815","1848","1789"],e:"The French Revolution began in 1789 and became a turning point in modern European history."},
+fr:{q:"En quelle année la Révolution française a-t-elle commencé ?",o:["1776","1815","1848","1789"],e:"La Révolution française a commencé en 1789 et a marqué un tournant dans l'histoire de l'Europe moderne."},
+es:{q:"¿En qué año comenzó la Revolución francesa?",o:["1776","1815","1848","1789"],e:"La Revolución francesa comenzó en 1789 y fue un acontecimiento decisivo en la historia europea moderna."},
+de:{q:"In welchem Jahr begann die Französische Revolution?",o:["1776","1815","1848","1789"],e:"Die Französische Revolution begann 1789 und wurde zu einem Wendepunkt der modernen europäischen Geschichte."},
+tr:{q:"Fransız Devrimi hangi yılda başladı?",o:["1776","1815","1848","1789"],e:"Fransız Devrimi 1789'da başladı ve modern Avrupa tarihinde önemli bir dönüm noktası oldu."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-021",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"من هو أول إمبراطور روماني؟",o:["يوليوس قيصر","أغسطس","نيرون","تراجان"],e:"أصبح أغسطس أول إمبراطور روماني بعد نهاية الجمهورية الرومانية."},
+en:{q:"Who was the first Roman emperor?",o:["Julius Caesar","Augustus","Nero","Trajan"],e:"Augustus became the first Roman emperor after the end of the Roman Republic."},
+fr:{q:"Qui fut le premier empereur romain ?",o:["Jules César","Auguste","Néron","Trajan"],e:"Auguste devint le premier empereur romain après la fin de la République romaine."},
+es:{q:"¿Quién fue el primer emperador romano?",o:["Julio César","Augusto","Nerón","Trajano"],e:"Augusto se convirtió en el primer emperador romano tras el fin de la República romana."},
+de:{q:"Wer war der erste römische Kaiser?",o:["Julius Caesar","Augustus","Nero","Trajan"],e:"Augustus wurde nach dem Ende der Römischen Republik der erste römische Kaiser."},
+tr:{q:"İlk Roma imparatoru kimdi?",o:["Jül Sezar","Augustus","Neron","Traianus"],e:"Augustus, Roma Cumhuriyeti'nin sona ermesinden sonra ilk Roma imparatoru oldu."}
+}
+},
+{
+id:"history-medium-022",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"أي حضارة قديمة طوّرت نظاماً متقدماً للكتابة المسمارية في بلاد الرافدين؟",o:["السومريون","الإغريق","الرومان","المايا"],e:"طوّر السومريون الكتابة المسمارية في بلاد الرافدين، وكانت من أقدم أنظمة الكتابة المعروفة."},
+en:{q:"Which ancient civilization developed an early cuneiform writing system in Mesopotamia?",o:["Sumerians","Greeks","Romans","Maya"],e:"The Sumerians developed cuneiform writing in Mesopotamia, one of the earliest known writing systems."},
+fr:{q:"Quelle civilisation ancienne a développé un système d'écriture cunéiforme en Mésopotamie ?",o:["Sumériens","Grecs","Romains","Mayas"],e:"Les Sumériens ont développé l'écriture cunéiforme en Mésopotamie, l'un des plus anciens systèmes d'écriture connus."},
+es:{q:"¿Qué antigua civilización desarrolló un sistema de escritura cuneiforme en Mesopotamia?",o:["Sumerios","Griegos","Romanos","Mayas"],e:"Los sumerios desarrollaron la escritura cuneiforme en Mesopotamia, uno de los sistemas de escritura más antiguos conocidos."},
+de:{q:"Welche antike Zivilisation entwickelte in Mesopotamien ein frühes Keilschriftsystem?",o:["Sumerer","Griechen","Römer","Maya"],e:"Die Sumerer entwickelten die Keilschrift in Mesopotamien, eines der ältesten bekannten Schriftsysteme."},
+tr:{q:"Mezopotamya'da erken dönem çivi yazısı sistemini geliştiren uygarlık hangisidir?",o:["Sümerler","Yunanlar","Romalılar","Mayalar"],e:"Sümerler, bilinen en eski yazı sistemlerinden biri olan çivi yazısını Mezopotamya'da geliştirdi."}
+}
+},
+{
+id:"history-medium-023",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم المعركة البحرية الشهيرة التي هزم فيها الأسطول اليوناني الفرس عام 480 ق.م؟",o:["ماراثون","غوغميلا","سلاميس","ترموبيل"],e:"انتصر اليونانيون في معركة سلاميس البحرية عام 480 ق.م خلال الحروب الفارسية اليونانية."},
+en:{q:"What was the famous naval battle in which the Greeks defeated the Persians in 480 BCE?",o:["Marathon","Gaugamela","Salamis","Thermopylae"],e:"The Greeks won the naval Battle of Salamis in 480 BCE during the Greco-Persian Wars."},
+fr:{q:"Quelle célèbre bataille navale a vu les Grecs vaincre les Perses en 480 av. J.-C. ?",o:["Marathon","Gaugamèles","Salamine","Thermopyles"],e:"Les Grecs remportèrent la bataille navale de Salamine en 480 av. J.-C., pendant les guerres médiques."},
+es:{q:"¿En qué famosa batalla naval derrotaron los griegos a los persas en 480 a. C.?",o:["Maratón","Gaugamela","Salamina","Termópilas"],e:"Los griegos vencieron en la batalla naval de Salamina en 480 a. C., durante las guerras médicas."},
+de:{q:"In welcher berühmten Seeschlacht besiegten die Griechen 480 v. Chr. die Perser?",o:["Marathon","Gaugamela","Salamis","Thermopylen"],e:"Die Griechen siegten 480 v. Chr. in der Seeschlacht von Salamis während der Perserkriege."},
+tr:{q:"Yunanların MÖ 480 yılında Persleri yendiği ünlü deniz savaşı hangisidir?",o:["Maraton","Gaugamela","Salamis","Termopylae"],e:"Yunanlar, Pers-Yunan Savaşları sırasında MÖ 480'de Salamis Deniz Savaşı'nı kazandı."}
+}
+},
+{
+id:"history-medium-024",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"من هو القائد الذي أسس الإمبراطورية المغولية في القرن الثالث عشر؟",o:["قوبلاي خان","تيمورلنك","باتو خان","جنكيز خان"],e:"وحّد جنكيز خان القبائل المغولية وأسس الإمبراطورية المغولية في أوائل القرن الثالث عشر."},
+en:{q:"Who founded the Mongol Empire in the 13th century?",o:["Kublai Khan","Timur","Batu Khan","Genghis Khan"],e:"Genghis Khan united the Mongol tribes and founded the Mongol Empire in the early 13th century."},
+fr:{q:"Qui a fondé l'Empire mongol au XIIIe siècle ?",o:["Kubilaï Khan","Tamerlan","Batu Khan","Gengis Khan"],e:"Gengis Khan a uni les tribus mongoles et fondé l'Empire mongol au début du XIIIe siècle."},
+es:{q:"¿Quién fundó el Imperio mongol en el siglo XIII?",o:["Kublai Kan","Tamerlán","Batu Kan","Gengis Kan"],e:"Gengis Kan unificó las tribus mongolas y fundó el Imperio mongol a comienzos del siglo XIII."},
+de:{q:"Wer gründete im 13. Jahrhundert das Mongolische Reich?",o:["Kublai Khan","Timur","Batu Khan","Dschingis Khan"],e:"Dschingis Khan vereinte die mongolischen Stämme und gründete Anfang des 13. Jahrhunderts das Mongolische Reich."},
+tr:{q:"13. yüzyılda Moğol İmparatorluğu'nu kim kurdu?",o:["Kubilay Han","Timur","Batu Han","Cengiz Han"],e:"Cengiz Han, Moğol kabilelerini birleştirerek 13. yüzyılın başlarında Moğol İmparatorluğu'nu kurdu."}
+}
+},
+{
+id:"history-medium-025",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"أي حضارة بنت مدينة تيكال الأثرية في غواتيمالا؟",o:["الأزتيك","المايا","الإنكا","الفينيقيون"],e:"كانت تيكال إحدى أهم مدن حضارة المايا، وتقع في غابات غواتيمالا."},
+en:{q:"Which civilization built the ancient city of Tikal in Guatemala?",o:["Aztec","Maya","Inca","Phoenician"],e:"Tikal was one of the most important cities of the Maya civilization, located in the forests of Guatemala."},
+fr:{q:"Quelle civilisation a construit l'ancienne cité de Tikal au Guatemala ?",o:["Aztèque","Maya","Inca","Phénicienne"],e:"Tikal fut l'une des villes les plus importantes de la civilisation maya, située dans les forêts du Guatemala."},
+es:{q:"¿Qué civilización construyó la antigua ciudad de Tikal en Guatemala?",o:["Azteca","Maya","Inca","Fenicia"],e:"Tikal fue una de las ciudades más importantes de la civilización maya y está situada en los bosques de Guatemala."},
+de:{q:"Welche Zivilisation errichtete die antike Stadt Tikal in Guatemala?",o:["Azteken","Maya","Inka","Phönizier"],e:"Tikal war eine der wichtigsten Städte der Maya-Zivilisation und liegt in den Wäldern Guatemalas."},
+tr:{q:"Guatemala'daki antik Tikal şehrini hangi uygarlık inşa etti?",o:["Aztekler","Mayalar","İnkalar","Fenikeliler"],e:"Tikal, Guatemala ormanlarında bulunan Maya uygarlığının en önemli şehirlerinden biriydi."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-026",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم المعاهدة التي قسمت مناطق النفوذ بين إسبانيا والبرتغال خارج أوروبا عام 1494؟",o:["معاهدة فرساي","معاهدة أوترخت","معاهدة توردسيلاس","معاهدة باريس"],e:"وقّعت إسبانيا والبرتغال معاهدة توردسيلاس عام 1494 لتحديد مناطق النفوذ والاستكشاف بينهما."},
+en:{q:"Which treaty divided spheres of influence between Spain and Portugal outside Europe in 1494?",o:["Treaty of Versailles","Treaty of Utrecht","Treaty of Tordesillas","Treaty of Paris"],e:"Spain and Portugal signed the Treaty of Tordesillas in 1494 to define their respective spheres of exploration and influence."},
+fr:{q:"Quel traité a partagé les zones d'influence de l'Espagne et du Portugal hors d'Europe en 1494 ?",o:["Traité de Versailles","Traité d'Utrecht","Traité de Tordesillas","Traité de Paris"],e:"L'Espagne et le Portugal ont signé le traité de Tordesillas en 1494 pour définir leurs zones d'exploration et d'influence."},
+es:{q:"¿Qué tratado dividió las zonas de influencia de España y Portugal fuera de Europa en 1494?",o:["Tratado de Versalles","Tratado de Utrecht","Tratado de Tordesillas","Tratado de París"],e:"España y Portugal firmaron el Tratado de Tordesillas en 1494 para definir sus respectivas zonas de exploración e influencia."},
+de:{q:"Welcher Vertrag teilte 1494 die Einflussgebiete Spaniens und Portugals außerhalb Europas auf?",o:["Vertrag von Versailles","Vertrag von Utrecht","Vertrag von Tordesillas","Vertrag von Paris"],e:"Spanien und Portugal unterzeichneten 1494 den Vertrag von Tordesillas, um ihre Erkundungs- und Einflussgebiete festzulegen."},
+tr:{q:"1494 yılında Avrupa dışındaki İspanyol ve Portekiz nüfuz alanlarını hangi antlaşma böldü?",o:["Versay Antlaşması","Utrecht Antlaşması","Tordesillas Antlaşması","Paris Antlaşması"],e:"İspanya ve Portekiz, keşif ve nüfuz alanlarını belirlemek için 1494'te Tordesillas Antlaşması'nı imzaladı."}
+}
+},
+{
+id:"history-medium-027",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"من هو القائد الفرنسي الذي هُزم في معركة واترلو عام 1815؟",o:["نابليون بونابرت","لويس الرابع عشر","شارلمان","روبسبيير"],e:"هُزم نابليون بونابرت في معركة واترلو عام 1815، ما أنهى عودته إلى الحكم بعد المئة يوم."},
+en:{q:"Which French leader was defeated at the Battle of Waterloo in 1815?",o:["Napoleon Bonaparte","Louis XIV","Charlemagne","Robespierre"],e:"Napoleon Bonaparte was defeated at Waterloo in 1815, ending his return to power during the Hundred Days."},
+fr:{q:"Quel dirigeant français a été vaincu à la bataille de Waterloo en 1815 ?",o:["Napoléon Bonaparte","Louis XIV","Charlemagne","Robespierre"],e:"Napoléon Bonaparte fut vaincu à Waterloo en 1815, mettant fin à son retour au pouvoir pendant les Cent-Jours."},
+es:{q:"¿Qué líder francés fue derrotado en la batalla de Waterloo en 1815?",o:["Napoleón Bonaparte","Luis XIV","Carlomagno","Robespierre"],e:"Napoleón Bonaparte fue derrotado en Waterloo en 1815, poniendo fin a su regreso al poder durante los Cien Días."},
+de:{q:"Welcher französische Herrscher wurde 1815 in der Schlacht von Waterloo besiegt?",o:["Napoleon Bonaparte","Ludwig XIV.","Karl der Große","Robespierre"],e:"Napoleon Bonaparte wurde 1815 bei Waterloo besiegt. Damit endete seine Rückkehr an die Macht während der Hundert Tage."},
+tr:{q:"1815 Waterloo Savaşı'nda hangi Fransız lider yenildi?",o:["Napolyon Bonapart","XIV. Louis","Şarlman","Robespierre"],e:"Napolyon Bonapart 1815'te Waterloo'da yenildi ve Yüz Gün dönemindeki iktidara dönüşü sona erdi."}
+}
+},
+{
+id:"history-medium-028",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"أي مدينة كانت مركزاً مهماً للحضارة الأندلسية واشتهرت بجامعها الكبير؟",o:["غرناطة","إشبيلية","طليطلة","قرطبة"],e:"كانت قرطبة من أبرز مراكز الأندلس العلمية والثقافية، واشتهرت بجامع قرطبة الكبير."},
+en:{q:"Which city was a major center of Andalusian civilization and became famous for its Great Mosque?",o:["Granada","Seville","Toledo","Córdoba"],e:"Córdoba was a leading intellectual and cultural center of al-Andalus and is famous for its Great Mosque."},
+fr:{q:"Quelle ville fut un grand centre de la civilisation andalouse et devint célèbre pour sa Grande Mosquée ?",o:["Grenade","Séville","Tolède","Cordoue"],e:"Cordoue fut un centre intellectuel et culturel majeur d'al-Andalus, célèbre pour sa Grande Mosquée."},
+es:{q:"¿Qué ciudad fue un importante centro de la civilización andalusí y se hizo famosa por su Gran Mezquita?",o:["Granada","Sevilla","Toledo","Córdoba"],e:"Córdoba fue un destacado centro intelectual y cultural de al-Ándalus y es famosa por su Gran Mezquita."},
+de:{q:"Welche Stadt war ein bedeutendes Zentrum der andalusischen Zivilisation und wurde für ihre Große Moschee bekannt?",o:["Granada","Sevilla","Toledo","Córdoba"],e:"Córdoba war ein führendes geistiges und kulturelles Zentrum von al-Andalus und ist für seine Große Moschee bekannt."},
+tr:{q:"Endülüs uygarlığının önemli merkezlerinden biri olan ve Ulu Camii ile tanınan şehir hangisidir?",o:["Granada","Sevilla","Toledo","Kurtuba"],e:"Kurtuba, Endülüs'ün önemli bilim ve kültür merkezlerinden biriydi ve Ulu Camii ile tanınır."}
+}
+},
+{
+id:"history-medium-029",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم الوثيقة التي أعلنت استقلال المستعمرات الأمريكية عن بريطانيا عام 1776؟",o:["الدستور الأمريكي","إعلان الاستقلال","وثيقة الحقوق","معاهدة باريس"],e:"اعتمد إعلان الاستقلال في 4 يوليو 1776، وأعلن انفصال المستعمرات الثلاث عشرة عن بريطانيا."},
+en:{q:"What document declared the American colonies' independence from Britain in 1776?",o:["The US Constitution","The Declaration of Independence","The Bill of Rights","The Treaty of Paris"],e:"The Declaration of Independence was adopted on July 4, 1776, announcing the separation of the thirteen colonies from Britain."},
+fr:{q:"Quel document a proclamé l'indépendance des colonies américaines vis-à-vis de la Grande-Bretagne en 1776 ?",o:["La Constitution américaine","La Déclaration d'indépendance","La Déclaration des droits","Le traité de Paris"],e:"La Déclaration d'indépendance fut adoptée le 4 juillet 1776 et annonça la séparation des treize colonies de la Grande-Bretagne."},
+es:{q:"¿Qué documento declaró la independencia de las colonias estadounidenses de Gran Bretaña en 1776?",o:["La Constitución de Estados Unidos","La Declaración de Independencia","La Declaración de Derechos","El Tratado de París"],e:"La Declaración de Independencia fue aprobada el 4 de julio de 1776 y anunció la separación de las trece colonias de Gran Bretaña."},
+de:{q:"Welches Dokument erklärte 1776 die Unabhängigkeit der amerikanischen Kolonien von Großbritannien?",o:["Die US-Verfassung","Die Unabhängigkeitserklärung","Die Bill of Rights","Der Vertrag von Paris"],e:"Die Unabhängigkeitserklärung wurde am 4. Juli 1776 angenommen und verkündete die Trennung der dreizehn Kolonien von Großbritannien."},
+tr:{q:"1776'da Amerikan kolonilerinin Britanya'dan bağımsızlığını hangi belge ilan etti?",o:["ABD Anayasası","Bağımsızlık Bildirgesi","Haklar Bildirgesi","Paris Antlaşması"],e:"Bağımsızlık Bildirgesi 4 Temmuz 1776'da kabul edildi ve on üç koloninin Britanya'dan ayrıldığını ilan etti."}
+}
+},
+{
+id:"history-medium-030",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"أي إمبراطورية حكمت أجزاء واسعة من الهند قبل وصول الحكم البريطاني المباشر في القرن التاسع عشر؟",o:["الإمبراطورية الرومانية","الإمبراطورية البيزنطية","الإمبراطورية المغولية الهندية","الإمبراطورية الفارسية الأخمينية"],e:"حكمت الإمبراطورية المغولية الهندية أجزاء واسعة من شبه القارة الهندية منذ القرن السادس عشر حتى تراجعها في القرنين الثامن عشر والتاسع عشر."},
+en:{q:"Which empire ruled large parts of India before direct British rule in the 19th century?",o:["Roman Empire","Byzantine Empire","Mughal Empire","Achaemenid Persian Empire"],e:"The Mughal Empire ruled large parts of the Indian subcontinent from the 16th century until its decline in the 18th and 19th centuries."},
+fr:{q:"Quel empire a gouverné de vastes régions de l'Inde avant la domination britannique directe au XIXe siècle ?",o:["Empire romain","Empire byzantin","Empire moghol","Empire perse achéménide"],e:"L'Empire moghol a gouverné une grande partie du sous-continent indien à partir du XVIe siècle, avant son déclin aux XVIIIe et XIXe siècles."},
+es:{q:"¿Qué imperio gobernó gran parte de la India antes del dominio británico directo en el siglo XIX?",o:["Imperio romano","Imperio bizantino","Imperio mogol","Imperio persa aqueménida"],e:"El Imperio mogol gobernó gran parte del subcontinente indio desde el siglo XVI hasta su declive en los siglos XVIII y XIX."},
+de:{q:"Welches Reich beherrschte große Teile Indiens vor der direkten britischen Herrschaft im 19. Jahrhundert?",o:["Römisches Reich","Byzantinisches Reich","Mogulreich","Achämenidisches Perserreich"],e:"Das Mogulreich beherrschte ab dem 16. Jahrhundert große Teile des indischen Subkontinents und verfiel im 18. und 19. Jahrhundert."},
+tr:{q:"19. yüzyılda doğrudan İngiliz yönetiminden önce Hindistan'ın büyük bölümünü hangi imparatorluk yönetti?",o:["Roma İmparatorluğu","Bizans İmparatorluğu","Babür İmparatorluğu","Ahameniş Pers İmparatorluğu"],e:"Babür İmparatorluğu, 16. yüzyıldan itibaren Hindistan alt kıtasının büyük bölümünü yönetti ve 18. ile 19. yüzyıllarda geriledi."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-031",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم العاصمة القديمة للإمبراطورية الفارسية الأخمينية التي اشتهرت بقصورها الاحتفالية؟",o:["بابل","برسبوليس","أثينا","قرطاج"],e:"كانت برسبوليس عاصمة احتفالية مهمة للإمبراطورية الأخمينية في بلاد فارس."},
+en:{q:"What was the ancient ceremonial capital of the Achaemenid Persian Empire, famous for its palaces?",o:["Babylon","Persepolis","Athens","Carthage"],e:"Persepolis was an important ceremonial capital of the Achaemenid Persian Empire."},
+fr:{q:"Quelle était l'ancienne capitale cérémonielle de l'Empire perse achéménide, célèbre pour ses palais ?",o:["Babylone","Persépolis","Athènes","Carthage"],e:"Persépolis était une importante capitale cérémonielle de l'Empire perse achéménide."},
+es:{q:"¿Cuál era la antigua capital ceremonial del Imperio persa aqueménida, famosa por sus palacios?",o:["Babilonia","Persépolis","Atenas","Cartago"],e:"Persépolis fue una importante capital ceremonial del Imperio persa aqueménida."},
+de:{q:"Wie hieß die berühmte zeremonielle Hauptstadt des Achämenidenreiches mit ihren prächtigen Palästen?",o:["Babylon","Persepolis","Athen","Karthago"],e:"Persepolis war eine bedeutende zeremonielle Hauptstadt des Achämenidenreiches."},
+tr:{q:"Saraylarıyla ünlü Ahameniş Pers İmparatorluğu'nun eski tören başkenti hangisiydi?",o:["Babil","Persepolis","Atina","Kartaca"],e:"Persepolis, Ahameniş Pers İmparatorluğu'nun önemli tören başkentlerinden biriydi."}
+}
+},
+{
+id:"history-medium-032",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"أي قائد مقدوني أسس مدينة الإسكندرية في مصر عام 331 ق.م؟",o:["الإسكندر الأكبر","فيليب الثاني","بطليموس الأول","ليونيداس"],e:"أسس الإسكندر الأكبر مدينة الإسكندرية خلال حملته في مصر عام 331 ق.م."},
+en:{q:"Which Macedonian leader founded Alexandria in Egypt in 331 BCE?",o:["Alexander the Great","Philip II","Ptolemy I","Leonidas"],e:"Alexander the Great founded Alexandria during his campaign in Egypt in 331 BCE."},
+fr:{q:"Quel chef macédonien a fondé Alexandrie en Égypte en 331 av. J.-C. ?",o:["Alexandre le Grand","Philippe II","Ptolémée Ier","Léonidas"],e:"Alexandre le Grand a fondé Alexandrie lors de sa campagne en Égypte en 331 av. J.-C."},
+es:{q:"¿Qué líder macedonio fundó Alejandría en Egipto en el año 331 a. C.?",o:["Alejandro Magno","Filipo II","Ptolomeo I","Leónidas"],e:"Alejandro Magno fundó Alejandría durante su campaña en Egipto en el año 331 a. C."},
+de:{q:"Welcher makedonische Herrscher gründete 331 v. Chr. Alexandria in Ägypten?",o:["Alexander der Große","Philipp II.","Ptolemaios I.","Leonidas"],e:"Alexander der Große gründete Alexandria während seines Feldzugs in Ägypten im Jahr 331 v. Chr."},
+tr:{q:"MÖ 331 yılında Mısır'daki İskenderiye şehrini hangi Makedon lider kurdu?",o:["Büyük İskender","II. Filip","I. Ptolemaios","Leonidas"],e:"Büyük İskender, MÖ 331 yılında Mısır seferi sırasında İskenderiye şehrini kurdu."}
+}
+},
+{
+id:"history-medium-033",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"ما اسم الحرب التي دارت بين أثينا وإسبرطة وحلفائهما في اليونان القديمة؟",o:["الحروب البونيقية","الحروب الفارسية","الحروب الصليبية","الحرب البيلوبونيسية"],e:"دارت الحرب البيلوبونيسية بين أثينا وإسبرطة وحلفائهما، واستمرت على مراحل من 431 إلى 404 ق.م."},
+en:{q:"What was the name of the war fought between Athens, Sparta, and their allies in ancient Greece?",o:["Punic Wars","Persian Wars","Crusades","Peloponnesian War"],e:"The Peloponnesian War was fought between Athens, Sparta, and their allies in phases from 431 to 404 BCE."},
+fr:{q:"Comment s'appelait la guerre entre Athènes, Sparte et leurs alliés dans la Grèce antique ?",o:["Guerres puniques","Guerres médiques","Croisades","Guerre du Péloponnèse"],e:"La guerre du Péloponnèse opposa Athènes, Sparte et leurs alliés, de 431 à 404 av. J.-C., en plusieurs phases."},
+es:{q:"¿Cómo se llamó la guerra entre Atenas, Esparta y sus aliados en la antigua Grecia?",o:["Guerras púnicas","Guerras médicas","Cruzadas","Guerra del Peloponeso"],e:"La guerra del Peloponeso enfrentó a Atenas, Esparta y sus aliados en varias etapas entre 431 y 404 a. C."},
+de:{q:"Wie hieß der Krieg zwischen Athen, Sparta und ihren Verbündeten im antiken Griechenland?",o:["Punische Kriege","Perserkriege","Kreuzzüge","Peloponnesischer Krieg"],e:"Der Peloponnesische Krieg wurde zwischen Athen, Sparta und ihren Verbündeten in mehreren Phasen von 431 bis 404 v. Chr. geführt."},
+tr:{q:"Antik Yunan'da Atina, Sparta ve müttefikleri arasında yapılan savaşın adı neydi?",o:["Pön Savaşları","Pers Savaşları","Haçlı Seferleri","Peloponez Savaşı"],e:"Peloponez Savaşı, MÖ 431 ile 404 yılları arasında çeşitli aşamalarda Atina, Sparta ve müttefikleri arasında yapıldı."}
+}
+},
+{
+id:"history-medium-034",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"أي ملكة مصرية قديمة ارتبط اسمها بمعبد أبو سمبل الصغير المخصص لها وللإلهة حتحور؟",o:["حتشبسوت","كليوباترا السابعة","نفرتاري","نفرتيتي"],e:"بُني معبد نفرتاري الصغير في أبو سمبل تكريماً للملكة نفرتاري والإلهة حتحور في عهد رمسيس الثاني."},
+en:{q:"Which ancient Egyptian queen is associated with the smaller temple at Abu Simbel, dedicated to her and the goddess Hathor?",o:["Hatshepsut","Cleopatra VII","Nefertari","Nefertiti"],e:"The smaller temple at Abu Simbel was dedicated to Queen Nefertari and the goddess Hathor during the reign of Ramesses II."},
+fr:{q:"Quelle reine de l'Égypte ancienne est associée au petit temple d'Abou Simbel, dédié à elle et à la déesse Hathor ?",o:["Hatchepsout","Cléopâtre VII","Néfertari","Néfertiti"],e:"Le petit temple d'Abou Simbel fut dédié à la reine Néfertari et à la déesse Hathor sous le règne de Ramsès II."},
+es:{q:"¿Qué reina del antiguo Egipto está asociada con el templo pequeño de Abu Simbel, dedicado a ella y a la diosa Hathor?",o:["Hatshepsut","Cleopatra VII","Nefertari","Nefertiti"],e:"El templo pequeño de Abu Simbel fue dedicado a la reina Nefertari y a la diosa Hathor durante el reinado de Ramsés II."},
+de:{q:"Welche altägyptische Königin ist mit dem kleineren Tempel von Abu Simbel verbunden, der ihr und der Göttin Hathor gewidmet ist?",o:["Hatschepsut","Kleopatra VII.","Nefertari","Nofretete"],e:"Der kleinere Tempel von Abu Simbel wurde unter Ramses II. der Königin Nefertari und der Göttin Hathor gewidmet."},
+tr:{q:"Abu Simbel'deki kendisine ve tanrıça Hathor'a adanan küçük tapınak hangi Eski Mısır kraliçesiyle ilişkilidir?",o:["Hatşepsut","VII. Kleopatra","Nefertari","Nefertiti"],e:"Abu Simbel'deki küçük tapınak, II. Ramses döneminde Kraliçe Nefertari ve tanrıça Hathor'a adandı."}
+}
+},
+{
+id:"history-medium-035",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم الوثيقة الحجرية التي ساعدت العلماء على فك رموز الكتابة الهيروغليفية المصرية؟",o:["مسلة حمورابي","حجر رشيد","لوح أور","مسلة كليوباترا"],e:"حمل حجر رشيد نصاً بثلاثة أنظمة كتابة، وساعد على فك رموز الهيروغليفية المصرية."},
+en:{q:"What is the name of the stone inscription that helped scholars decipher Egyptian hieroglyphs?",o:["Stele of Hammurabi","Rosetta Stone","Ur Tablet","Cleopatra's Obelisk"],e:"The Rosetta Stone carried a text in three writing systems and helped scholars decipher Egyptian hieroglyphs."},
+fr:{q:"Quel est le nom de la pierre inscrite qui a aidé les chercheurs à déchiffrer les hiéroglyphes égyptiens ?",o:["Stèle d'Hammurabi","Pierre de Rosette","Tablette d'Ur","Obélisque de Cléopâtre"],e:"La pierre de Rosette porte un texte en trois systèmes d'écriture et a aidé à déchiffrer les hiéroglyphes égyptiens."},
+es:{q:"¿Cómo se llama la piedra inscrita que ayudó a los estudiosos a descifrar los jeroglíficos egipcios?",o:["Estela de Hammurabi","Piedra de Rosetta","Tableta de Ur","Obelisco de Cleopatra"],e:"La Piedra de Rosetta contiene un texto en tres sistemas de escritura y ayudó a descifrar los jeroglíficos egipcios."},
+de:{q:"Wie heißt der beschriftete Stein, der Forschern half, die ägyptischen Hieroglyphen zu entziffern?",o:["Stele von Hammurabi","Stein von Rosette","Tafel von Ur","Kleopatra-Obelisk"],e:"Der Stein von Rosette enthält einen Text in drei Schriftsystemen und half bei der Entzifferung der ägyptischen Hieroglyphen."},
+tr:{q:"Mısır hiyerogliflerinin çözülmesine yardımcı olan yazılı taşın adı nedir?",o:["Hammurabi Steli","Rosetta Taşı","Ur Tableti","Kleopatra Dikilitaşı"],e:"Rosetta Taşı üç farklı yazı sistemiyle yazılmış bir metin içerir ve Mısır hiyerogliflerinin çözülmesine yardımcı olmuştur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-036",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"أي حضارة قديمة بنت مدينة موهينجو دارو في وادي السند؟",o:["الحضارة المصرية","الحضارة المينوية","حضارة وادي السند","الحضارة الرومانية"],e:"كانت موهينجو دارو من أبرز مدن حضارة وادي السند القديمة، واشتهرت بتخطيطها العمراني."},
+en:{q:"Which ancient civilization built the city of Mohenjo-daro in the Indus Valley?",o:["Egyptian civilization","Minoan civilization","Indus Valley civilization","Roman civilization"],e:"Mohenjo-daro was one of the major cities of the ancient Indus Valley civilization, known for its urban planning."},
+fr:{q:"Quelle civilisation ancienne a construit la ville de Mohenjo-daro dans la vallée de l'Indus ?",o:["Civilisation égyptienne","Civilisation minoenne","Civilisation de la vallée de l'Indus","Civilisation romaine"],e:"Mohenjo-daro était l'une des grandes villes de l'ancienne civilisation de la vallée de l'Indus, connue pour son urbanisme."},
+es:{q:"¿Qué civilización antigua construyó la ciudad de Mohenjo-daro en el valle del Indo?",o:["Civilización egipcia","Civilización minoica","Civilización del valle del Indo","Civilización romana"],e:"Mohenjo-daro fue una de las principales ciudades de la antigua civilización del valle del Indo, conocida por su planificación urbana."},
+de:{q:"Welche antike Zivilisation errichtete die Stadt Mohenjo-Daro im Industal?",o:["Ägyptische Zivilisation","Minoische Zivilisation","Indus-Zivilisation","Römische Zivilisation"],e:"Mohenjo-Daro war eine der bedeutendsten Städte der alten Indus-Zivilisation und für ihre Stadtplanung bekannt."},
+tr:{q:"İndus Vadisi'ndeki Mohenjo-daro şehrini hangi antik uygarlık kurdu?",o:["Mısır uygarlığı","Minos uygarlığı","İndus Vadisi uygarlığı","Roma uygarlığı"],e:"Mohenjo-daro, şehir planlamasıyla tanınan eski İndus Vadisi uygarlığının önemli şehirlerinden biriydi."}
+}
+},
+{
+id:"history-medium-037",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"من هو القائد القرطاجي الذي اشتهر بعبور جبال الألب لمهاجمة روما؟",o:["حنبعل","سكيبيو الإفريقي","يوليوس قيصر","أغسطس"],e:"قاد حنبعل جيشه عبر جبال الألب خلال الحرب البونيقية الثانية لمواجهة الجمهورية الرومانية."},
+en:{q:"Which Carthaginian general became famous for crossing the Alps to attack Rome?",o:["Hannibal","Scipio Africanus","Julius Caesar","Augustus"],e:"Hannibal led his army across the Alps during the Second Punic War against the Roman Republic."},
+fr:{q:"Quel général carthaginois est célèbre pour avoir traversé les Alpes afin d'attaquer Rome ?",o:["Hannibal","Scipion l'Africain","Jules César","Auguste"],e:"Hannibal conduisit son armée à travers les Alpes pendant la deuxième guerre punique contre la République romaine."},
+es:{q:"¿Qué general cartaginés se hizo famoso por cruzar los Alpes para atacar Roma?",o:["Aníbal","Escipión el Africano","Julio César","Augusto"],e:"Aníbal condujo a su ejército a través de los Alpes durante la segunda guerra púnica contra la República romana."},
+de:{q:"Welcher karthagische Feldherr wurde berühmt, weil er die Alpen überquerte, um Rom anzugreifen?",o:["Hannibal","Scipio Africanus","Julius Caesar","Augustus"],e:"Hannibal führte sein Heer während des Zweiten Punischen Krieges über die Alpen gegen die Römische Republik."},
+tr:{q:"Roma'ya saldırmak için Alpleri aşmasıyla tanınan Kartacalı komutan kimdir?",o:["Hannibal","Afrikalı Scipio","Jül Sezar","Augustus"],e:"Hannibal, Roma Cumhuriyeti'ne karşı İkinci Pön Savaşı sırasında ordusunu Alpler üzerinden geçirdi."}
+}
+},
+{
+id:"history-medium-038",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"أي ملك إنجليزي ارتبط اسمه بوثيقة الماغنا كارتا عام 1215؟",o:["هنري الثامن","ريتشارد الأول","إدوارد الثالث","الملك جون"],e:"وافق الملك جون على الماغنا كارتا عام 1215، وهي وثيقة مهمة في تطور الحقوق والقيود على سلطة الملك."},
+en:{q:"Which English king was associated with the Magna Carta in 1215?",o:["Henry VIII","Richard I","Edward III","King John"],e:"King John agreed to the Magna Carta in 1215, an important document in the development of rights and limits on royal power."},
+fr:{q:"Quel roi d'Angleterre est associé à la Magna Carta de 1215 ?",o:["Henri VIII","Richard Ier","Édouard III","Le roi Jean"],e:"Le roi Jean accepta la Magna Carta en 1215, un document important dans l'évolution des droits et des limites du pouvoir royal."},
+es:{q:"¿Qué rey de Inglaterra estuvo asociado con la Carta Magna de 1215?",o:["Enrique VIII","Ricardo I","Eduardo III","El rey Juan"],e:"El rey Juan aceptó la Carta Magna en 1215, un documento importante para el desarrollo de los derechos y los límites del poder real."},
+de:{q:"Welcher englische König war 1215 mit der Magna Carta verbunden?",o:["Heinrich VIII.","Richard I.","Eduard III.","König Johann"],e:"König Johann stimmte 1215 der Magna Carta zu, einem wichtigen Dokument für die Entwicklung von Rechten und Grenzen königlicher Macht."},
+tr:{q:"1215 tarihli Magna Carta ile ilişkilendirilen İngiltere kralı kimdir?",o:["VIII. Henry","I. Richard","III. Edward","Kral John"],e:"Kral John, 1215'te kraliyet gücüne sınırlar getirilmesinde önemli bir belge olan Magna Carta'yı kabul etti."}
+}
+},
+{
+id:"history-medium-039",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم العاصمة التي أسسها العباسيون وجعلوها مركزاً لخلافتهم عام 762م؟",o:["دمشق","بغداد","القاهرة","سامراء"],e:"أسس الخليفة العباسي أبو جعفر المنصور مدينة بغداد عام 762م لتصبح مركزاً مهماً للخلافة العباسية."},
+en:{q:"Which capital city was founded by the Abbasids in 762 CE as the center of their caliphate?",o:["Damascus","Baghdad","Cairo","Samarra"],e:"The Abbasid caliph Abu Ja'far al-Mansur founded Baghdad in 762 CE, and it became a major center of the caliphate."},
+fr:{q:"Quelle capitale fut fondée par les Abbassides en 762 et devint le centre de leur califat ?",o:["Damas","Bagdad","Le Caire","Samarra"],e:"Le calife abbasside Abou Jaafar al-Mansour fonda Bagdad en 762, qui devint un centre majeur du califat."},
+es:{q:"¿Qué capital fue fundada por los abasíes en el año 762 y se convirtió en el centro de su califato?",o:["Damasco","Bagdad","El Cairo","Samarra"],e:"El califa abasí Abu Yafar al-Mansur fundó Bagdad en el año 762, y la ciudad se convirtió en un importante centro del califato."},
+de:{q:"Welche Hauptstadt wurde 762 von den Abbasiden gegründet und zum Zentrum ihres Kalifats gemacht?",o:["Damaskus","Bagdad","Kairo","Samarra"],e:"Der Abbasidenkalif Abu Dscha'far al-Mansur gründete Bagdad im Jahr 762. Die Stadt wurde ein bedeutendes Zentrum des Kalifats."},
+tr:{q:"762 yılında Abbasiler tarafından kurularak halifeliğin merkezi yapılan başkent hangisidir?",o:["Şam","Bağdat","Kahire","Samarra"],e:"Abbasi halifesi Ebu Cafer el-Mansur, 762 yılında Bağdat'ı kurdu ve şehir halifeliğin önemli merkezi oldu."}
+}
+},
+{
+id:"history-medium-040",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"أي حضارة قديمة اشتهرت بمدينة البتراء المنحوتة في الصخور؟",o:["الآشورية","الفينيقية","النبطية","الفرعونية"],e:"ازدهرت البتراء عاصمةً للأنباط، واشتهرت بمبانيها المنحوتة في الصخور الوردية."},
+en:{q:"Which ancient civilization was famous for the rock-cut city of Petra?",o:["Assyrian","Phoenician","Nabataean","Egyptian"],e:"Petra flourished as the capital of the Nabataeans and became famous for its buildings carved into rose-colored rock."},
+fr:{q:"Quelle civilisation ancienne est célèbre pour la ville de Pétra, taillée dans la roche ?",o:["Assyrienne","Phénicienne","Nabatéenne","Égyptienne"],e:"Pétra prospéra comme capitale des Nabatéens et est célèbre pour ses bâtiments sculptés dans la roche rose."},
+es:{q:"¿Qué civilización antigua fue famosa por la ciudad de Petra, excavada en la roca?",o:["Asiria","Fenicia","Nabatea","Egipcia"],e:"Petra floreció como capital de los nabateos y es famosa por sus edificios excavados en la roca rosada."},
+de:{q:"Welche antike Zivilisation ist für die in Fels gehauene Stadt Petra bekannt?",o:["Assyrische","Phönizische","Nabatäische","Ägyptische"],e:"Petra blühte als Hauptstadt der Nabatäer auf und ist für ihre in rosafarbenen Fels gehauenen Bauwerke bekannt."},
+tr:{q:"Kayalara oyulmuş Petra şehriyle tanınan antik uygarlık hangisidir?",o:["Asur","Fenike","Nabatiler","Mısır"],e:"Petra, Nebatilerin başkenti olarak gelişti ve pembe kayalara oyulmuş yapılarıyla tanındı."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-041",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم المعركة التي هُزم فيها نابليون نهائياً عام 1815؟",o:["معركة أوسترليتز","معركة واترلو","معركة ترافالغار","معركة لايبزيغ"],e:"هُزم نابليون في معركة واترلو عام 1815، وانتهى بذلك حكمه للمرة الأخيرة."},
+en:{q:"What was the name of the battle in which Napoleon was finally defeated in 1815?",o:["Battle of Austerlitz","Battle of Waterloo","Battle of Trafalgar","Battle of Leipzig"],e:"Napoleon was defeated at the Battle of Waterloo in 1815, ending his rule for the final time."},
+fr:{q:"Comment s'appelait la bataille au cours de laquelle Napoléon fut définitivement vaincu en 1815 ?",o:["Bataille d'Austerlitz","Bataille de Waterloo","Bataille de Trafalgar","Bataille de Leipzig"],e:"Napoléon fut vaincu à Waterloo en 1815, ce qui mit fin à son règne pour la dernière fois."},
+es:{q:"¿Cómo se llamó la batalla en la que Napoleón fue derrotado definitivamente en 1815?",o:["Batalla de Austerlitz","Batalla de Waterloo","Batalla de Trafalgar","Batalla de Leipzig"],e:"Napoleón fue derrotado en la batalla de Waterloo en 1815, poniendo fin definitivamente a su gobierno."},
+de:{q:"Wie hieß die Schlacht, in der Napoleon 1815 endgültig besiegt wurde?",o:["Schlacht bei Austerlitz","Schlacht bei Waterloo","Schlacht von Trafalgar","Völkerschlacht bei Leipzig"],e:"Napoleon wurde 1815 in der Schlacht bei Waterloo besiegt. Damit endete seine Herrschaft endgültig."},
+tr:{q:"Napolyon'un 1815 yılında kesin olarak yenildiği savaşın adı nedir?",o:["Austerlitz Muharebesi","Waterloo Muharebesi","Trafalgar Muharebesi","Leipzig Muharebesi"],e:"Napolyon 1815'te Waterloo Muharebesi'nde yenildi ve yönetimi kesin olarak sona erdi."}
+}
+},
+{
+id:"history-medium-042",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"أي شعب قديم اشتهر بتطوير الأبجدية التي أثرت في أنظمة الكتابة اللاحقة؟",o:["الفينيقيون","المغول","الإنكا","الفرس الساسانيون"],e:"اشتهر الفينيقيون بأبجديتهم التي أثرت في تطور أبجديات عديدة، ومنها الأبجدية اليونانية."},
+en:{q:"Which ancient people were famous for developing an alphabet that influenced later writing systems?",o:["The Phoenicians","The Mongols","The Incas","The Sasanian Persians"],e:"The Phoenicians were known for their alphabet, which influenced several later alphabets, including the Greek one."},
+fr:{q:"Quel peuple ancien est célèbre pour avoir développé un alphabet qui a influencé les systèmes d'écriture ultérieurs ?",o:["Les Phéniciens","Les Mongols","Les Incas","Les Perses sassanides"],e:"Les Phéniciens sont connus pour leur alphabet, qui a influencé plusieurs alphabets ultérieurs, notamment le grec."},
+es:{q:"¿Qué pueblo antiguo destacó por desarrollar un alfabeto que influyó en sistemas de escritura posteriores?",o:["Los fenicios","Los mongoles","Los incas","Los persas sasánidas"],e:"Los fenicios fueron conocidos por su alfabeto, que influyó en varios alfabetos posteriores, incluido el griego."},
+de:{q:"Welches antike Volk war für die Entwicklung eines Alphabets bekannt, das spätere Schriftsysteme beeinflusste?",o:["Die Phönizier","Die Mongolen","Die Inka","Die Sassaniden-Perser"],e:"Die Phönizier waren für ihr Alphabet bekannt, das mehrere spätere Alphabete, darunter das griechische, beeinflusste."},
+tr:{q:"Sonraki yazı sistemlerini etkileyen bir alfabe geliştirmesiyle tanınan antik halk hangisidir?",o:["Fenikeliler","Moğollar","İnkalar","Sasani Persleri"],e:"Fenikeliler, Yunan alfabesi de dahil olmak üzere sonraki birçok alfabeyi etkileyen alfabeleriyle tanınır."}
+}
+},
+{
+id:"history-medium-043",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"في أي عام سقطت القسطنطينية بيد العثمانيين؟",o:["1299م","1402م","1520م","1453م"],e:"فتح السلطان العثماني محمد الثاني القسطنطينية عام 1453م، وأصبحت لاحقاً عاصمة للدولة العثمانية."},
+en:{q:"In which year did Constantinople fall to the Ottomans?",o:["1299","1402","1520","1453"],e:"Ottoman Sultan Mehmed II captured Constantinople in 1453. It later became the capital of the Ottoman Empire."},
+fr:{q:"En quelle année Constantinople est-elle tombée aux mains des Ottomans ?",o:["1299","1402","1520","1453"],e:"Le sultan ottoman Mehmed II prit Constantinople en 1453. Elle devint ensuite la capitale de l'Empire ottoman."},
+es:{q:"¿En qué año cayó Constantinopla en manos de los otomanos?",o:["1299","1402","1520","1453"],e:"El sultán otomano Mehmed II conquistó Constantinopla en 1453. Más tarde se convirtió en la capital del Imperio otomano."},
+de:{q:"In welchem Jahr fiel Konstantinopel an die Osmanen?",o:["1299","1402","1520","1453"],e:"Der osmanische Sultan Mehmed II. eroberte Konstantinopel 1453. Später wurde die Stadt zur Hauptstadt des Osmanischen Reiches."},
+tr:{q:"İstanbul hangi yılda Osmanlıların eline geçti?",o:["1299","1402","1520","1453"],e:"Osmanlı padişahı II. Mehmed, Konstantinopolis'i 1453 yılında fethetti. Şehir daha sonra Osmanlı İmparatorluğu'nun başkenti oldu."}
+}
+},
+{
+id:"history-medium-044",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"ما اسم المعاهدة التي أنهت الحرب العالمية الأولى رسمياً مع ألمانيا عام 1919؟",o:["معاهدة باريس","معاهدة أوترخت","معاهدة فرساي","معاهدة لوزان"],e:"وُقعت معاهدة فرساي عام 1919 وفرضت شروط السلام على ألمانيا بعد الحرب العالمية الأولى."},
+en:{q:"What was the treaty that formally ended World War I with Germany in 1919?",o:["Treaty of Paris","Treaty of Utrecht","Treaty of Versailles","Treaty of Lausanne"],e:"The Treaty of Versailles was signed in 1919 and imposed peace terms on Germany after World War I."},
+fr:{q:"Quel traité a officiellement mis fin à la Première Guerre mondiale avec l'Allemagne en 1919 ?",o:["Traité de Paris","Traité d'Utrecht","Traité de Versailles","Traité de Lausanne"],e:"Le traité de Versailles fut signé en 1919 et imposa les conditions de paix à l'Allemagne après la Première Guerre mondiale."},
+es:{q:"¿Qué tratado puso fin oficialmente a la Primera Guerra Mundial con Alemania en 1919?",o:["Tratado de París","Tratado de Utrecht","Tratado de Versalles","Tratado de Lausana"],e:"El Tratado de Versalles se firmó en 1919 e impuso las condiciones de paz a Alemania después de la Primera Guerra Mundial."},
+de:{q:"Welcher Vertrag beendete 1919 offiziell den Ersten Weltkrieg mit Deutschland?",o:["Vertrag von Paris","Vertrag von Utrecht","Vertrag von Versailles","Vertrag von Lausanne"],e:"Der Vertrag von Versailles wurde 1919 unterzeichnet und legte Deutschland nach dem Ersten Weltkrieg Friedensbedingungen auf."},
+tr:{q:"1919 yılında Almanya ile Birinci Dünya Savaşı'nı resmen sona erdiren antlaşma hangisidir?",o:["Paris Antlaşması","Utrecht Antlaşması","Versay Antlaşması","Lozan Antlaşması"],e:"Versay Antlaşması 1919 yılında imzalandı ve Birinci Dünya Savaşı sonrasında Almanya'ya barış şartları getirdi."}
+}
+},
+{
+id:"history-medium-045",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"من هو الرحالة المغربي الذي اشتهر برحلاته الواسعة في العالم الإسلامي وخارجه في القرن الرابع عشر؟",o:["ابن خلدون","ابن بطوطة","الإدريسي","المسعودي"],e:"ابن بطوطة رحالة مغربي من القرن الرابع عشر، زار مناطق واسعة في إفريقيا وآسيا وأوروبا."},
+en:{q:"Which Moroccan traveler became famous for his extensive journeys across the Islamic world and beyond in the 14th century?",o:["Ibn Khaldun","Ibn Battuta","Al-Idrisi","Al-Masudi"],e:"Ibn Battuta was a 14th-century Moroccan traveler who visited extensive regions of Africa, Asia, and Europe."},
+fr:{q:"Quel voyageur marocain est devenu célèbre pour ses longs voyages dans le monde islamique et au-delà au XIVe siècle ?",o:["Ibn Khaldoun","Ibn Battûta","Al-Idrissi","Al-Masudi"],e:"Ibn Battûta était un voyageur marocain du XIVe siècle qui visita de vastes régions d'Afrique, d'Asie et d'Europe."},
+es:{q:"¿Qué viajero marroquí se hizo famoso por sus extensos viajes por el mundo islámico y más allá en el siglo XIV?",o:["Ibn Jaldún","Ibn Battuta","Al-Idrisi","Al-Masudi"],e:"Ibn Battuta fue un viajero marroquí del siglo XIV que visitó amplias regiones de África, Asia y Europa."},
+de:{q:"Welcher marokkanische Reisende wurde im 14. Jahrhundert durch seine ausgedehnten Reisen durch die islamische Welt und darüber hinaus berühmt?",o:["Ibn Khaldun","Ibn Battuta","Al-Idrisi","Al-Masudi"],e:"Ibn Battuta war ein marokkanischer Reisender des 14. Jahrhunderts, der weite Gebiete Afrikas, Asiens und Europas besuchte."},
+tr:{q:"14. yüzyılda İslam dünyasında ve ötesinde yaptığı uzun yolculuklarla tanınan Faslı gezgin kimdir?",o:["İbn Haldun","İbn Battuta","İdrisi","Mesudi"],e:"İbn Battuta, 14. yüzyılda Afrika, Asya ve Avrupa'nın geniş bölgelerini gezen Faslı bir gezgindi."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"history-medium-046",c:"تاريخ وحضارات",level:"متوسط",a:2,
+translations:{
+ar:{q:"أي إمبراطورية حكمت مدينة القسطنطينية قبل فتحها على يد العثمانيين؟",o:["الإمبراطورية الفارسية","الإمبراطورية المغولية","الإمبراطورية البيزنطية","الإمبراطورية المصرية"],e:"كانت القسطنطينية عاصمة الإمبراطورية البيزنطية حتى فتحها العثمانيون عام 1453م."},
+en:{q:"Which empire ruled Constantinople before its conquest by the Ottomans?",o:["Persian Empire","Mongol Empire","Byzantine Empire","Egyptian Empire"],e:"Constantinople was the capital of the Byzantine Empire until the Ottoman conquest in 1453."},
+fr:{q:"Quel empire gouvernait Constantinople avant sa conquête par les Ottomans ?",o:["Empire perse","Empire mongol","Empire byzantin","Empire égyptien"],e:"Constantinople était la capitale de l'Empire byzantin jusqu'à sa conquête par les Ottomans en 1453."},
+es:{q:"¿Qué imperio gobernaba Constantinopla antes de su conquista por los otomanos?",o:["Imperio persa","Imperio mongol","Imperio bizantino","Imperio egipcio"],e:"Constantinopla fue la capital del Imperio bizantino hasta la conquista otomana en 1453."},
+de:{q:"Welches Reich beherrschte Konstantinopel vor der Eroberung durch die Osmanen?",o:["Persisches Reich","Mongolisches Reich","Byzantinisches Reich","Ägyptisches Reich"],e:"Konstantinopel war bis zur osmanischen Eroberung im Jahr 1453 die Hauptstadt des Byzantinischen Reiches."},
+tr:{q:"Osmanlılar tarafından fethedilmeden önce Konstantinopolis'i hangi imparatorluk yönetiyordu?",o:["Pers İmparatorluğu","Moğol İmparatorluğu","Bizans İmparatorluğu","Mısır İmparatorluğu"],e:"Konstantinopolis, 1453'te Osmanlılar tarafından fethedilene kadar Bizans İmparatorluğu'nun başkentiydi."}
+}
+},
+{
+id:"history-medium-047",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"من هو مؤسس الدولة الأموية في الأندلس؟",o:["عبد الرحمن الداخل","هارون الرشيد","طارق بن زياد","صلاح الدين الأيوبي"],e:"أسس عبد الرحمن الداخل الإمارة الأموية في الأندلس عام 756م بعد وصوله إليها."},
+en:{q:"Who founded the Umayyad state in Al-Andalus?",o:["Abd al-Rahman I","Harun al-Rashid","Tariq ibn Ziyad","Saladin"],e:"Abd al-Rahman I established the Umayyad Emirate in Al-Andalus in 756 CE after arriving there."},
+fr:{q:"Qui a fondé l'État omeyyade en Al-Andalus ?",o:["Abd al-Rahman Ier","Haroun al-Rachid","Tariq ibn Ziyad","Saladin"],e:"Abd al-Rahman Ier fonda l'émirat omeyyade d'Al-Andalus en 756 après y être arrivé."},
+es:{q:"¿Quién fundó el Estado omeya en Al-Ándalus?",o:["Abderramán I","Harún al-Rashid","Tariq ibn Ziyad","Saladino"],e:"Abderramán I estableció el Emirato omeya de Al-Ándalus en el año 756 después de llegar allí."},
+de:{q:"Wer gründete den umayyadischen Staat in Al-Andalus?",o:["Abd ar-Rahman I.","Harun ar-Raschid","Tariq ibn Ziyad","Saladin"],e:"Abd ar-Rahman I. gründete 756 nach seiner Ankunft das umayyadische Emirat in Al-Andalus."},
+tr:{q:"Endülüs'te Emevi devletini kim kurdu?",o:["I. Abdurrahman","Harun Reşid","Tarık bin Ziyad","Selahaddin Eyyubi"],e:"I. Abdurrahman, Endülüs'e geldikten sonra 756 yılında Emevi Emirliği'ni kurdu."}
+}
+},
+{
+id:"history-medium-048",c:"تاريخ وحضارات",level:"متوسط",a:1,
+translations:{
+ar:{q:"ما اسم الطريق التجاري القديم الذي ربط الصين بمناطق آسيا الوسطى والشرق الأوسط وأوروبا؟",o:["طريق البخور فقط","طريق الحرير","طريق التوابل البحرية فقط","طريق الذهب"],e:"كان طريق الحرير شبكة من الطرق التجارية التي ربطت الصين بمناطق واسعة من آسيا وأوروبا."},
+en:{q:"What was the name of the ancient trade network connecting China with Central Asia, the Middle East, and Europe?",o:["Incense Route only","Silk Road","Maritime Spice Route only","Gold Road"],e:"The Silk Road was a network of trade routes connecting China with large parts of Asia and Europe."},
+fr:{q:"Comment s'appelait l'ancien réseau commercial reliant la Chine à l'Asie centrale, au Moyen-Orient et à l'Europe ?",o:["Route de l'encens uniquement","Route de la soie","Route maritime des épices uniquement","Route de l'or"],e:"La Route de la soie était un réseau de routes commerciales reliant la Chine à de vastes régions d'Asie et d'Europe."},
+es:{q:"¿Cómo se llamaba la antigua red comercial que conectaba China con Asia Central, Oriente Medio y Europa?",o:["Solo la Ruta del Incienso","Ruta de la Seda","Solo la Ruta Marítima de las Especias","Ruta del Oro"],e:"La Ruta de la Seda era una red de rutas comerciales que conectaba China con amplias regiones de Asia y Europa."},
+de:{q:"Wie hieß das alte Handelsnetz, das China mit Zentralasien, dem Nahen Osten und Europa verband?",o:["Nur die Weihrauchstraße","Seidenstraße","Nur die maritime Gewürzroute","Goldstraße"],e:"Die Seidenstraße war ein Netz von Handelswegen, das China mit weiten Teilen Asiens und Europas verband."},
+tr:{q:"Çin'i Orta Asya, Orta Doğu ve Avrupa'ya bağlayan eski ticaret ağına ne ad verilirdi?",o:["Yalnızca Tütsü Yolu","İpek Yolu","Yalnızca Deniz Baharat Yolu","Altın Yolu"],e:"İpek Yolu, Çin'i Asya ve Avrupa'nın geniş bölgelerine bağlayan ticaret yolları ağıydı."}
+}
+},
+{
+id:"history-medium-049",c:"تاريخ وحضارات",level:"متوسط",a:3,
+translations:{
+ar:{q:"أي حضارة قديمة بنت مدينة ماتشو بيتشو في جبال الأنديز؟",o:["الأزتك","المايا","الرومان","الإنكا"],e:"بنى شعب الإنكا مدينة ماتشو بيتشو في جبال الأنديز، وهي من أشهر مواقع حضارتهم."},
+en:{q:"Which ancient civilization built Machu Picchu in the Andes Mountains?",o:["Aztec","Maya","Roman","Inca"],e:"The Inca built Machu Picchu in the Andes Mountains. It is one of the best-known sites of their civilization."},
+fr:{q:"Quelle civilisation ancienne a construit le Machu Picchu dans les montagnes des Andes ?",o:["Aztèque","Maya","Romaine","Inca"],e:"Les Incas ont construit le Machu Picchu dans les Andes. C'est l'un des sites les plus connus de leur civilisation."},
+es:{q:"¿Qué civilización antigua construyó Machu Picchu en las montañas de los Andes?",o:["Azteca","Maya","Romana","Inca"],e:"Los incas construyeron Machu Picchu en los Andes. Es uno de los lugares más conocidos de su civilización."},
+de:{q:"Welche antike Zivilisation errichtete Machu Picchu in den Anden?",o:["Azteken","Maya","Römer","Inka"],e:"Die Inka errichteten Machu Picchu in den Anden. Es gehört zu den bekanntesten Stätten ihrer Zivilisation."},
+tr:{q:"And Dağları'ndaki Machu Picchu şehrini hangi antik uygarlık inşa etti?",o:["Aztekler","Mayalar","Romalılar","İnkalar"],e:"Machu Picchu, İnkalar tarafından And Dağları'nda inşa edildi ve uygarlıklarının en tanınmış yerlerinden biridir."}
+}
+},
+{
+id:"history-medium-050",c:"تاريخ وحضارات",level:"متوسط",a:0,
+translations:{
+ar:{q:"ما اسم المعركة البحرية الشهيرة عام 1571 التي واجه فيها الأسطول العثماني تحالفاً مسيحياً أوروبياً؟",o:["معركة ليبانتو","معركة الطرف الأغر","معركة سلاميس","معركة أكتيوم"],e:"وقعت معركة ليبانتو عام 1571 بين الأسطول العثماني والتحالف المقدس، وكانت من المعارك البحرية المهمة في تاريخ البحر المتوسط."},
+en:{q:"What was the famous naval battle of 1571 in which the Ottoman fleet faced a European Christian alliance?",o:["Battle of Lepanto","Battle of Trafalgar","Battle of Salamis","Battle of Actium"],e:"The Battle of Lepanto took place in 1571 between the Ottoman fleet and the Holy League. It was an important naval battle in Mediterranean history."},
+fr:{q:"Quelle célèbre bataille navale de 1571 opposa la flotte ottomane à une alliance chrétienne européenne ?",o:["Bataille de Lépante","Bataille de Trafalgar","Bataille de Salamine","Bataille d'Actium"],e:"La bataille de Lépante eut lieu en 1571 entre la flotte ottomane et la Sainte Ligue. Ce fut une bataille navale importante en Méditerranée."},
+es:{q:"¿Qué famosa batalla naval de 1571 enfrentó a la flota otomana con una alianza cristiana europea?",o:["Batalla de Lepanto","Batalla de Trafalgar","Batalla de Salamina","Batalla de Accio"],e:"La batalla de Lepanto tuvo lugar en 1571 entre la flota otomana y la Liga Santa. Fue una importante batalla naval en la historia del Mediterráneo."},
+de:{q:"Welche berühmte Seeschlacht von 1571 brachte die osmanische Flotte mit einem europäischen christlichen Bündnis zusammen?",o:["Schlacht von Lepanto","Schlacht von Trafalgar","Schlacht von Salamis","Schlacht bei Actium"],e:"Die Schlacht von Lepanto fand 1571 zwischen der osmanischen Flotte und der Heiligen Liga statt. Sie war eine bedeutende Seeschlacht in der Geschichte des Mittelmeers."},
+tr:{q:"1571 yılında Osmanlı donanması ile Avrupa'daki Hristiyan ittifakını karşı karşıya getiren ünlü deniz savaşı hangisidir?",o:["İnebahtı Deniz Savaşı","Trafalgar Deniz Savaşı","Salamis Deniz Savaşı","Aktium Deniz Savaşı"],e:"İnebahtı Deniz Savaşı 1571 yılında Osmanlı donanması ile Kutsal İttifak arasında gerçekleşti ve Akdeniz tarihinin önemli deniz savaşlarından biri oldu."}
+}
+}
+);
