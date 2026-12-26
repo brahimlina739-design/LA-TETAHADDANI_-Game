@@ -7447,3 +7447,1143 @@ tr:{q:"1916 yılında Arap Doğusu'ndaki İngiliz ve Fransız nüfuz bölgelerin
 }
 }
 );
+window.TahaddiBank.push(
+{
+id:"science-hard-001",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما الجسيم الذي ينقل القوة الكهرومغناطيسية وفق النموذج القياسي؟",o:["الغلوون","الفوتون","بوزون هيغز","النيوترينو"],e:"الفوتون هو الجسيم الحامل للقوة الكهرومغناطيسية، وهو جسيم عديم الكتلة السكونية."},
+en:{q:"Which particle carries the electromagnetic force in the Standard Model?",o:["Gluon","Photon","Higgs boson","Neutrino"],e:"The photon is the carrier of the electromagnetic force and has zero rest mass."},
+fr:{q:"Quelle particule transmet la force électromagnétique dans le modèle standard ?",o:["Gluon","Photon","Boson de Higgs","Neutrino"],e:"Le photon est le médiateur de la force électromagnétique et possède une masse au repos nulle."},
+es:{q:"¿Qué partícula transmite la fuerza electromagnética en el modelo estándar?",o:["Gluón","Fotón","Bosón de Higgs","Neutrino"],e:"El fotón es la partícula mediadora de la fuerza electromagnética y tiene masa en reposo nula."},
+de:{q:"Welches Teilchen vermittelt im Standardmodell die elektromagnetische Kraft?",o:["Gluon","Photon","Higgs-Boson","Neutrino"],e:"Das Photon ist der Träger der elektromagnetischen Kraft und besitzt keine Ruhemasse."},
+tr:{q:"Standart Model'e göre elektromanyetik kuvveti hangi parçacık taşır?",o:["Gluon","Foton","Higgs bozonu","Nötrino"],e:"Foton, elektromanyetik kuvvetin taşıyıcı parçacığıdır ve durgun kütlesi sıfırdır."}
+}
+},
+{
+id:"science-hard-002",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم الحد الفاصل حول الثقب الأسود الذي لا يستطيع الضوء بعد تجاوزه الهروب؟",o:["قرص التراكم","المتفردة","الغلاف الضوئي","أفق الحدث"],e:"أفق الحدث هو الحد الذي لا يمكن لأي إشارة أو مادة، بما فيها الضوء، الهروب منه إلى الخارج."},
+en:{q:"What is the boundary around a black hole beyond which light cannot escape?",o:["Accretion disk","Singularity","Photosphere","Event horizon"],e:"The event horizon is the boundary beyond which no signal or matter, including light, can escape outward."},
+fr:{q:"Comment appelle-t-on la limite autour d'un trou noir au-delà de laquelle la lumière ne peut plus s'échapper ?",o:["Disque d'accrétion","Singularité","Photosphère","Horizon des événements"],e:"L'horizon des événements est la limite au-delà de laquelle aucun signal ni aucune matière, même la lumière, ne peut s'échapper."},
+es:{q:"¿Cómo se llama el límite alrededor de un agujero negro más allá del cual la luz no puede escapar?",o:["Disco de acreción","Singularidad","Fotosfera","Horizonte de sucesos"],e:"El horizonte de sucesos es el límite más allá del cual ninguna señal ni materia, incluida la luz, puede escapar."},
+de:{q:"Wie heißt die Grenze um ein Schwarzes Loch, jenseits derer Licht nicht mehr entkommen kann?",o:["Akkretionsscheibe","Singularität","Photosphäre","Ereignishorizont"],e:"Der Ereignishorizont ist die Grenze, jenseits derer weder Licht noch andere Materie oder Signale entkommen können."},
+tr:{q:"Bir kara deliğin çevresinde, ötesinden ışığın bile kaçamadığı sınıra ne ad verilir?",o:["Yığılma diski","Tekillik","Fotosfer","Olay ufku"],e:"Olay ufku, ışık dahil hiçbir madde veya sinyalin dışarı kaçamadığı sınırdır."}
+}
+},
+{
+id:"science-hard-003",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"أي إنزيم ينسخ المعلومات الوراثية من الحمض النووي DNA إلى الحمض النووي الريبي RNA؟",o:["إنزيم بوليميراز الرنا","إنزيم الليغاز","إنزيم الهيليكاز","إنزيم التيلوميراز"],e:"يستخدم إنزيم بوليميراز الرنا قالب DNA لتكوين جزيء RNA خلال عملية النسخ."},
+en:{q:"Which enzyme copies genetic information from DNA into RNA?",o:["RNA polymerase","Ligase","Helicase","Telomerase"],e:"RNA polymerase uses a DNA template to produce an RNA molecule during transcription."},
+fr:{q:"Quelle enzyme copie l'information génétique de l'ADN vers l'ARN ?",o:["ARN polymérase","Ligase","Hélicase","Télomérase"],e:"L'ARN polymérase utilise un brin d'ADN comme modèle pour produire une molécule d'ARN lors de la transcription."},
+es:{q:"¿Qué enzima copia la información genética del ADN al ARN?",o:["ARN polimerasa","Ligasa","Helicasa","Telomerasa"],e:"La ARN polimerasa utiliza una cadena de ADN como molde para producir una molécula de ARN durante la transcripción."},
+de:{q:"Welches Enzym überträgt genetische Informationen von DNA auf RNA?",o:["RNA-Polymerase","Ligase","Helikase","Telomerase"],e:"Die RNA-Polymerase verwendet einen DNA-Strang als Vorlage, um während der Transkription RNA herzustellen."},
+tr:{q:"Genetik bilgisini DNA'dan RNA'ya aktaran enzim hangisidir?",o:["RNA polimeraz","Ligaz","Helikaz","Telomeraz"],e:"RNA polimeraz, transkripsiyon sırasında DNA zincirini kalıp olarak kullanarak RNA molekülü üretir."}
+}
+},
+{
+id:"science-hard-004",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم المبدأ في ميكانيكا الكم الذي يمنع معرفة موضع الجسيم وزخمه بدقة غير محدودة في الوقت نفسه؟",o:["مبدأ التكافؤ","مبدأ الاستبعاد","مبدأ عدم اليقين لهايزنبرغ","مبدأ التراكب"],e:"ينص مبدأ عدم اليقين لهايزنبرغ على وجود حد أساسي لدقة قياس الموضع والزخم معاً."},
+en:{q:"Which principle in quantum mechanics prevents the exact simultaneous determination of a particle's position and momentum?",o:["Equivalence principle","Exclusion principle","Heisenberg uncertainty principle","Superposition principle"],e:"Heisenberg's uncertainty principle sets a fundamental limit on how precisely position and momentum can be known together."},
+fr:{q:"Quel principe de la mécanique quantique empêche de déterminer simultanément avec une précision illimitée la position et la quantité de mouvement d'une particule ?",o:["Principe d'équivalence","Principe d'exclusion","Principe d'incertitude de Heisenberg","Principe de superposition"],e:"Le principe d'incertitude de Heisenberg impose une limite fondamentale à la précision simultanée de la position et de la quantité de mouvement."},
+es:{q:"¿Qué principio de la mecánica cuántica impide determinar simultáneamente con precisión ilimitada la posición y el momento de una partícula?",o:["Principio de equivalencia","Principio de exclusión","Principio de incertidumbre de Heisenberg","Principio de superposición"],e:"El principio de incertidumbre de Heisenberg establece un límite fundamental a la precisión simultánea de la posición y el momento."},
+de:{q:"Welches Prinzip der Quantenmechanik verhindert die gleichzeitige beliebig genaue Bestimmung von Ort und Impuls eines Teilchens?",o:["Äquivalenzprinzip","Ausschließungsprinzip","Heisenbergsche Unschärferelation","Superpositionsprinzip"],e:"Die Heisenbergsche Unschärferelation setzt eine grundlegende Grenze für die gleichzeitige Genauigkeit von Ort und Impuls."},
+tr:{q:"Kuantum mekaniğinde bir parçacığın konumu ve momentumunun aynı anda sınırsız kesinlikle bilinmesini engelleyen ilke hangisidir?",o:["Eşdeğerlik ilkesi","Dışarlama ilkesi","Heisenberg belirsizlik ilkesi","Süperpozisyon ilkesi"],e:"Heisenberg belirsizlik ilkesi, konum ve momentumun aynı anda ne kadar kesin ölçülebileceğine temel bir sınır koyar."}
+}
+},
+{
+id:"science-hard-005",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم العملية التي تنتج بها الخلايا معظم جزيئات ATP في الميتوكوندريا باستخدام تدرج البروتونات؟",o:["التحلل السكري","الفسفرة التأكسدية","التخمر","دورة كالفن"],e:"تستخدم الفسفرة التأكسدية تدرج البروتونات عبر الغشاء الداخلي للميتوكوندريا لتشغيل إنزيم تصنيع ATP."},
+en:{q:"Which process produces most cellular ATP in mitochondria using a proton gradient?",o:["Glycolysis","Oxidative phosphorylation","Fermentation","Calvin cycle"],e:"Oxidative phosphorylation uses a proton gradient across the inner mitochondrial membrane to drive ATP synthesis."},
+fr:{q:"Quel processus produit la majeure partie de l'ATP cellulaire dans les mitochondries grâce à un gradient de protons ?",o:["Glycolyse","Phosphorylation oxydative","Fermentation","Cycle de Calvin"],e:"La phosphorylation oxydative utilise un gradient de protons à travers la membrane interne mitochondriale pour produire l'ATP."},
+es:{q:"¿Qué proceso produce la mayor parte del ATP celular en las mitocondrias utilizando un gradiente de protones?",o:["Glucólisis","Fosforilación oxidativa","Fermentación","Ciclo de Calvin"],e:"La fosforilación oxidativa utiliza un gradiente de protones a través de la membrana interna mitocondrial para impulsar la síntesis de ATP."},
+de:{q:"Welcher Prozess erzeugt mithilfe eines Protonengradienten den größten Teil des zellulären ATP in den Mitochondrien?",o:["Glykolyse","Oxidative Phosphorylierung","Gärung","Calvin-Zyklus"],e:"Die oxidative Phosphorylierung nutzt einen Protonengradienten an der inneren Mitochondrienmembran zur ATP-Synthese."},
+tr:{q:"Mitokondrilerde proton gradyanını kullanarak hücresel ATP'nin çoğunu üreten süreç hangisidir?",o:["Glikoliz","Oksidatif fosforilasyon","Fermantasyon","Calvin döngüsü"],e:"Oksidatif fosforilasyon, ATP sentezini sağlamak için mitokondrinin iç zarındaki proton gradyanını kullanır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-006",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم الظاهرة التي يتغير فيها تردد الضوء بسبب حركة مصدره أو الراصد؟",o:["ظاهرة كومبتون","الحيود","تأثير دوبلر","الاستقطاب"],e:"يؤدي تأثير دوبلر إلى تغير التردد المرصود للموجة بسبب الحركة النسبية بين المصدر والراصد."},
+en:{q:"What is the phenomenon in which light frequency changes due to the motion of its source or observer?",o:["Compton effect","Diffraction","Doppler effect","Polarization"],e:"The Doppler effect changes the observed frequency of a wave because of relative motion between the source and observer."},
+fr:{q:"Quel phénomène provoque un changement de fréquence de la lumière en raison du mouvement de sa source ou de l'observateur ?",o:["Effet Compton","Diffraction","Effet Doppler","Polarisation"],e:"L'effet Doppler modifie la fréquence observée d'une onde en raison du mouvement relatif entre la source et l'observateur."},
+es:{q:"¿Qué fenómeno hace que cambie la frecuencia de la luz debido al movimiento de su fuente o del observador?",o:["Efecto Compton","Difracción","Efecto Doppler","Polarización"],e:"El efecto Doppler cambia la frecuencia observada de una onda debido al movimiento relativo entre la fuente y el observador."},
+de:{q:"Welches Phänomen verändert die Lichtfrequenz aufgrund der Bewegung ihrer Quelle oder des Beobachters?",o:["Compton-Effekt","Beugung","Doppler-Effekt","Polarisation"],e:"Der Doppler-Effekt verändert die beobachtete Frequenz einer Welle durch die Relativbewegung zwischen Quelle und Beobachter."},
+tr:{q:"Işık kaynağının veya gözlemcinin hareketi nedeniyle ışığın frekansının değişmesine ne ad verilir?",o:["Compton etkisi","Kırınım","Doppler etkisi","Polarizasyon"],e:"Doppler etkisi, kaynak ile gözlemci arasındaki göreli hareket nedeniyle dalganın gözlemlenen frekansını değiştirir."}
+}
+},
+{
+id:"science-hard-007",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"أي نوع من الإشعاع الكهرومغناطيسي يمتلك أعلى تردد؟",o:["أشعة غاما","الأشعة السينية","الأشعة فوق البنفسجية","الأشعة تحت الحمراء"],e:"تمتلك أشعة غاما أعلى تردد وأقصر طول موجي ضمن الطيف الكهرومغناطيسي."},
+en:{q:"Which type of electromagnetic radiation has the highest frequency?",o:["Gamma rays","X-rays","Ultraviolet","Infrared"],e:"Gamma rays have the highest frequency and shortest wavelength in the electromagnetic spectrum."},
+fr:{q:"Quel type de rayonnement électromagnétique possède la fréquence la plus élevée ?",o:["Rayons gamma","Rayons X","Ultraviolet","Infrarouge"],e:"Les rayons gamma possèdent la fréquence la plus élevée et la longueur d'onde la plus courte du spectre électromagnétique."},
+es:{q:"¿Qué tipo de radiación electromagnética tiene la frecuencia más alta?",o:["Rayos gamma","Rayos X","Ultravioleta","Infrarrojo"],e:"Los rayos gamma tienen la frecuencia más alta y la longitud de onda más corta del espectro electromagnético."},
+de:{q:"Welche Art elektromagnetischer Strahlung besitzt die höchste Frequenz?",o:["Gammastrahlen","Röntgenstrahlen","Ultraviolett","Infrarot"],e:"Gammastrahlen besitzen im elektromagnetischen Spektrum die höchste Frequenz und die kürzeste Wellenlänge."},
+tr:{q:"Hangi elektromanyetik ışınım türü en yüksek frekansa sahiptir?",o:["Gama ışınları","X ışınları","Morötesi ışınlar","Kızılötesi ışınlar"],e:"Gama ışınları elektromanyetik tayfta en yüksek frekansa ve en kısa dalga boyuna sahiptir."}
+}
+},
+{
+id:"science-hard-008",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم النظرية التي تصف حركة الصفائح الصخرية المكوّنة للغلاف الصخري للأرض؟",o:["نظرية الانفجار العظيم","نظرية السديم","نظرية التطور","نظرية تكتونية الصفائح"],e:"تفسر نظرية تكتونية الصفائح حركة الصفائح الليثوسفيرية وعلاقتها بالزلازل والبراكين وتكوّن الجبال."},
+en:{q:"Which theory describes the movement of the rocky plates that make up Earth's lithosphere?",o:["Big Bang theory","Nebular theory","Evolutionary theory","Plate tectonics theory"],e:"Plate tectonics explains the movement of lithospheric plates and their relationship to earthquakes, volcanoes, and mountain formation."},
+fr:{q:"Quelle théorie décrit le mouvement des plaques rocheuses qui composent la lithosphère terrestre ?",o:["Théorie du Big Bang","Théorie nébulaire","Théorie de l'évolution","Théorie de la tectonique des plaques"],e:"La tectonique des plaques explique le mouvement des plaques lithosphériques et leurs liens avec les séismes, les volcans et la formation des montagnes."},
+es:{q:"¿Qué teoría describe el movimiento de las placas rocosas que forman la litosfera terrestre?",o:["Teoría del Big Bang","Teoría nebular","Teoría de la evolución","Teoría de la tectónica de placas"],e:"La tectónica de placas explica el movimiento de las placas litosféricas y su relación con terremotos, volcanes y formación de montañas."},
+de:{q:"Welche Theorie beschreibt die Bewegung der Gesteinsplatten, aus denen die Lithosphäre der Erde besteht?",o:["Urknalltheorie","Nebularhypothese","Evolutionstheorie","Theorie der Plattentektonik"],e:"Die Plattentektonik erklärt die Bewegung lithosphärischer Platten und ihren Zusammenhang mit Erdbeben, Vulkanen und Gebirgsbildung."},
+tr:{q:"Dünya'nın taş küresini oluşturan kaya plakalarının hareketini hangi teori açıklar?",o:["Büyük Patlama teorisi","Bulutsu hipotezi","Evrim teorisi","Levha tektoniği teorisi"],e:"Levha tektoniği, litosfer plakalarının hareketini ve bunların depremler, volkanlar ve dağ oluşumuyla ilişkisini açıklar."}
+}
+},
+{
+id:"science-hard-009",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم الوحدة الأساسية لقياس النشاط الإشعاعي في النظام الدولي للوحدات؟",o:["الغراي","البيكريل","السيفرت","الكولوم"],e:"البيكريل هو وحدة النشاط الإشعاعي في النظام الدولي، ويساوي تفككاً نووياً واحداً في الثانية."},
+en:{q:"What is the SI unit used to measure radioactive activity?",o:["Gray","Becquerel","Sievert","Coulomb"],e:"The becquerel is the SI unit of radioactive activity and equals one nuclear decay per second."},
+fr:{q:"Quelle est l'unité du Système international utilisée pour mesurer l'activité radioactive ?",o:["Gray","Becquerel","Sievert","Coulomb"],e:"Le becquerel est l'unité SI de l'activité radioactive et correspond à une désintégration nucléaire par seconde."},
+es:{q:"¿Cuál es la unidad del Sistema Internacional para medir la actividad radiactiva?",o:["Gray","Becquerel","Sievert","Culombio"],e:"El becquerel es la unidad SI de actividad radiactiva y equivale a una desintegración nuclear por segundo."},
+de:{q:"Wie lautet die SI-Einheit zur Messung radioaktiver Aktivität?",o:["Gray","Becquerel","Sievert","Coulomb"],e:"Das Becquerel ist die SI-Einheit der radioaktiven Aktivität und entspricht einem Kernzerfall pro Sekunde."},
+tr:{q:"Radyoaktif etkinliği ölçmek için kullanılan Uluslararası Birim Sistemi birimi hangisidir?",o:["Gray","Becquerel","Sievert","Coulomb"],e:"Becquerel, radyoaktif etkinliğin SI birimidir ve saniyede bir nükleer bozunmaya eşittir."}
+}
+},
+{
+id:"science-hard-010",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"أي عضية خلوية تحتوي على إنزيمات هضمية وتساهم في تفكيك المواد داخل الخلية؟",o:["الريبوسوم","جهاز غولجي","الجسيم الحال","الشبكة الإندوبلازمية"],e:"تحتوي الجسيمات الحالة على إنزيمات محللة تساعد في هضم الجزيئات الكبيرة والمواد التالفة داخل الخلية."},
+en:{q:"Which cell organelle contains digestive enzymes and helps break down materials inside the cell?",o:["Ribosome","Golgi apparatus","Lysosome","Endoplasmic reticulum"],e:"Lysosomes contain digestive enzymes that break down large molecules and damaged materials inside the cell."},
+fr:{q:"Quel organite cellulaire contient des enzymes digestives et dégrade des substances à l'intérieur de la cellule ?",o:["Ribosome","Appareil de Golgi","Lysosome","Réticulum endoplasmique"],e:"Les lysosomes contiennent des enzymes digestives qui décomposent les grosses molécules et les matériaux endommagés dans la cellule."},
+es:{q:"¿Qué orgánulo celular contiene enzimas digestivas y ayuda a descomponer sustancias dentro de la célula?",o:["Ribosoma","Aparato de Golgi","Lisosoma","Retículo endoplasmático"],e:"Los lisosomas contienen enzimas digestivas que descomponen moléculas grandes y materiales dañados dentro de la célula."},
+de:{q:"Welches Zellorganell enthält Verdauungsenzyme und baut Stoffe innerhalb der Zelle ab?",o:["Ribosom","Golgi-Apparat","Lysosom","Endoplasmatisches Retikulum"],e:"Lysosomen enthalten Verdauungsenzyme, die große Moleküle und beschädigte Bestandteile in der Zelle abbauen."},
+tr:{q:"Hücre içinde sindirim enzimleri bulunduran ve maddelerin parçalanmasına yardımcı olan organel hangisidir?",o:["Ribozom","Golgi aygıtı","Lizozom","Endoplazmik retikulum"],e:"Lizozomlar, hücre içindeki büyük molekülleri ve hasarlı yapıları parçalayan sindirim enzimleri içerir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-011",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم الحد الأدنى من الطاقة اللازمة لبدء تفاعل كيميائي؟",o:["الطاقة الحركية","الطاقة الكامنة","طاقة التأين","طاقة التنشيط"],e:"طاقة التنشيط هي الحد الأدنى من الطاقة التي يجب أن تمتلكها الجسيمات لبدء التفاعل الكيميائي."},
+en:{q:"What is the minimum energy required to initiate a chemical reaction called?",o:["Kinetic energy","Potential energy","Ionization energy","Activation energy"],e:"Activation energy is the minimum energy particles must possess for a chemical reaction to begin."},
+fr:{q:"Comment appelle-t-on l'énergie minimale nécessaire pour déclencher une réaction chimique ?",o:["Énergie cinétique","Énergie potentielle","Énergie d'ionisation","Énergie d'activation"],e:"L'énergie d'activation est l'énergie minimale que les particules doivent posséder pour qu'une réaction chimique commence."},
+es:{q:"¿Cómo se llama la energía mínima necesaria para iniciar una reacción química?",o:["Energía cinética","Energía potencial","Energía de ionización","Energía de activación"],e:"La energía de activación es la energía mínima que deben poseer las partículas para que comience una reacción química."},
+de:{q:"Wie nennt man die Mindestenergie, die zum Starten einer chemischen Reaktion erforderlich ist?",o:["Kinetische Energie","Potenzielle Energie","Ionisierungsenergie","Aktivierungsenergie"],e:"Die Aktivierungsenergie ist die Mindestenergie, die Teilchen besitzen müssen, damit eine chemische Reaktion beginnt."},
+tr:{q:"Bir kimyasal tepkimeyi başlatmak için gereken en düşük enerjiye ne ad verilir?",o:["Kinetik enerji","Potansiyel enerji","İyonlaşma enerjisi","Aktivasyon enerjisi"],e:"Aktivasyon enerjisi, kimyasal tepkimenin başlaması için parçacıkların sahip olması gereken en düşük enerjidir."}
+}
+},
+{
+id:"science-hard-012",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم الظاهرة التي تنقسم فيها نواة ذرية ثقيلة إلى نواتين أو أكثر مع إطلاق طاقة؟",o:["الانشطار النووي","الاندماج النووي","التحلل الإشعاعي ألفا","التأين"],e:"يحدث الانشطار النووي عندما تنقسم نواة ثقيلة إلى نوى أصغر، ويصاحب ذلك إطلاق طاقة ونيوترونات."},
+en:{q:"What is the process called in which a heavy atomic nucleus splits into two or more nuclei and releases energy?",o:["Nuclear fission","Nuclear fusion","Alpha decay","Ionization"],e:"Nuclear fission occurs when a heavy nucleus splits into smaller nuclei, releasing energy and neutrons."},
+fr:{q:"Comment appelle-t-on le phénomène où un noyau atomique lourd se divise en deux noyaux ou plus en libérant de l'énergie ?",o:["Fission nucléaire","Fusion nucléaire","Désintégration alpha","Ionisation"],e:"La fission nucléaire se produit lorsqu'un noyau lourd se divise en noyaux plus petits en libérant de l'énergie et des neutrons."},
+es:{q:"¿Cómo se llama el proceso en el que un núcleo atómico pesado se divide en dos o más núcleos y libera energía?",o:["Fisión nuclear","Fusión nuclear","Desintegración alfa","Ionización"],e:"La fisión nuclear ocurre cuando un núcleo pesado se divide en núcleos más pequeños y libera energía y neutrones."},
+de:{q:"Wie heißt der Vorgang, bei dem sich ein schwerer Atomkern in zwei oder mehr Kerne teilt und Energie freisetzt?",o:["Kernspaltung","Kernfusion","Alpha-Zerfall","Ionisierung"],e:"Bei der Kernspaltung zerfällt ein schwerer Kern in kleinere Kerne und setzt dabei Energie und Neutronen frei."},
+tr:{q:"Ağır bir atom çekirdeğinin iki veya daha fazla çekirdeğe ayrılarak enerji açığa çıkarmasına ne ad verilir?",o:["Nükleer fisyon","Nükleer füzyon","Alfa bozunması","İyonlaşma"],e:"Nükleer fisyon, ağır bir çekirdeğin daha küçük çekirdeklere ayrılması ve enerji ile nötron açığa çıkarmasıdır."}
+}
+},
+{
+id:"science-hard-013",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"أي نوع من الروابط الكيميائية ينتج عن مشاركة ذرتين بزوج أو أكثر من الإلكترونات؟",o:["رابطة أيونية","رابطة تساهمية","رابطة فلزية","رابطة هيدروجينية"],e:"تتكون الرابطة التساهمية عندما تتشارك الذرات أزواجاً من الإلكترونات للوصول إلى حالة أكثر استقراراً."},
+en:{q:"Which type of chemical bond forms when two atoms share one or more pairs of electrons?",o:["Ionic bond","Covalent bond","Metallic bond","Hydrogen bond"],e:"A covalent bond forms when atoms share pairs of electrons to reach a more stable state."},
+fr:{q:"Quel type de liaison chimique se forme lorsque deux atomes partagent une ou plusieurs paires d'électrons ?",o:["Liaison ionique","Liaison covalente","Liaison métallique","Liaison hydrogène"],e:"Une liaison covalente se forme lorsque des atomes partagent des paires d'électrons pour atteindre un état plus stable."},
+es:{q:"¿Qué tipo de enlace químico se forma cuando dos átomos comparten uno o más pares de electrones?",o:["Enlace iónico","Enlace covalente","Enlace metálico","Enlace de hidrógeno"],e:"Un enlace covalente se forma cuando los átomos comparten pares de electrones para alcanzar un estado más estable."},
+de:{q:"Welche chemische Bindung entsteht, wenn zwei Atome ein oder mehrere Elektronenpaare teilen?",o:["Ionenbindung","Kovalente Bindung","Metallbindung","Wasserstoffbrückenbindung"],e:"Eine kovalente Bindung entsteht, wenn Atome Elektronenpaare teilen, um einen stabileren Zustand zu erreichen."},
+tr:{q:"İki atomun bir veya daha fazla elektron çiftini paylaşmasıyla hangi kimyasal bağ oluşur?",o:["İyonik bağ","Kovalent bağ","Metalik bağ","Hidrojen bağı"],e:"Kovalent bağ, atomların daha kararlı bir duruma ulaşmak için elektron çiftlerini paylaşmasıyla oluşur."}
+}
+},
+{
+id:"science-hard-014",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم الطبقة من الغلاف الجوي التي توجد فيها طبقة الأوزون بشكل رئيسي؟",o:["التروبوسفير","الميزوسفير","الستراتوسفير","الثرموسفير"],e:"تتركز طبقة الأوزون في الستراتوسفير، حيث تمتص جزءاً كبيراً من الأشعة فوق البنفسجية الضارة."},
+en:{q:"In which atmospheric layer is the ozone layer mainly located?",o:["Troposphere","Mesosphere","Stratosphere","Thermosphere"],e:"The ozone layer is concentrated in the stratosphere, where it absorbs much of the harmful ultraviolet radiation."},
+fr:{q:"Dans quelle couche de l'atmosphère se trouve principalement la couche d'ozone ?",o:["Troposphère","Mésosphère","Stratosphère","Thermosphère"],e:"La couche d'ozone est principalement concentrée dans la stratosphère, où elle absorbe une grande partie des rayons ultraviolets nocifs."},
+es:{q:"¿En qué capa de la atmósfera se encuentra principalmente la capa de ozono?",o:["Troposfera","Mesosfera","Estratosfera","Termosfera"],e:"La capa de ozono se concentra en la estratosfera, donde absorbe gran parte de la radiación ultravioleta dañina."},
+de:{q:"In welcher Schicht der Atmosphäre befindet sich hauptsächlich die Ozonschicht?",o:["Troposphäre","Mesosphäre","Stratosphäre","Thermosphäre"],e:"Die Ozonschicht befindet sich hauptsächlich in der Stratosphäre und absorbiert dort einen großen Teil der schädlichen UV-Strahlung."},
+tr:{q:"Ozon tabakası atmosferin hangi katmanında büyük ölçüde bulunur?",o:["Troposfer","Mezosfer","Stratosfer","Termosfer"],e:"Ozon tabakası büyük ölçüde stratosferde bulunur ve zararlı ultraviyole ışınlarının önemli bir bölümünü emer."}
+}
+},
+{
+id:"science-hard-015",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم النظرية التي تفسر نشأة الكون من حالة شديدة الكثافة والحرارة قبل نحو 13.8 مليار سنة؟",o:["نظرية الانفجار العظيم","نظرية الحالة المستقرة","نظرية السدم","نظرية الأكوان المتوازية"],e:"تصف نظرية الانفجار العظيم تطور الكون من حالة مبكرة شديدة الحرارة والكثافة قبل نحو 13.8 مليار سنة."},
+en:{q:"Which theory explains the universe's origin from an extremely hot and dense state about 13.8 billion years ago?",o:["Big Bang theory","Steady-state theory","Nebular theory","Multiverse theory"],e:"The Big Bang theory describes the universe's evolution from an early extremely hot and dense state about 13.8 billion years ago."},
+fr:{q:"Quelle théorie explique l'origine de l'univers à partir d'un état extrêmement dense et chaud il y a environ 13,8 milliards d'années ?",o:["Théorie du Big Bang","Théorie de l'état stationnaire","Théorie nébulaire","Théorie du multivers"],e:"La théorie du Big Bang décrit l'évolution de l'univers à partir d'un état initial extrêmement chaud et dense il y a environ 13,8 milliards d'années."},
+es:{q:"¿Qué teoría explica el origen del universo a partir de un estado extremadamente denso y caliente hace unos 13.800 millones de años?",o:["Teoría del Big Bang","Teoría del estado estacionario","Teoría nebular","Teoría del multiverso"],e:"La teoría del Big Bang describe la evolución del universo desde un estado inicial extremadamente caliente y denso hace unos 13.800 millones de años."},
+de:{q:"Welche Theorie erklärt den Ursprung des Universums aus einem extrem dichten und heißen Zustand vor etwa 13,8 Milliarden Jahren?",o:["Urknalltheorie","Steady-State-Theorie","Nebularhypothese","Multiversum-Theorie"],e:"Die Urknalltheorie beschreibt die Entwicklung des Universums aus einem frühen extrem heißen und dichten Zustand vor etwa 13,8 Milliarden Jahren."},
+tr:{q:"Evrenin yaklaşık 13,8 milyar yıl önce aşırı yoğun ve sıcak bir durumdan ortaya çıkışını hangi teori açıklar?",o:["Büyük Patlama teorisi","Durağan durum teorisi","Bulutsu hipotezi","Çoklu evren teorisi"],e:"Büyük Patlama teorisi, evrenin yaklaşık 13,8 milyar yıl önceki aşırı sıcak ve yoğun ilk durumundan gelişimini açıklar."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-016",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم الإنزيم الذي يفصل شريطي الحمض النووي DNA أثناء عملية تضاعفه؟",o:["إنزيم الليغاز","إنزيم البوليميراز","إنزيم الهيليكاز","إنزيم الأميلاز"],e:"يفك إنزيم الهيليكاز الروابط الهيدروجينية بين القواعد، فيفصل شريطي DNA أثناء التضاعف."},
+en:{q:"Which enzyme separates the two DNA strands during DNA replication?",o:["Ligase","Polymerase","Helicase","Amylase"],e:"Helicase breaks the hydrogen bonds between bases, separating the two DNA strands during replication."},
+fr:{q:"Quelle enzyme sépare les deux brins d'ADN pendant la réplication ?",o:["Ligase","Polymérase","Hélicase","Amylase"],e:"L'hélicase rompt les liaisons hydrogène entre les bases et sépare les deux brins d'ADN pendant la réplication."},
+es:{q:"¿Qué enzima separa las dos cadenas de ADN durante su replicación?",o:["Ligasa","Polimerasa","Helicasa","Amilasa"],e:"La helicasa rompe los enlaces de hidrógeno entre las bases y separa las dos cadenas de ADN durante la replicación."},
+de:{q:"Welches Enzym trennt während der DNA-Replikation die beiden DNA-Stränge?",o:["Ligase","Polymerase","Helikase","Amylase"],e:"Die Helikase löst die Wasserstoffbrücken zwischen den Basen und trennt dadurch die beiden DNA-Stränge."},
+tr:{q:"DNA eşlenmesi sırasında iki DNA zincirini birbirinden ayıran enzim hangisidir?",o:["Ligaz","Polimeraz","Helikaz","Amilaz"],e:"Helikaz, bazlar arasındaki hidrojen bağlarını kırarak DNA'nın iki zincirini birbirinden ayırır."}
+}
+},
+{
+id:"science-hard-017",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما نوع النجم شديد الكثافة الذي يتكوّن غالباً بعد انهيار نجم ضخم، ويتكوّن أساساً من النيوترونات؟",o:["القزم الأبيض","النجم النيوتروني","العملاق الأحمر","القزم البني"],e:"النجم النيوتروني بقايا شديدة الكثافة لنجم ضخم انهار بعد انفجار مستعر أعظم، ويتكوّن معظمه من النيوترونات."},
+en:{q:"What extremely dense stellar object, made mostly of neutrons, can form after the collapse of a massive star?",o:["White dwarf","Neutron star","Red giant","Brown dwarf"],e:"A neutron star is an extremely dense remnant of a massive star that collapsed after a supernova explosion."},
+fr:{q:"Quel objet stellaire extrêmement dense, principalement composé de neutrons, peut se former après l'effondrement d'une étoile massive ?",o:["Naine blanche","Étoile à neutrons","Géante rouge","Naine brune"],e:"Une étoile à neutrons est le résidu extrêmement dense d'une étoile massive qui s'est effondrée après une supernova."},
+es:{q:"¿Qué objeto estelar extremadamente denso, compuesto principalmente de neutrones, puede formarse tras el colapso de una estrella masiva?",o:["Enana blanca","Estrella de neutrones","Gigante roja","Enana marrón"],e:"Una estrella de neutrones es el remanente extremadamente denso de una estrella masiva que colapsó después de una supernova."},
+de:{q:"Welches extrem dichte Himmelsobjekt, das hauptsächlich aus Neutronen besteht, kann nach dem Kollaps eines massereichen Sterns entstehen?",o:["Weißer Zwerg","Neutronenstern","Roter Riese","Brauner Zwerg"],e:"Ein Neutronenstern ist der extrem dichte Überrest eines massereichen Sterns, der nach einer Supernova kollabiert ist."},
+tr:{q:"Büyük kütleli bir yıldızın çökmesinden sonra oluşabilen ve çoğunlukla nötronlardan meydana gelen çok yoğun gök cismi hangisidir?",o:["Beyaz cüce","Nötron yıldızı","Kırmızı dev","Kahverengi cüce"],e:"Nötron yıldızı, süpernova patlamasının ardından çöken büyük kütleli bir yıldızın son derece yoğun kalıntısıdır."}
+}
+},
+{
+id:"science-hard-018",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"وفقاً للقانون الثاني للديناميكا الحرارية، ما الذي يزداد في نظام معزول عند حدوث عملية تلقائية؟",o:["الكتلة","الشحنة الكهربائية","درجة الحرارة دائماً","الإنتروبيا"],e:"ينص القانون الثاني للديناميكا الحرارية على أن الإنتروبيا الكلية للنظام المعزول لا تنقص، وتزداد في العمليات التلقائية غير العكوسة."},
+en:{q:"According to the second law of thermodynamics, what increases in an isolated system during a spontaneous process?",o:["Mass","Electric charge","Temperature always","Entropy"],e:"The second law states that the total entropy of an isolated system never decreases and increases in spontaneous irreversible processes."},
+fr:{q:"Selon le deuxième principe de la thermodynamique, quelle grandeur augmente dans un système isolé lors d'un processus spontané ?",o:["Masse","Charge électrique","Température toujours","Entropie"],e:"Le deuxième principe indique que l'entropie totale d'un système isolé ne diminue jamais et augmente lors des processus spontanés irréversibles."},
+es:{q:"Según la segunda ley de la termodinámica, ¿qué magnitud aumenta en un sistema aislado durante un proceso espontáneo?",o:["Masa","Carga eléctrica","Temperatura siempre","Entropía"],e:"La segunda ley establece que la entropía total de un sistema aislado nunca disminuye y aumenta en los procesos espontáneos irreversibles."},
+de:{q:"Welche Größe nimmt nach dem zweiten Hauptsatz der Thermodynamik bei einem spontanen Prozess in einem isolierten System zu?",o:["Masse","Elektrische Ladung","Immer die Temperatur","Entropie"],e:"Der zweite Hauptsatz besagt, dass die Gesamtentropie eines isolierten Systems niemals abnimmt und bei spontanen irreversiblen Prozessen zunimmt."},
+tr:{q:"Termodinamiğin ikinci yasasına göre, kendiliğinden gerçekleşen bir süreçte yalıtılmış bir sistemde hangi büyüklük artar?",o:["Kütle","Elektrik yükü","Her zaman sıcaklık","Entropi"],e:"İkinci yasa, yalıtılmış bir sistemin toplam entropisinin azalmadığını ve kendiliğinden gerçekleşen tersinmez süreçlerde arttığını belirtir."}
+}
+},
+{
+id:"science-hard-019",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"أي إنزيم يُستخدم غالباً في تفاعل البوليميراز المتسلسل PCR لتحمل درجات الحرارة المرتفعة؟",o:["إنزيم Taq polymerase","إنزيم الليغاز","إنزيم الهيليكاز","إنزيم التربسين"],e:"يُستخلص إنزيم Taq polymerase من بكتيريا محبة للحرارة، ولذلك يستطيع تحمّل درجات الحرارة المرتفعة المستخدمة في دورات PCR."},
+en:{q:"Which enzyme is commonly used in PCR because it can withstand high temperatures?",o:["Taq polymerase","Ligase","Helicase","Trypsin"],e:"Taq polymerase comes from a heat-loving bacterium and can withstand the high temperatures used in PCR cycles."},
+fr:{q:"Quelle enzyme est couramment utilisée en PCR parce qu'elle résiste aux températures élevées ?",o:["Taq polymérase","Ligase","Hélicase","Trypsine"],e:"La Taq polymérase provient d'une bactérie thermophile et résiste aux températures élevées des cycles de PCR."},
+es:{q:"¿Qué enzima se utiliza habitualmente en la PCR porque puede soportar temperaturas elevadas?",o:["Taq polimerasa","Ligasa","Helicasa","Tripsina"],e:"La Taq polimerasa procede de una bacteria termófila y soporta las altas temperaturas de los ciclos de PCR."},
+de:{q:"Welches Enzym wird häufig bei der PCR eingesetzt, weil es hohe Temperaturen aushält?",o:["Taq-Polymerase","Ligase","Helikase","Trypsin"],e:"Die Taq-Polymerase stammt aus einem wärmeliebenden Bakterium und hält den hohen Temperaturen der PCR-Zyklen stand."},
+tr:{q:"Yüksek sıcaklıklara dayanabildiği için PCR işleminde yaygın olarak kullanılan enzim hangisidir?",o:["Taq polimeraz","Ligaz","Helikaz","Tripsin"],e:"Taq polimeraz, sıcak seven bir bakteriden elde edilir ve PCR döngülerindeki yüksek sıcaklıklara dayanabilir."}
+}
+},
+{
+id:"science-hard-020",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما الظاهرة التي تحدث عندما تنخفض مقاومة مادة معينة إلى الصفر عند تبريدها تحت درجة حرارة حرجة؟",o:["المغناطيسية الحديدية","التأثير الكهروضوئي","الموصلية الفائقة","الحث الكهرومغناطيسي"],e:"الموصلية الفائقة هي حالة تنعدم فيها المقاومة الكهربائية للمادة عند تبريدها إلى ما دون درجة حرجة محددة."},
+en:{q:"What phenomenon occurs when a material's electrical resistance drops to zero below a critical temperature?",o:["Ferromagnetism","Photoelectric effect","Superconductivity","Electromagnetic induction"],e:"Superconductivity is a state in which a material has zero electrical resistance below a specific critical temperature."},
+fr:{q:"Quel phénomène se produit lorsque la résistance électrique d'un matériau devient nulle en dessous d'une température critique ?",o:["Ferromagnétisme","Effet photoélectrique","Supraconductivité","Induction électromagnétique"],e:"La supraconductivité est un état dans lequel un matériau présente une résistance électrique nulle en dessous d'une température critique précise."},
+es:{q:"¿Qué fenómeno ocurre cuando la resistencia eléctrica de un material cae a cero por debajo de una temperatura crítica?",o:["Ferromagnetismo","Efecto fotoeléctrico","Superconductividad","Inducción electromagnética"],e:"La superconductividad es un estado en el que un material presenta resistencia eléctrica nula por debajo de una temperatura crítica determinada."},
+de:{q:"Welches Phänomen tritt auf, wenn der elektrische Widerstand eines Materials unterhalb einer kritischen Temperatur auf null sinkt?",o:["Ferromagnetismus","Photoelektrischer Effekt","Supraleitung","Elektromagnetische Induktion"],e:"Supraleitung ist ein Zustand, in dem ein Material unterhalb einer bestimmten kritischen Temperatur keinen elektrischen Widerstand aufweist."},
+tr:{q:"Bir maddenin elektrik direncinin kritik bir sıcaklığın altında sıfıra düşmesiyle ortaya çıkan olay nedir?",o:["Ferromanyetizma","Fotoelektrik etki","Süperiletkenlik","Elektromanyetik indüksiyon"],e:"Süperiletkenlik, bir maddenin belirli bir kritik sıcaklığın altında elektrik direncinin sıfır olduğu durumdur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-021",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم الظاهرة التي تنحني فيها موجات الضوء عند مرورها بالقرب من جسم ذي كتلة كبيرة؟",o:["الاستقطاب","عدسة الجاذبية","الحيود","الانعكاس"],e:"تحدث عدسة الجاذبية عندما تنحني مسارات الضوء بفعل الجاذبية الناتجة عن جسم ضخم، وفقاً للنسبية العامة."},
+en:{q:"What is the phenomenon called in which light bends as it passes near a massive object?",o:["Polarization","Gravitational lensing","Diffraction","Reflection"],e:"Gravitational lensing occurs when light paths bend due to the gravity of a massive object, as predicted by general relativity."},
+fr:{q:"Comment appelle-t-on le phénomène où la lumière est déviée lorsqu'elle passe près d'un objet massif ?",o:["Polarisation","Lentille gravitationnelle","Diffraction","Réflexion"],e:"La lentille gravitationnelle se produit lorsque la gravité d'un objet massif dévie la trajectoire de la lumière."},
+es:{q:"¿Cómo se llama el fenómeno en el que la luz se curva al pasar cerca de un objeto masivo?",o:["Polarización","Lente gravitacional","Difracción","Reflexión"],e:"La lente gravitacional ocurre cuando la gravedad de un objeto masivo desvía la trayectoria de la luz."},
+de:{q:"Wie heißt das Phänomen, bei dem Licht beim Vorbeiflug an einem massereichen Objekt abgelenkt wird?",o:["Polarisation","Gravitationslinseneffekt","Beugung","Reflexion"],e:"Beim Gravitationslinseneffekt wird Licht durch die Schwerkraft eines massereichen Objekts abgelenkt."},
+tr:{q:"Işığın büyük kütleli bir cismin yakınından geçerken bükülmesi olayına ne ad verilir?",o:["Kutuplanma","Kütleçekimsel merceklenme","Kırınım","Yansıma"],e:"Kütleçekimsel merceklenme, büyük kütleli bir cismin kütleçekiminin ışığın yolunu bükmesiyle oluşur."}
+}
+},
+{
+id:"science-hard-022",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم الحد الفاصل في الثقب الأسود الذي لا يستطيع الضوء بعد تجاوزه الهروب إلى الخارج؟",o:["قرص التراكم","المتفردة","الغلاف الضوئي","أفق الحدث"],e:"أفق الحدث هو الحد الذي إذا تجاوزه الضوء أو أي جسم باتجاه الداخل، فلن يستطيع العودة إلى الخارج."},
+en:{q:"What is the boundary of a black hole beyond which even light cannot escape called?",o:["Accretion disk","Singularity","Photosphere","Event horizon"],e:"The event horizon is the boundary beyond which light and matter cannot escape to the outside."},
+fr:{q:"Comment appelle-t-on la limite d'un trou noir au-delà de laquelle même la lumière ne peut plus s'échapper ?",o:["Disque d'accrétion","Singularité","Photosphère","Horizon des événements"],e:"L'horizon des événements est la limite au-delà de laquelle la lumière et la matière ne peuvent plus s'échapper."},
+es:{q:"¿Cómo se llama el límite de un agujero negro más allá del cual ni siquiera la luz puede escapar?",o:["Disco de acreción","Singularidad","Fotosfera","Horizonte de sucesos"],e:"El horizonte de sucesos es el límite más allá del cual la luz y la materia no pueden escapar."},
+de:{q:"Wie heißt die Grenze eines Schwarzen Lochs, jenseits derer selbst Licht nicht mehr entkommen kann?",o:["Akkretionsscheibe","Singularität","Photosphäre","Ereignishorizont"],e:"Der Ereignishorizont ist die Grenze, jenseits derer weder Licht noch Materie nach außen entkommen können."},
+tr:{q:"Bir kara deliğin, ışığın bile dışarı kaçamadığı sınırına ne ad verilir?",o:["Yığılma diski","Tekillik","Fotosfer","Olay ufku"],e:"Olay ufku, ışığın ve maddenin dışarı kaçamadığı sınırdır."}
+}
+},
+{
+id:"science-hard-023",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"أي نوع من الإشعاع الكهرومغناطيسي يمتلك أعلى تردد وأقصر طول موجي؟",o:["أشعة غاما","الأشعة السينية","الأشعة فوق البنفسجية","الأشعة تحت الحمراء"],e:"أشعة غاما تقع في الطرف الأعلى تردداً والأقصر طولاً موجياً من الطيف الكهرومغناطيسي."},
+en:{q:"Which type of electromagnetic radiation has the highest frequency and shortest wavelength?",o:["Gamma rays","X-rays","Ultraviolet radiation","Infrared radiation"],e:"Gamma rays occupy the highest-frequency and shortest-wavelength end of the electromagnetic spectrum."},
+fr:{q:"Quel type de rayonnement électromagnétique possède la fréquence la plus élevée et la longueur d'onde la plus courte ?",o:["Rayons gamma","Rayons X","Rayonnement ultraviolet","Rayonnement infrarouge"],e:"Les rayons gamma se trouvent à l'extrémité du spectre électromagnétique caractérisée par les fréquences les plus élevées et les longueurs d'onde les plus courtes."},
+es:{q:"¿Qué tipo de radiación electromagnética tiene la frecuencia más alta y la longitud de onda más corta?",o:["Rayos gamma","Rayos X","Radiación ultravioleta","Radiación infrarroja"],e:"Los rayos gamma ocupan el extremo del espectro electromagnético con mayor frecuencia y menor longitud de onda."},
+de:{q:"Welche Art elektromagnetischer Strahlung hat die höchste Frequenz und die kürzeste Wellenlänge?",o:["Gammastrahlung","Röntgenstrahlung","Ultraviolettstrahlung","Infrarotstrahlung"],e:"Gammastrahlung liegt am Ende des elektromagnetischen Spektrums mit der höchsten Frequenz und der kürzesten Wellenlänge."},
+tr:{q:"En yüksek frekansa ve en kısa dalga boyuna sahip elektromanyetik ışınım türü hangisidir?",o:["Gama ışınları","X ışınları","Morötesi ışınım","Kızılötesi ışınım"],e:"Gama ışınları, elektromanyetik spektrumun en yüksek frekanslı ve en kısa dalga boylu bölümünde yer alır."}
+}
+},
+{
+id:"science-hard-024",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم العملية التي تتحول فيها المادة من الحالة الصلبة مباشرة إلى الحالة الغازية دون المرور بالحالة السائلة؟",o:["التكاثف","الانصهار","التسامي","التجمد"],e:"التسامي هو انتقال المادة مباشرة من الحالة الصلبة إلى الغازية دون المرور بالحالة السائلة."},
+en:{q:"What is the process called in which a solid changes directly into a gas without becoming liquid?",o:["Condensation","Melting","Sublimation","Freezing"],e:"Sublimation is the direct transition of a substance from the solid state to the gas state without passing through the liquid state."},
+fr:{q:"Comment appelle-t-on le passage direct d'un solide à l'état gazeux sans passer par l'état liquide ?",o:["Condensation","Fusion","Sublimation","Congélation"],e:"La sublimation est le passage direct d'une substance de l'état solide à l'état gazeux sans passer par l'état liquide."},
+es:{q:"¿Cómo se llama el proceso por el que un sólido pasa directamente a gas sin convertirse en líquido?",o:["Condensación","Fusión","Sublimación","Congelación"],e:"La sublimación es el paso directo de una sustancia del estado sólido al gaseoso sin pasar por el líquido."},
+de:{q:"Wie nennt man den Vorgang, bei dem ein Feststoff direkt in einen gasförmigen Zustand übergeht, ohne flüssig zu werden?",o:["Kondensation","Schmelzen","Sublimation","Gefrieren"],e:"Sublimation ist der direkte Übergang eines Stoffes vom festen in den gasförmigen Zustand ohne flüssige Phase."},
+tr:{q:"Bir katının sıvı hâle geçmeden doğrudan gaz hâline dönüşmesine ne ad verilir?",o:["Yoğuşma","Erime","Süblimleşme","Donma"],e:"Süblimleşme, bir maddenin sıvı hâle geçmeden doğrudan katı hâlden gaz hâline geçmesidir."}
+}
+},
+{
+id:"science-hard-025",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم المبدأ الذي ينص على استحالة معرفة موضع جسيم وكمية حركته بدقة مطلقة في الوقت نفسه؟",o:["مبدأ باولي للاستبعاد","مبدأ عدم اليقين لهايزنبرغ","مبدأ التكافؤ","مبدأ التراكب"],e:"ينص مبدأ عدم اليقين لهايزنبرغ على وجود حد أساسي لدقة تحديد موضع الجسيم وكمية حركته في الوقت نفسه."},
+en:{q:"Which principle states that a particle's position and momentum cannot both be known with unlimited precision at the same time?",o:["Pauli exclusion principle","Heisenberg uncertainty principle","Equivalence principle","Superposition principle"],e:"The Heisenberg uncertainty principle establishes a fundamental limit on how precisely position and momentum can be known simultaneously."},
+fr:{q:"Quel principe affirme qu'il est impossible de connaître simultanément avec une précision absolue la position et la quantité de mouvement d'une particule ?",o:["Principe d'exclusion de Pauli","Principe d'incertitude de Heisenberg","Principe d'équivalence","Principe de superposition"],e:"Le principe d'incertitude de Heisenberg impose une limite fondamentale à la précision avec laquelle la position et la quantité de mouvement peuvent être connues simultanément."},
+es:{q:"¿Qué principio establece que no se pueden conocer simultáneamente con precisión ilimitada la posición y el momento de una partícula?",o:["Principio de exclusión de Pauli","Principio de incertidumbre de Heisenberg","Principio de equivalencia","Principio de superposición"],e:"El principio de incertidumbre de Heisenberg establece un límite fundamental a la precisión con la que pueden conocerse simultáneamente la posición y el momento."},
+de:{q:"Welches Prinzip besagt, dass Ort und Impuls eines Teilchens nicht gleichzeitig mit unbegrenzter Genauigkeit bekannt sein können?",o:["Pauli-Ausschlussprinzip","Heisenbergsche Unschärferelation","Äquivalenzprinzip","Superpositionsprinzip"],e:"Die Heisenbergsche Unschärferelation legt eine grundlegende Grenze für die gleichzeitige Genauigkeit von Ort und Impuls fest."},
+tr:{q:"Bir parçacığın konumu ve momentumunun aynı anda sınırsız kesinlikle bilinemeyeceğini hangi ilke belirtir?",o:["Pauli dışarlama ilkesi","Heisenberg belirsizlik ilkesi","Eşdeğerlik ilkesi","Süperpozisyon ilkesi"],e:"Heisenberg belirsizlik ilkesi, konum ve momentumun aynı anda ne kadar kesin bilinebileceğine temel bir sınır koyar."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-026",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم الظاهرة التي تؤدي إلى انحراف موجة الضوء عند انتقالها من وسط شفاف إلى وسط شفاف آخر مختلف في معامل الانكسار؟",o:["الحيود","التداخل","الاستقطاب","الانكسار"],e:"الانكسار هو تغير اتجاه الضوء عند انتقاله بين وسطين مختلفين في معامل الانكسار بسبب تغير سرعته."},
+en:{q:"What is the phenomenon in which light changes direction when passing between transparent media with different refractive indices?",o:["Diffraction","Interference","Polarization","Refraction"],e:"Refraction is the change in light's direction when it passes between media with different refractive indices because its speed changes."},
+fr:{q:"Comment appelle-t-on le changement de direction de la lumière lorsqu'elle passe entre deux milieux transparents d'indices de réfraction différents ?",o:["Diffraction","Interférence","Polarisation","Réfraction"],e:"La réfraction est le changement de direction de la lumière lorsqu'elle traverse des milieux d'indices différents, en raison du changement de sa vitesse."},
+es:{q:"¿Cómo se llama el cambio de dirección de la luz al pasar entre medios transparentes con distintos índices de refracción?",o:["Difracción","Interferencia","Polarización","Refracción"],e:"La refracción es el cambio de dirección de la luz al pasar entre medios con distintos índices de refracción debido al cambio de su velocidad."},
+de:{q:"Wie nennt man die Richtungsänderung des Lichts beim Übergang zwischen transparenten Medien mit unterschiedlichen Brechungsindizes?",o:["Beugung","Interferenz","Polarisation","Brechung"],e:"Brechung ist die Richtungsänderung des Lichts beim Übergang zwischen Medien mit unterschiedlichen Brechungsindizes aufgrund einer Geschwindigkeitsänderung."},
+tr:{q:"Işığın farklı kırılma indislerine sahip saydam ortamlar arasında geçerken yön değiştirmesine ne ad verilir?",o:["Kırınım","Girişim","Kutuplanma","Kırılma"],e:"Kırılma, ışığın hızı değiştiği için farklı kırılma indislerine sahip ortamlar arasında yön değiştirmesidir."}
+}
+},
+{
+id:"science-hard-027",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"أي عضية خلوية تحتوي على إنزيمات هاضمة مسؤولة عن تفكيك الفضلات والأجزاء التالفة داخل الخلية؟",o:["الجسيم الحال","الريبوسوم","جهاز غولجي","الجسم المركزي"],e:"تحتوي الجسيمات الحالة على إنزيمات هاضمة تفكك الجزيئات والعضيات التالفة والمواد غير المرغوب فيها داخل الخلية."},
+en:{q:"Which cell organelle contains digestive enzymes that break down waste and damaged cell components?",o:["Lysosome","Ribosome","Golgi apparatus","Centrosome"],e:"Lysosomes contain digestive enzymes that break down molecules, damaged organelles, and unwanted materials inside the cell."},
+fr:{q:"Quel organite cellulaire contient des enzymes digestives qui dégradent les déchets et les composants cellulaires endommagés ?",o:["Lysosome","Ribosome","Appareil de Golgi","Centrosome"],e:"Les lysosomes contiennent des enzymes digestives qui dégradent les molécules, les organites endommagés et les substances indésirables."},
+es:{q:"¿Qué orgánulo celular contiene enzimas digestivas que descomponen los desechos y los componentes celulares dañados?",o:["Lisosoma","Ribosoma","Aparato de Golgi","Centrosoma"],e:"Los lisosomas contienen enzimas digestivas que descomponen moléculas, orgánulos dañados y materiales no deseados dentro de la célula."},
+de:{q:"Welches Zellorganell enthält Verdauungsenzyme, die Abfälle und beschädigte Zellbestandteile abbauen?",o:["Lysosom","Ribosom","Golgi-Apparat","Zentrosom"],e:"Lysosomen enthalten Verdauungsenzyme, die Moleküle, beschädigte Organellen und unerwünschte Stoffe in der Zelle abbauen."},
+tr:{q:"Hücre içinde atıkları ve hasarlı hücre bileşenlerini parçalayan sindirim enzimlerini hangi organel içerir?",o:["Lizozom","Ribozom","Golgi aygıtı","Sentrozom"],e:"Lizozomlar, hücre içindeki molekülleri, hasarlı organelleri ve istenmeyen maddeleri parçalayan sindirim enzimleri içerir."}
+}
+},
+{
+id:"science-hard-028",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم العملية التي تنتج فيها النباتات السكريات باستخدام الطاقة الضوئية وثاني أكسيد الكربون والماء؟",o:["التنفس الخلوي","التخمر","البناء الضوئي","النتح"],e:"يحوّل البناء الضوئي الطاقة الضوئية إلى طاقة كيميائية مخزنة في السكريات، مع استخدام الماء وثاني أكسيد الكربون."},
+en:{q:"What process allows plants to produce sugars using light energy, carbon dioxide, and water?",o:["Cellular respiration","Fermentation","Photosynthesis","Transpiration"],e:"Photosynthesis converts light energy into chemical energy stored in sugars, using water and carbon dioxide."},
+fr:{q:"Quel processus permet aux plantes de produire des sucres grâce à l'énergie lumineuse, au dioxyde de carbone et à l'eau ?",o:["Respiration cellulaire","Fermentation","Photosynthèse","Transpiration"],e:"La photosynthèse transforme l'énergie lumineuse en énergie chimique stockée dans les sucres, en utilisant l'eau et le dioxyde de carbone."},
+es:{q:"¿Qué proceso permite a las plantas producir azúcares utilizando energía luminosa, dióxido de carbono y agua?",o:["Respiración celular","Fermentación","Fotosíntesis","Transpiración"],e:"La fotosíntesis convierte la energía luminosa en energía química almacenada en azúcares, utilizando agua y dióxido de carbono."},
+de:{q:"Durch welchen Prozess stellen Pflanzen mithilfe von Lichtenergie, Kohlendioxid und Wasser Zucker her?",o:["Zellatmung","Gärung","Photosynthese","Transpiration"],e:"Bei der Photosynthese wird Lichtenergie in chemische Energie umgewandelt, die in Zucker gespeichert wird."},
+tr:{q:"Bitkiler ışık enerjisi, karbondioksit ve su kullanarak şekerleri hangi süreçle üretir?",o:["Hücresel solunum","Fermantasyon","Fotosentez","Terleme"],e:"Fotosentez, su ve karbondioksit kullanarak ışık enerjisini şekerlerde depolanan kimyasal enerjiye dönüştürür."}
+}
+},
+{
+id:"science-hard-029",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم المقياس الذي يحدد مقدار مقاومة الذرة لفقد إلكترون من غلافها الخارجي؟",o:["السالبية الكهربائية","طاقة التأين","الألفة الإلكترونية","الكتلة الذرية"],e:"طاقة التأين هي الطاقة اللازمة لنزع إلكترون من ذرة أو أيون في الحالة الغازية."},
+en:{q:"What is the measure of the energy required to remove an electron from an atom called?",o:["Electronegativity","Ionization energy","Electron affinity","Atomic mass"],e:"Ionization energy is the energy required to remove an electron from an atom or ion in the gaseous state."},
+fr:{q:"Comment appelle-t-on l'énergie nécessaire pour arracher un électron à un atome ?",o:["Électronégativité","Énergie d'ionisation","Affinité électronique","Masse atomique"],e:"L'énergie d'ionisation est l'énergie nécessaire pour retirer un électron à un atome ou à un ion à l'état gazeux."},
+es:{q:"¿Cómo se llama la energía necesaria para arrancar un electrón de un átomo?",o:["Electronegatividad","Energía de ionización","Afinidad electrónica","Masa atómica"],e:"La energía de ionización es la energía necesaria para extraer un electrón de un átomo o ion en estado gaseoso."},
+de:{q:"Wie nennt man die Energie, die benötigt wird, um einem Atom ein Elektron zu entziehen?",o:["Elektronegativität","Ionisierungsenergie","Elektronenaffinität","Atommasse"],e:"Die Ionisierungsenergie ist die Energie, die benötigt wird, um einem Atom oder Ion im gasförmigen Zustand ein Elektron zu entziehen."},
+tr:{q:"Bir atomdan elektron koparmak için gereken enerjiye ne ad verilir?",o:["Elektronegatiflik","İyonlaşma enerjisi","Elektron ilgisi","Atom kütlesi"],e:"İyonlaşma enerjisi, gaz hâlindeki bir atom veya iyondan elektron koparmak için gereken enerjidir."}
+}
+},
+{
+id:"science-hard-030",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم النظرية التي تفسر حركة القارات عبر سطح الأرض نتيجة حركة الصفائح الصخرية؟",o:["نظرية التطور","نظرية السديم","نظرية الانفجار العظيم","نظرية تكتونية الصفائح"],e:"تفسر نظرية تكتونية الصفائح حركة الصفائح الصخرية التي تشكل الغلاف الصخري للأرض، وما ينتج عنها من تحرك القارات والزلازل والبراكين."},
+en:{q:"Which theory explains continental movement through the motion of large rigid plates on Earth's surface?",o:["Theory of evolution","Nebular theory","Big Bang theory","Plate tectonics theory"],e:"Plate tectonics explains the movement of Earth's lithospheric plates and the resulting continental motion, earthquakes, and volcanoes."},
+fr:{q:"Quelle théorie explique le déplacement des continents par le mouvement des grandes plaques rigides à la surface de la Terre ?",o:["Théorie de l'évolution","Théorie nébulaire","Théorie du Big Bang","Théorie de la tectonique des plaques"],e:"La tectonique des plaques explique le mouvement des plaques lithosphériques et les déplacements continentaux, les séismes et les volcans qui en résultent."},
+es:{q:"¿Qué teoría explica el movimiento de los continentes mediante el desplazamiento de grandes placas rígidas en la superficie terrestre?",o:["Teoría de la evolución","Teoría nebular","Teoría del Big Bang","Teoría de la tectónica de placas"],e:"La tectónica de placas explica el movimiento de las placas litosféricas y los desplazamientos continentales, terremotos y volcanes resultantes."},
+de:{q:"Welche Theorie erklärt die Bewegung der Kontinente durch die Bewegung großer starrer Platten an der Erdoberfläche?",o:["Evolutionstheorie","Nebularhypothese","Urknalltheorie","Plattentektonik"],e:"Die Plattentektonik erklärt die Bewegung der Lithosphärenplatten sowie die daraus entstehenden Kontinentalbewegungen, Erdbeben und Vulkane."},
+tr:{q:"Kıtaların Dünya yüzeyindeki büyük ve sert levhaların hareketiyle yer değiştirmesini hangi teori açıklar?",o:["Evrim teorisi","Bulutsu hipotezi","Büyük Patlama teorisi","Levha tektoniği teorisi"],e:"Levha tektoniği, Dünya'nın litosfer levhalarının hareketini ve bunun sonucunda oluşan kıtasal hareketleri, depremleri ve volkanları açıklar."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-031",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم الجزيء الذي يحمل معظم الطاقة الكيميائية المستخدمة مباشرة في العمليات الحيوية داخل الخلايا؟",o:["DNA","ATP","RNA","NADP"],e:"ATP هو جزيء ناقل للطاقة، وتستخدم الخلايا الطاقة المخزنة في روابطه الفوسفاتية لتشغيل كثير من العمليات الحيوية."},
+en:{q:"Which molecule carries most of the chemical energy used directly in cellular processes?",o:["DNA","ATP","RNA","NADP"],e:"ATP is an energy-carrying molecule whose stored energy powers many cellular processes."},
+fr:{q:"Quelle molécule transporte la majeure partie de l'énergie chimique utilisée directement dans les processus cellulaires ?",o:["ADN","ATP","ARN","NADP"],e:"L'ATP est une molécule énergétique dont l'énergie stockée alimente de nombreux processus cellulaires."},
+es:{q:"¿Qué molécula transporta gran parte de la energía química utilizada directamente en los procesos celulares?",o:["ADN","ATP","ARN","NADP"],e:"El ATP es una molécula transportadora de energía que impulsa numerosos procesos celulares."},
+de:{q:"Welches Molekül trägt den größten Teil der chemischen Energie, die direkt in Zellprozessen genutzt wird?",o:["DNA","ATP","RNA","NADP"],e:"ATP ist ein Energieträgermolekül, dessen gespeicherte Energie viele Zellprozesse antreibt."},
+tr:{q:"Hücre süreçlerinde doğrudan kullanılan kimyasal enerjinin büyük bölümünü hangi molekül taşır?",o:["DNA","ATP","RNA","NADP"],e:"ATP, depoladığı enerjiyle birçok hücresel süreci destekleyen enerji taşıyıcı moleküldür."}
+}
+},
+{
+id:"science-hard-032",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم المبدأ الذي يفسر عدم إمكانية تحديد حالة الجسيمات الكمومية قبل القياس على أنها تمتلك قيمة واحدة مؤكدة لكل خاصية؟",o:["مبدأ حفظ الطاقة","مبدأ أرخميدس","قانون نيوتن الثالث","مبدأ التراكب الكمومي"],e:"يسمح مبدأ التراكب الكمومي بوصف النظام بحالة تجمع احتمالات متعددة، وتحدد نتيجة القياس قيمة الخاصية المقاسة."},
+en:{q:"Which principle describes a quantum system as a combination of multiple possible states before measurement?",o:["Conservation of energy","Archimedes' principle","Newton's third law","Quantum superposition"],e:"Quantum superposition describes a system as a combination of possible states, while measurement yields a particular outcome."},
+fr:{q:"Quel principe décrit un système quantique comme une combinaison de plusieurs états possibles avant la mesure ?",o:["Conservation de l'énergie","Principe d'Archimède","Troisième loi de Newton","Superposition quantique"],e:"La superposition quantique décrit un système comme une combinaison d'états possibles, tandis que la mesure donne un résultat particulier."},
+es:{q:"¿Qué principio describe un sistema cuántico como una combinación de varios estados posibles antes de medirlo?",o:["Conservación de la energía","Principio de Arquímedes","Tercera ley de Newton","Superposición cuántica"],e:"La superposición cuántica describe un sistema como una combinación de estados posibles, mientras que la medición produce un resultado concreto."},
+de:{q:"Welches Prinzip beschreibt ein Quantensystem vor einer Messung als Kombination mehrerer möglicher Zustände?",o:["Energieerhaltung","Archimedisches Prinzip","Newtons drittes Gesetz","Quantenüberlagerung"],e:"Die Quantenüberlagerung beschreibt ein System als Kombination möglicher Zustände, während eine Messung ein bestimmtes Ergebnis liefert."},
+tr:{q:"Bir kuantum sistemini ölçümden önce birden fazla olası durumun birleşimi olarak açıklayan ilke hangisidir?",o:["Enerjinin korunumu","Arşimet ilkesi","Newton'un üçüncü yasası","Kuantum süperpozisyonu"],e:"Kuantum süperpozisyonu, bir sistemi olası durumların birleşimi olarak tanımlar; ölçüm ise belirli bir sonuç verir."}
+}
+},
+{
+id:"science-hard-033",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"أي نوع من الانشطار الخلوي ينتج خليتين بنتين متماثلتين وراثياً وله دور أساسي في النمو وتجديد الأنسجة؟",o:["الانقسام المتساوي","الانقسام المنصف","الإخصاب","العبور الوراثي"],e:"ينتج الانقسام المتساوي خليتين بنتين تحملان عادةً العدد نفسه من الكروموسومات والمعلومات الوراثية الموجودة في الخلية الأم."},
+en:{q:"Which type of cell division produces two genetically similar daughter cells and is essential for growth and tissue repair?",o:["Mitosis","Meiosis","Fertilization","Genetic crossing-over"],e:"Mitosis usually produces two daughter cells with the same chromosome number and genetic information as the parent cell."},
+fr:{q:"Quel type de division cellulaire produit deux cellules filles génétiquement semblables et joue un rôle essentiel dans la croissance et la réparation des tissus ?",o:["Mitose","Méiose","Fécondation","Crossing-over génétique"],e:"La mitose produit généralement deux cellules filles ayant le même nombre de chromosomes et la même information génétique que la cellule mère."},
+es:{q:"¿Qué tipo de división celular produce dos células hijas genéticamente similares y es esencial para el crecimiento y la reparación de tejidos?",o:["Mitosis","Meiosis","Fecundación","Entrecruzamiento genético"],e:"La mitosis suele producir dos células hijas con el mismo número de cromosomas y la misma información genética que la célula madre."},
+de:{q:"Welche Art der Zellteilung erzeugt zwei genetisch ähnliche Tochterzellen und ist für Wachstum und Gewebereparatur wichtig?",o:["Mitose","Meiose","Befruchtung","Genetisches Crossing-over"],e:"Die Mitose erzeugt normalerweise zwei Tochterzellen mit derselben Chromosomenzahl und genetischen Information wie die Mutterzelle."},
+tr:{q:"Büyüme ve doku onarımı için gerekli olan, genetik açıdan benzer iki yavru hücre üreten hücre bölünmesi hangisidir?",o:["Mitoz","Mayoz","Döllenme","Genetik çaprazlama"],e:"Mitoz, genellikle ana hücreyle aynı kromozom sayısına ve genetik bilgiye sahip iki yavru hücre oluşturur."}
+}
+},
+{
+id:"science-hard-034",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم الحد الأدنى للسرعة التي يحتاجها جسم ليغادر مجال جاذبية كوكب دون دفع إضافي بعد انطلاقه؟",o:["السرعة المدارية","السرعة الصوتية","سرعة الإفلات","سرعة الضوء"],e:"سرعة الإفلات هي السرعة الابتدائية اللازمة لجسم كي يتغلب على جاذبية جرم سماوي ويبتعد عنه دون دفع إضافي."},
+en:{q:"What is the minimum speed an object needs to escape a planet's gravitational field without further propulsion?",o:["Orbital speed","Speed of sound","Escape velocity","Speed of light"],e:"Escape velocity is the initial speed required for an object to overcome a celestial body's gravity without further propulsion."},
+fr:{q:"Quelle est la vitesse minimale nécessaire à un objet pour échapper au champ gravitationnel d'une planète sans propulsion supplémentaire ?",o:["Vitesse orbitale","Vitesse du son","Vitesse de libération","Vitesse de la lumière"],e:"La vitesse de libération est la vitesse initiale nécessaire pour échapper à la gravité d'un astre sans propulsion supplémentaire."},
+es:{q:"¿Cuál es la velocidad mínima necesaria para que un objeto escape del campo gravitatorio de un planeta sin propulsión adicional?",o:["Velocidad orbital","Velocidad del sonido","Velocidad de escape","Velocidad de la luz"],e:"La velocidad de escape es la velocidad inicial necesaria para superar la gravedad de un cuerpo celeste sin propulsión adicional."},
+de:{q:"Wie heißt die Mindestgeschwindigkeit, die ein Objekt benötigt, um ohne weiteren Antrieb dem Gravitationsfeld eines Planeten zu entkommen?",o:["Bahngeschwindigkeit","Schallgeschwindigkeit","Fluchtgeschwindigkeit","Lichtgeschwindigkeit"],e:"Die Fluchtgeschwindigkeit ist die Anfangsgeschwindigkeit, die nötig ist, um die Gravitation eines Himmelskörpers ohne weiteren Antrieb zu überwinden."},
+tr:{q:"Bir cismin ek itki olmadan bir gezegenin kütleçekim alanından kurtulması için gereken en düşük hıza ne ad verilir?",o:["Yörünge hızı","Ses hızı","Kurtulma hızı","Işık hızı"],e:"Kurtulma hızı, bir gök cisminin kütleçekimini ek itki olmadan yenmek için gereken başlangıç hızıdır."}
+}
+},
+{
+id:"science-hard-035",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"أي قانون يصف العلاقة بين فرق الجهد الكهربائي وشدة التيار والمقاومة في دائرة كهربائية عند ثبات الظروف الفيزيائية؟",o:["قانون كولوم","قانون أوم","قانون فاراداي","قانون كيرشوف للتيار"],e:"ينص قانون أوم على أن فرق الجهد يساوي شدة التيار مضروبة في المقاومة: V = I × R."},
+en:{q:"Which law describes the relationship between voltage, current, and resistance in an electrical circuit under constant physical conditions?",o:["Coulomb's law","Ohm's law","Faraday's law","Kirchhoff's current law"],e:"Ohm's law states that voltage equals current multiplied by resistance: V = I × R."},
+fr:{q:"Quelle loi décrit la relation entre la tension, l'intensité du courant et la résistance dans un circuit électrique, dans des conditions physiques constantes ?",o:["Loi de Coulomb","Loi d'Ohm","Loi de Faraday","Loi des nœuds de Kirchhoff"],e:"La loi d'Ohm indique que la tension est égale à l'intensité du courant multipliée par la résistance : V = I × R."},
+es:{q:"¿Qué ley describe la relación entre voltaje, corriente y resistencia en un circuito eléctrico bajo condiciones físicas constantes?",o:["Ley de Coulomb","Ley de Ohm","Ley de Faraday","Ley de corrientes de Kirchhoff"],e:"La ley de Ohm establece que el voltaje es igual a la corriente multiplicada por la resistencia: V = I × R."},
+de:{q:"Welches Gesetz beschreibt bei konstanten physikalischen Bedingungen den Zusammenhang zwischen Spannung, Stromstärke und Widerstand?",o:["Coulomb-Gesetz","Ohmsches Gesetz","Faradaysches Gesetz","Kirchhoffsches Stromgesetz"],e:"Das Ohmsche Gesetz besagt: Spannung ist gleich Stromstärke mal Widerstand: V = I × R."},
+tr:{q:"Sabit fiziksel koşullarda elektrik devresindeki gerilim, akım ve direnç arasındaki ilişkiyi hangi yasa açıklar?",o:["Coulomb yasası","Ohm yasası","Faraday yasası","Kirchhoff akım yasası"],e:"Ohm yasasına göre gerilim, akım ile direncin çarpımına eşittir: V = I × R."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-036",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم الجسيم دون الذري الذي لا يحمل شحنة كهربائية ويوجد داخل نواة الذرة؟",o:["البروتون","الإلكترون","النيوترون","البوزيترون"],e:"النيوترون جسيم متعادل كهربائياً يوجد مع البروتونات داخل نواة الذرة."},
+en:{q:"Which subatomic particle has no electric charge and is found inside the atomic nucleus?",o:["Proton","Electron","Neutron","Positron"],e:"A neutron is an electrically neutral particle found alongside protons in the atomic nucleus."},
+fr:{q:"Quelle particule subatomique ne porte aucune charge électrique et se trouve dans le noyau de l'atome ?",o:["Proton","Électron","Neutron","Positron"],e:"Le neutron est une particule électriquement neutre présente avec les protons dans le noyau atomique."},
+es:{q:"¿Qué partícula subatómica no tiene carga eléctrica y se encuentra dentro del núcleo atómico?",o:["Protón","Electrón","Neutrón","Positrón"],e:"El neutrón es una partícula eléctricamente neutra que se encuentra junto a los protones en el núcleo atómico."},
+de:{q:"Welches subatomare Teilchen ist elektrisch neutral und befindet sich im Atomkern?",o:["Proton","Elektron","Neutron","Positron"],e:"Ein Neutron ist ein elektrisch neutrales Teilchen im Atomkern, zusammen mit den Protonen."},
+tr:{q:"Elektrik yükü taşımayan ve atom çekirdeğinde bulunan atom altı parçacık hangisidir?",o:["Proton","Elektron","Nötron","Pozitron"],e:"Nötron, atom çekirdeğinde protonlarla birlikte bulunan elektriksel olarak yüksüz bir parçacıktır."}
+}
+},
+{
+id:"science-hard-037",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم العملية التي تتحول فيها المادة من الحالة الغازية مباشرة إلى الحالة الصلبة دون المرور بالسائلة؟",o:["الترسّب","التبخر","التكاثف","الانصهار"],e:"الترسب هو انتقال المادة مباشرة من الغاز إلى الصلب، ويُعرف أيضاً بالتسامي العكسي."},
+en:{q:"What is the process called in which a substance changes directly from gas to solid without becoming liquid?",o:["Deposition","Evaporation","Condensation","Melting"],e:"Deposition is the direct transition from gas to solid, also known as desublimation."},
+fr:{q:"Comment appelle-t-on le passage direct d'un gaz à un solide sans passer par l'état liquide ?",o:["Condensation solide","Évaporation","Condensation","Fusion"],e:"La condensation solide est le passage direct d'un gaz à un solide, également appelé sublimation inverse."},
+es:{q:"¿Cómo se llama el paso directo de una sustancia del estado gaseoso al sólido sin pasar por el líquido?",o:["Deposición","Evaporación","Condensación","Fusión"],e:"La deposición es el paso directo de gas a sólido, también llamado sublimación inversa."},
+de:{q:"Wie nennt man den direkten Übergang eines Stoffes vom gasförmigen in den festen Zustand ohne flüssige Phase?",o:["Resublimation","Verdampfung","Kondensation","Schmelzen"],e:"Resublimation ist der direkte Übergang vom gasförmigen in den festen Zustand, auch als Deposition bezeichnet."},
+tr:{q:"Bir maddenin sıvı hâle geçmeden doğrudan gaz hâlinden katı hâle geçmesine ne ad verilir?",o:["Kırağılaşma","Buharlaşma","Yoğuşma","Erime"],e:"Kırağılaşma, gazın doğrudan katıya dönüşmesidir ve ters süblimleşme olarak da bilinir."}
+}
+},
+{
+id:"science-hard-038",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم النظرية التي تفسر أن الصفات الوراثية تنتقل من الآباء إلى الأبناء عبر وحدات وراثية محددة؟",o:["نظرية الخلية","نظرية التطور","نظرية التوازن","نظرية الجينات"],e:"توضح نظرية الجينات أن الصفات الوراثية تنتقل عبر الجينات، وهي وحدات من المعلومات الوراثية الموجودة على الحمض النووي DNA."},
+en:{q:"Which theory explains that hereditary traits pass from parents to offspring through specific units of inheritance?",o:["Cell theory","Evolutionary theory","Equilibrium theory","Gene theory"],e:"Gene theory explains that hereditary traits are transmitted through genes, units of genetic information carried by DNA."},
+fr:{q:"Quelle théorie explique que les caractères héréditaires sont transmis des parents aux descendants par des unités spécifiques ?",o:["Théorie cellulaire","Théorie de l'évolution","Théorie de l'équilibre","Théorie des gènes"],e:"La théorie des gènes explique que les caractères héréditaires sont transmis par les gènes, unités d'information génétique portées par l'ADN."},
+es:{q:"¿Qué teoría explica que los rasgos hereditarios pasan de padres a hijos mediante unidades específicas de herencia?",o:["Teoría celular","Teoría de la evolución","Teoría del equilibrio","Teoría de los genes"],e:"La teoría de los genes explica que los rasgos hereditarios se transmiten mediante genes, unidades de información genética presentes en el ADN."},
+de:{q:"Welche Theorie erklärt, dass Erbanlagen durch bestimmte Vererbungseinheiten von Eltern an Nachkommen weitergegeben werden?",o:["Zelltheorie","Evolutionstheorie","Gleichgewichtstheorie","Gentheorie"],e:"Die Gentheorie erklärt, dass Erbanlagen durch Gene übertragen werden, die Einheiten genetischer Information auf der DNA sind."},
+tr:{q:"Kalıtsal özelliklerin ebeveynlerden yavrulara belirli kalıtım birimleri aracılığıyla aktarıldığını hangi teori açıklar?",o:["Hücre teorisi","Evrim teorisi","Denge teorisi","Gen teorisi"],e:"Gen teorisi, kalıtsal özelliklerin DNA üzerinde bulunan genler aracılığıyla aktarıldığını açıklar."}
+}
+},
+{
+id:"science-hard-039",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم الموجات التي تنتقل عبر باطن الأرض نتيجة الزلازل وتساعد العلماء على دراسة تركيبها الداخلي؟",o:["الموجات الصوتية","الموجات الزلزالية","الموجات الكهرومغناطيسية","الموجات المدية"],e:"تنتشر الموجات الزلزالية عبر الأرض بعد الزلازل، ويُستخدم تحليلها لفهم طبقات الأرض وتركيبها الداخلي."},
+en:{q:"What waves travel through Earth's interior after earthquakes and help scientists study its internal structure?",o:["Sound waves","Seismic waves","Electromagnetic waves","Tidal waves"],e:"Seismic waves travel through Earth after earthquakes, and their analysis helps scientists understand its layers and internal structure."},
+fr:{q:"Quelles ondes traversent l'intérieur de la Terre après les séismes et aident les scientifiques à étudier sa structure interne ?",o:["Ondes sonores","Ondes sismiques","Ondes électromagnétiques","Ondes de marée"],e:"Les ondes sismiques se propagent dans la Terre après les séismes et leur analyse aide à comprendre sa structure interne."},
+es:{q:"¿Qué ondas viajan por el interior de la Tierra después de los terremotos y ayudan a estudiar su estructura interna?",o:["Ondas sonoras","Ondas sísmicas","Ondas electromagnéticas","Ondas de marea"],e:"Las ondas sísmicas se propagan por la Tierra tras los terremotos y su análisis ayuda a conocer su estructura interna."},
+de:{q:"Welche Wellen breiten sich nach Erdbeben im Erdinneren aus und helfen Wissenschaftlern, den inneren Aufbau zu untersuchen?",o:["Schallwellen","Seismische Wellen","Elektromagnetische Wellen","Gezeitenwellen"],e:"Seismische Wellen breiten sich nach Erdbeben in der Erde aus und helfen durch ihre Analyse, den inneren Aufbau zu verstehen."},
+tr:{q:"Depremlerden sonra Dünya'nın içinden geçerek iç yapısının incelenmesine yardımcı olan dalgalar hangileridir?",o:["Ses dalgaları","Sismik dalgalar","Elektromanyetik dalgalar","Gelgit dalgaları"],e:"Sismik dalgalar depremlerden sonra Dünya'nın içinde yayılır ve analizleri iç yapının anlaşılmasını sağlar."}
+}
+},
+{
+id:"science-hard-040",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"أي قانون يصف أن الضغط الكلي لخليط من الغازات يساوي مجموع الضغوط الجزئية لكل غاز؟",o:["قانون بويل","قانون شارل","قانون دالتون للضغوط الجزئية","قانون أفوغادرو"],e:"ينص قانون دالتون للضغوط الجزئية على أن الضغط الكلي لخليط الغازات يساوي مجموع الضغوط التي كان سيحدثها كل غاز منفرداً في الحجم نفسه ودرجة الحرارة نفسها."},
+en:{q:"Which law states that the total pressure of a gas mixture equals the sum of the partial pressures of its individual gases?",o:["Boyle's law","Charles's law","Dalton's law of partial pressures","Avogadro's law"],e:"Dalton's law states that the total pressure of a gas mixture equals the sum of the partial pressures of its components."},
+fr:{q:"Quelle loi indique que la pression totale d'un mélange gazeux est égale à la somme des pressions partielles de chaque gaz ?",o:["Loi de Boyle","Loi de Charles","Loi de Dalton des pressions partielles","Loi d'Avogadro"],e:"La loi de Dalton indique que la pression totale d'un mélange gazeux est égale à la somme des pressions partielles de ses composants."},
+es:{q:"¿Qué ley establece que la presión total de una mezcla de gases es igual a la suma de las presiones parciales de cada gas?",o:["Ley de Boyle","Ley de Charles","Ley de Dalton de las presiones parciales","Ley de Avogadro"],e:"La ley de Dalton establece que la presión total de una mezcla gaseosa es igual a la suma de las presiones parciales de sus componentes."},
+de:{q:"Welches Gesetz besagt, dass der Gesamtdruck eines Gasgemisches der Summe der Partialdrücke seiner einzelnen Gase entspricht?",o:["Boyle-Gesetz","Charles-Gesetz","Daltonsches Gesetz der Partialdrücke","Avogadro-Gesetz"],e:"Das Daltonsche Gesetz besagt, dass der Gesamtdruck eines Gasgemisches der Summe der Partialdrücke seiner Bestandteile entspricht."},
+tr:{q:"Bir gaz karışımının toplam basıncının, gazların kısmi basınçlarının toplamına eşit olduğunu hangi yasa belirtir?",o:["Boyle yasası","Charles yasası","Dalton kısmi basınçlar yasası","Avogadro yasası"],e:"Dalton yasasına göre bir gaz karışımının toplam basıncı, bileşen gazların kısmi basınçlarının toplamına eşittir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-041",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم النظرية التي تفسر نشأة الأنواع وتغير صفاتها عبر الأجيال بفعل الانتخاب الطبيعي؟",o:["نظرية التطور","نظرية الخلية","نظرية النسبية","نظرية التوازن الكيميائي"],e:"تشرح نظرية التطور كيف تتغير الجماعات الحية عبر الأجيال، ويُعد الانتخاب الطبيعي إحدى آليات هذا التغير."},
+en:{q:"Which theory explains how species change over generations through mechanisms such as natural selection?",o:["Theory of evolution","Cell theory","Theory of relativity","Chemical equilibrium theory"],e:"Evolution explains how populations change over generations, with natural selection being one mechanism of this change."},
+fr:{q:"Quelle théorie explique comment les espèces changent au fil des générations grâce à des mécanismes comme la sélection naturelle ?",o:["Théorie de l'évolution","Théorie cellulaire","Théorie de la relativité","Théorie de l'équilibre chimique"],e:"L'évolution explique comment les populations changent au fil des générations, la sélection naturelle étant l'un des mécanismes de ce changement."},
+es:{q:"¿Qué teoría explica cómo cambian las especies a lo largo de las generaciones mediante mecanismos como la selección natural?",o:["Teoría de la evolución","Teoría celular","Teoría de la relatividad","Teoría del equilibrio químico"],e:"La evolución explica cómo cambian las poblaciones a lo largo de las generaciones; la selección natural es uno de sus mecanismos."},
+de:{q:"Welche Theorie erklärt die Veränderung von Arten über Generationen durch Mechanismen wie natürliche Selektion?",o:["Evolutionstheorie","Zelltheorie","Relativitätstheorie","Theorie des chemischen Gleichgewichts"],e:"Die Evolution erklärt Veränderungen von Populationen über Generationen; die natürliche Selektion ist einer ihrer Mechanismen."},
+tr:{q:"Türlerin doğal seçilim gibi mekanizmalar yoluyla nesiller boyunca değişmesini hangi teori açıklar?",o:["Evrim teorisi","Hücre teorisi","Görelilik teorisi","Kimyasal denge teorisi"],e:"Evrim, popülasyonların nesiller boyunca nasıl değiştiğini açıklar; doğal seçilim bu değişimin mekanizmalarından biridir."}
+}
+},
+{
+id:"science-hard-042",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم الوحدة الأساسية لقياس شدة التيار الكهربائي في النظام الدولي للوحدات؟",o:["الفولت","الأوم","الواط","الأمبير"],e:"الأمبير هو وحدة قياس شدة التيار الكهربائي الأساسية في النظام الدولي للوحدات."},
+en:{q:"What is the SI base unit of electric current?",o:["Volt","Ohm","Watt","Ampere"],e:"The ampere is the SI base unit used to measure electric current."},
+fr:{q:"Quelle est l'unité de base du Système international pour mesurer l'intensité du courant électrique ?",o:["Volt","Ohm","Watt","Ampère"],e:"L'ampère est l'unité de base du Système international pour mesurer l'intensité du courant électrique."},
+es:{q:"¿Cuál es la unidad básica del Sistema Internacional para medir la intensidad de corriente eléctrica?",o:["Voltio","Ohmio","Vatio","Amperio"],e:"El amperio es la unidad básica del Sistema Internacional para medir la intensidad de corriente eléctrica."},
+de:{q:"Was ist die SI-Basiseinheit der elektrischen Stromstärke?",o:["Volt","Ohm","Watt","Ampere"],e:"Das Ampere ist die SI-Basiseinheit zur Messung der elektrischen Stromstärke."},
+tr:{q:"Elektrik akımının SI temel birimi nedir?",o:["Volt","Ohm","Watt","Amper"],e:"Amper, elektrik akımını ölçmek için kullanılan SI temel birimidir."}
+}
+},
+{
+id:"science-hard-043",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"أي نوع من الخلايا المناعية ينتج الأجسام المضادة لمهاجمة مسببات الأمراض؟",o:["الخلايا التائية القاتلة","الخلايا البلازمية","الخلايا البلعمية","الخلايا المتعادلة"],e:"تتمايز الخلايا اللمفاوية البائية إلى خلايا بلازمية تنتج الأجسام المضادة التي ترتبط بمستضدات محددة."},
+en:{q:"Which type of immune cell produces antibodies to help fight pathogens?",o:["Cytotoxic T cells","Plasma cells","Phagocytes","Neutrophils"],e:"B lymphocytes can differentiate into plasma cells, which produce antibodies that bind to specific antigens."},
+fr:{q:"Quel type de cellule immunitaire produit des anticorps pour aider à combattre les agents pathogènes ?",o:["Lymphocytes T cytotoxiques","Cellules plasmatiques","Phagocytes","Neutrophiles"],e:"Les lymphocytes B peuvent se différencier en cellules plasmatiques qui produisent des anticorps dirigés contre des antigènes spécifiques."},
+es:{q:"¿Qué tipo de célula inmunitaria produce anticuerpos para ayudar a combatir los patógenos?",o:["Linfocitos T citotóxicos","Células plasmáticas","Fagocitos","Neutrófilos"],e:"Los linfocitos B pueden diferenciarse en células plasmáticas que producen anticuerpos contra antígenos específicos."},
+de:{q:"Welche Art von Immunzellen produziert Antikörper zur Bekämpfung von Krankheitserregern?",o:["Zytotoxische T-Zellen","Plasmazellen","Fresszellen","Neutrophile"],e:"B-Lymphozyten können sich zu Plasmazellen entwickeln, die Antikörper gegen bestimmte Antigene produzieren."},
+tr:{q:"Hastalık yapıcı etkenlerle savaşmaya yardımcı olan antikorları hangi bağışıklık hücreleri üretir?",o:["Sitotoksik T hücreleri","Plazma hücreleri","Fagositler","Nötrofiller"],e:"B lenfositleri, belirli antijenlere karşı antikor üreten plazma hücrelerine dönüşebilir."}
+}
+},
+{
+id:"science-hard-044",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم القانون الذي يربط القوة المحصلة المؤثرة في جسم بكتلته وتسارعه؟",o:["قانون نيوتن الأول","قانون نيوتن الثالث","قانون نيوتن الثاني","قانون الجاذبية العام"],e:"ينص قانون نيوتن الثاني على أن القوة المحصلة تساوي الكتلة مضروبة في التسارع: F = m × a."},
+en:{q:"Which law relates the net force acting on an object to its mass and acceleration?",o:["Newton's first law","Newton's third law","Newton's second law","Universal law of gravitation"],e:"Newton's second law states that net force equals mass multiplied by acceleration: F = m × a."},
+fr:{q:"Quelle loi relie la force résultante exercée sur un objet à sa masse et à son accélération ?",o:["Première loi de Newton","Troisième loi de Newton","Deuxième loi de Newton","Loi de la gravitation universelle"],e:"La deuxième loi de Newton indique que la force résultante est égale à la masse multipliée par l'accélération : F = m × a."},
+es:{q:"¿Qué ley relaciona la fuerza neta que actúa sobre un objeto con su masa y aceleración?",o:["Primera ley de Newton","Tercera ley de Newton","Segunda ley de Newton","Ley de gravitación universal"],e:"La segunda ley de Newton establece que la fuerza neta es igual a la masa multiplicada por la aceleración: F = m × a."},
+de:{q:"Welches Gesetz verknüpft die resultierende Kraft auf einen Körper mit seiner Masse und Beschleunigung?",o:["Newtons erstes Gesetz","Newtons drittes Gesetz","Newtons zweites Gesetz","Allgemeines Gravitationsgesetz"],e:"Newtons zweites Gesetz besagt, dass die resultierende Kraft gleich Masse mal Beschleunigung ist: F = m × a."},
+tr:{q:"Bir cisme etki eden net kuvveti, kütlesi ve ivmesiyle ilişkilendiren yasa hangisidir?",o:["Newton'un birinci yasası","Newton'un üçüncü yasası","Newton'un ikinci yasası","Evrensel kütleçekim yasası"],e:"Newton'un ikinci yasasına göre net kuvvet, kütle ile ivmenin çarpımına eşittir: F = m × a."}
+}
+},
+{
+id:"science-hard-045",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم الطبقة الخارجية الصلبة من الأرض التي تشمل القشرة والجزء العلوي المتماسك من الوشاح؟",o:["الغلاف الصخري","الغلاف الموري","اللب الخارجي","اللب الداخلي"],e:"الغلاف الصخري يتكون من القشرة الأرضية والجزء العلوي الصلب من الوشاح، وهو مقسم إلى صفائح تكتونية."},
+en:{q:"What is the rigid outer layer of Earth, consisting of the crust and the uppermost solid mantle, called?",o:["Lithosphere","Asthenosphere","Outer core","Inner core"],e:"The lithosphere consists of Earth's crust and the rigid uppermost mantle and is divided into tectonic plates."},
+fr:{q:"Comment appelle-t-on la couche externe rigide de la Terre, composée de la croûte et de la partie supérieure solide du manteau ?",o:["Lithosphère","Asthénosphère","Noyau externe","Noyau interne"],e:"La lithosphère comprend la croûte terrestre et la partie supérieure rigide du manteau. Elle est divisée en plaques tectoniques."},
+es:{q:"¿Cómo se llama la capa externa rígida de la Tierra, formada por la corteza y la parte superior sólida del manto?",o:["Litosfera","Astenosfera","Núcleo externo","Núcleo interno"],e:"La litosfera está formada por la corteza terrestre y la parte superior rígida del manto, y se divide en placas tectónicas."},
+de:{q:"Wie heißt die starre äußere Schicht der Erde, die aus der Kruste und dem obersten festen Mantel besteht?",o:["Lithosphäre","Asthenosphäre","Äußerer Kern","Innerer Kern"],e:"Die Lithosphäre besteht aus der Erdkruste und dem starren obersten Mantel und ist in tektonische Platten gegliedert."},
+tr:{q:"Yerkabuğu ile mantonun en üstteki katı bölümünden oluşan Dünya'nın sert dış katmanına ne ad verilir?",o:["Litosfer","Astenosfer","Dış çekirdek","İç çekirdek"],e:"Litosfer, yer kabuğu ile mantonun en üstteki sert bölümünden oluşur ve tektonik levhalara ayrılmıştır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"science-hard-046",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم العملية التي تتحول فيها الطاقة الضوئية إلى طاقة كيميائية مخزنة في المركبات العضوية لدى النباتات؟",o:["التنفس الخلوي","التخمر","البناء الضوئي","النتح"],e:"في البناء الضوئي تستخدم النباتات الطاقة الضوئية لتحويل الماء وثاني أكسيد الكربون إلى مركبات عضوية، مع إطلاق الأكسجين."},
+en:{q:"What process converts light energy into chemical energy stored in organic compounds in plants?",o:["Cellular respiration","Fermentation","Photosynthesis","Transpiration"],e:"During photosynthesis, plants use light energy to convert water and carbon dioxide into organic compounds, releasing oxygen."},
+fr:{q:"Quel processus transforme l'énergie lumineuse en énergie chimique stockée dans les composés organiques des plantes ?",o:["Respiration cellulaire","Fermentation","Photosynthèse","Transpiration"],e:"Lors de la photosynthèse, les plantes utilisent l'énergie lumineuse pour transformer l'eau et le dioxyde de carbone en composés organiques, en libérant de l'oxygène."},
+es:{q:"¿Qué proceso convierte la energía luminosa en energía química almacenada en compuestos orgánicos de las plantas?",o:["Respiración celular","Fermentación","Fotosíntesis","Transpiración"],e:"Durante la fotosíntesis, las plantas utilizan la energía luminosa para transformar agua y dióxido de carbono en compuestos orgánicos y liberar oxígeno."},
+de:{q:"Welcher Prozess wandelt Lichtenergie in chemische Energie um, die in organischen Verbindungen von Pflanzen gespeichert wird?",o:["Zellatmung","Gärung","Photosynthese","Transpiration"],e:"Bei der Photosynthese nutzen Pflanzen Lichtenergie, um Wasser und Kohlendioxid in organische Verbindungen umzuwandeln und Sauerstoff freizusetzen."},
+tr:{q:"Bitkilerde ışık enerjisini organik bileşiklerde depolanan kimyasal enerjiye dönüştüren süreç hangisidir?",o:["Hücresel solunum","Fermantasyon","Fotosentez","Terleme"],e:"Fotosentez sırasında bitkiler ışık enerjisini kullanarak su ve karbondioksiti organik bileşiklere dönüştürür ve oksijen açığa çıkarır."}
+}
+},
+{
+id:"science-hard-047",c:"علوم",level:"صعب",a:1,
+translations:{
+ar:{q:"أي جسيم دون ذري يحمل شحنة كهربائية سالبة؟",o:["البروتون","الإلكترون","النيوترون","النواة"],e:"الإلكترون جسيم دون ذري يحمل شحنة سالبة، ويوجد في المنطقة المحيطة بنواة الذرة."},
+en:{q:"Which subatomic particle carries a negative electric charge?",o:["Proton","Electron","Neutron","Nucleus"],e:"The electron is a negatively charged subatomic particle found in the region surrounding an atom's nucleus."},
+fr:{q:"Quelle particule subatomique porte une charge électrique négative ?",o:["Proton","Électron","Neutron","Noyau"],e:"L'électron est une particule subatomique de charge négative située dans la région entourant le noyau de l'atome."},
+es:{q:"¿Qué partícula subatómica tiene carga eléctrica negativa?",o:["Protón","Electrón","Neutrón","Núcleo"],e:"El electrón es una partícula subatómica con carga negativa que se encuentra en la región que rodea el núcleo del átomo."},
+de:{q:"Welches subatomare Teilchen trägt eine negative elektrische Ladung?",o:["Proton","Elektron","Neutron","Atomkern"],e:"Das Elektron ist ein negativ geladenes subatomares Teilchen, das sich im Bereich um den Atomkern befindet."},
+tr:{q:"Hangi atom altı parçacık negatif elektrik yükü taşır?",o:["Proton","Elektron","Nötron","Çekirdek"],e:"Elektron, atom çekirdeğinin çevresindeki bölgede bulunan negatif yüklü atom altı parçacıktır."}
+}
+},
+{
+id:"science-hard-048",c:"علوم",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم الظاهرة التي ينحرف فيها الضوء عند انتقاله من وسط شفاف إلى وسط شفاف آخر مختلف في معامل الانكسار؟",o:["الانعكاس","الحيود","الاستقطاب","الانكسار"],e:"الانكسار هو تغير اتجاه الضوء عند انتقاله بين وسطين مختلفين في معامل الانكسار بسبب تغير سرعته."},
+en:{q:"What is the phenomenon called when light changes direction as it passes between transparent media with different refractive indices?",o:["Reflection","Diffraction","Polarization","Refraction"],e:"Refraction is the change in the direction of light as it passes between media with different refractive indices because its speed changes."},
+fr:{q:"Comment appelle-t-on le phénomène par lequel la lumière change de direction en passant entre deux milieux transparents d'indices de réfraction différents ?",o:["Réflexion","Diffraction","Polarisation","Réfraction"],e:"La réfraction est le changement de direction de la lumière lorsqu'elle passe entre deux milieux d'indices de réfraction différents, en raison du changement de sa vitesse."},
+es:{q:"¿Cómo se llama el fenómeno en el que la luz cambia de dirección al pasar entre medios transparentes con distintos índices de refracción?",o:["Reflexión","Difracción","Polarización","Refracción"],e:"La refracción es el cambio de dirección de la luz al pasar entre medios con distintos índices de refracción debido al cambio de su velocidad."},
+de:{q:"Wie heißt das Phänomen, bei dem Licht beim Übergang zwischen transparenten Medien mit unterschiedlichen Brechungsindizes seine Richtung ändert?",o:["Reflexion","Beugung","Polarisation","Brechung"],e:"Brechung ist die Richtungsänderung des Lichts beim Übergang zwischen Medien mit unterschiedlichen Brechungsindizes aufgrund seiner Geschwindigkeitsänderung."},
+tr:{q:"Işığın farklı kırılma indislerine sahip saydam ortamlar arasında geçerken yön değiştirmesine ne ad verilir?",o:["Yansıma","Kırınım","Kutuplanma","Kırılma"],e:"Kırılma, ışığın hızı değiştiği için farklı kırılma indislerine sahip ortamlar arasında geçerken yön değiştirmesidir."}
+}
+},
+{
+id:"science-hard-049",c:"علوم",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم الجزيء الذي يحمل الشفرة الوراثية من النواة إلى الريبوسومات للمشاركة في تصنيع البروتين؟",o:["الرنا الرسول","الرنا الناقل","الرنا الريبوسومي","الحمض النووي الريبي المزدوج"],e:"ينقل الرنا الرسول (mRNA) المعلومات الوراثية المنسوخة من الحمض النووي إلى الريبوسومات، حيث تُترجم إلى بروتين."},
+en:{q:"Which molecule carries genetic instructions from the nucleus to ribosomes for protein synthesis?",o:["Messenger RNA","Transfer RNA","Ribosomal RNA","Double-stranded RNA"],e:"Messenger RNA (mRNA) carries copied genetic information from DNA to ribosomes, where it is translated into protein."},
+fr:{q:"Quelle molécule transporte les instructions génétiques du noyau vers les ribosomes pour la synthèse des protéines ?",o:["ARN messager","ARN de transfert","ARN ribosomique","ARN double brin"],e:"L'ARN messager (ARNm) transporte les informations génétiques copiées de l'ADN vers les ribosomes, où elles sont traduites en protéines."},
+es:{q:"¿Qué molécula transporta las instrucciones genéticas desde el núcleo hasta los ribosomas para fabricar proteínas?",o:["ARN mensajero","ARN de transferencia","ARN ribosómico","ARN de doble cadena"],e:"El ARN mensajero (ARNm) transporta la información genética copiada del ADN hasta los ribosomas, donde se traduce en proteínas."},
+de:{q:"Welches Molekül transportiert genetische Anweisungen vom Zellkern zu den Ribosomen für die Proteinsynthese?",o:["Boten-RNA","Transfer-RNA","Ribosomale RNA","Doppelsträngige RNA"],e:"Die Boten-RNA (mRNA) transportiert kopierte genetische Informationen von der DNA zu den Ribosomen, wo sie in Proteine übersetzt werden."},
+tr:{q:"Protein sentezi için genetik talimatları çekirdekten ribozomlara taşıyan molekül hangisidir?",o:["Mesajcı RNA","Taşıyıcı RNA","Ribozomal RNA","Çift sarmallı RNA"],e:"Mesajcı RNA (mRNA), DNA'dan kopyalanan genetik bilgiyi ribozomlara taşır ve burada proteinlere çevrilir."}
+}
+},
+{
+id:"science-hard-050",c:"علوم",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم المبدأ الذي ينص على أن الطاقة لا تفنى ولا تُستحدث من العدم، بل تتحول من شكل إلى آخر؟",o:["مبدأ عدم اليقين","قانون أوم","قانون حفظ الطاقة","قانون بويل"],e:"ينص قانون حفظ الطاقة على أن الطاقة الكلية في نظام معزول تبقى ثابتة، لكنها قد تتحول بين أشكال مختلفة."},
+en:{q:"Which principle states that energy cannot be created or destroyed, but only transformed from one form to another?",o:["Uncertainty principle","Ohm's law","Law of conservation of energy","Boyle's law"],e:"The law of conservation of energy states that the total energy of an isolated system remains constant, although it can change forms."},
+fr:{q:"Quel principe affirme que l'énergie ne peut être ni créée ni détruite, mais seulement transformée d'une forme à une autre ?",o:["Principe d'incertitude","Loi d'Ohm","Loi de conservation de l'énergie","Loi de Boyle"],e:"La loi de conservation de l'énergie affirme que l'énergie totale d'un système isolé reste constante, même si elle change de forme."},
+es:{q:"¿Qué principio establece que la energía no se crea ni se destruye, sino que solo se transforma de una forma a otra?",o:["Principio de incertidumbre","Ley de Ohm","Ley de conservación de la energía","Ley de Boyle"],e:"La ley de conservación de la energía establece que la energía total de un sistema aislado permanece constante, aunque puede cambiar de forma."},
+de:{q:"Welches Prinzip besagt, dass Energie weder erzeugt noch vernichtet, sondern nur von einer Form in eine andere umgewandelt werden kann?",o:["Unschärfeprinzip","Ohmsches Gesetz","Energieerhaltungssatz","Boyle-Gesetz"],e:"Der Energieerhaltungssatz besagt, dass die Gesamtenergie eines abgeschlossenen Systems konstant bleibt, auch wenn sie ihre Form ändern kann."},
+tr:{q:"Enerjinin yoktan var edilemeyeceğini ve yok edilemeyeceğini, yalnızca bir biçimden diğerine dönüşebileceğini belirten ilke hangisidir?",o:["Belirsizlik ilkesi","Ohm yasası","Enerjinin korunumu yasası","Boyle yasası"],e:"Enerjinin korunumu yasasına göre yalıtılmış bir sistemin toplam enerjisi sabit kalır, ancak farklı biçimlere dönüşebilir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-001",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم أعمق نقطة معروفة في محيطات العالم؟",o:["خندق تونغا","تشالنجر ديب في خندق ماريانا","خندق بورتوريكو","خندق اليابان"],e:"تشالنجر ديب تقع في خندق ماريانا غرب المحيط الهادئ، وهي أعمق نقطة معروفة في قاع المحيطات."},
+en:{q:"What is the name of the deepest known point in the world's oceans?",o:["Tonga Trench","Challenger Deep in the Mariana Trench","Puerto Rico Trench","Japan Trench"],e:"Challenger Deep lies in the Mariana Trench in the western Pacific Ocean and is the deepest known point in the oceans."},
+fr:{q:"Quel est le nom du point connu le plus profond des océans du monde ?",o:["Fosse des Tonga","Fosse Challenger dans la fosse des Mariannes","Fosse de Porto Rico","Fosse du Japon"],e:"La fosse Challenger se trouve dans la fosse des Mariannes, dans l'ouest de l'océan Pacifique. C'est le point océanique connu le plus profond."},
+es:{q:"¿Cómo se llama el punto conocido más profundo de los océanos del mundo?",o:["Fosa de Tonga","Abismo Challenger en la fosa de las Marianas","Fosa de Puerto Rico","Fosa de Japón"],e:"El abismo Challenger se encuentra en la fosa de las Marianas, en el Pacífico occidental, y es el punto oceánico conocido más profundo."},
+de:{q:"Wie heißt der tiefste bekannte Punkt der Weltmeere?",o:["Tonga-Graben","Challengertief im Marianengraben","Puerto-Rico-Graben","Japan-Graben"],e:"Das Challengertief liegt im Marianengraben im westlichen Pazifik und ist der tiefste bekannte Punkt der Ozeane."},
+tr:{q:"Dünya okyanuslarında bilinen en derin noktanın adı nedir?",o:["Tonga Çukuru","Mariana Çukuru'ndaki Challenger Derinliği","Porto Riko Çukuru","Japonya Çukuru"],e:"Challenger Derinliği, batı Pasifik'teki Mariana Çukuru'nda bulunur ve okyanusların bilinen en derin noktasıdır."}
+}
+},
+{
+id:"geography-hard-002",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"أي مضيق يفصل بين جزيرة سومطرة وشبه جزيرة الملايو؟",o:["مضيق هرمز","مضيق باب المندب","مضيق جبل طارق","مضيق ملقا"],e:"يقع مضيق ملقا بين جزيرة سومطرة وشبه جزيرة الملايو، وهو ممر بحري رئيسي في جنوب شرق آسيا."},
+en:{q:"Which strait separates the island of Sumatra from the Malay Peninsula?",o:["Strait of Hormuz","Bab el-Mandeb Strait","Strait of Gibraltar","Strait of Malacca"],e:"The Strait of Malacca lies between Sumatra and the Malay Peninsula and is a major maritime passage in Southeast Asia."},
+fr:{q:"Quel détroit sépare l'île de Sumatra de la péninsule Malaise ?",o:["Détroit d'Ormuz","Détroit de Bab el-Mandeb","Détroit de Gibraltar","Détroit de Malacca"],e:"Le détroit de Malacca se situe entre Sumatra et la péninsule Malaise. C'est une voie maritime majeure d'Asie du Sud-Est."},
+es:{q:"¿Qué estrecho separa la isla de Sumatra de la península malaya?",o:["Estrecho de Ormuz","Estrecho de Bab el-Mandeb","Estrecho de Gibraltar","Estrecho de Malaca"],e:"El estrecho de Malaca se encuentra entre Sumatra y la península malaya y es una importante ruta marítima del sudeste asiático."},
+de:{q:"Welche Meerenge trennt die Insel Sumatra von der Malaiischen Halbinsel?",o:["Straße von Hormus","Bab al-Mandab-Straße","Straße von Gibraltar","Straße von Malakka"],e:"Die Straße von Malakka liegt zwischen Sumatra und der Malaiischen Halbinsel und ist eine wichtige Schifffahrtsroute in Südostasien."},
+tr:{q:"Sumatra Adası ile Malay Yarımadası'nı hangi boğaz ayırır?",o:["Hürmüz Boğazı","Babülmendep Boğazı","Cebelitarık Boğazı","Malakka Boğazı"],e:"Malakka Boğazı, Sumatra ile Malay Yarımadası arasında yer alır ve Güneydoğu Asya'nın önemli deniz geçitlerinden biridir."}
+}
+},
+{
+id:"geography-hard-003",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم الهضبة الواسعة التي تشغل معظم وسط شبه الجزيرة العربية؟",o:["هضبة نجد","هضبة التبت","هضبة الأناضول","هضبة الدكن"],e:"هضبة نجد تمتد في وسط شبه الجزيرة العربية وتشكل جزءاً واسعاً من المملكة العربية السعودية."},
+en:{q:"What is the name of the extensive plateau occupying much of the center of the Arabian Peninsula?",o:["Najd Plateau","Tibetan Plateau","Anatolian Plateau","Deccan Plateau"],e:"The Najd Plateau extends across central Arabia and occupies a large part of Saudi Arabia."},
+fr:{q:"Comment s'appelle le vaste plateau qui occupe une grande partie du centre de la péninsule Arabique ?",o:["Plateau du Najd","Plateau tibétain","Plateau anatolien","Plateau du Deccan"],e:"Le plateau du Najd s'étend au centre de la péninsule Arabique et couvre une grande partie de l'Arabie saoudite."},
+es:{q:"¿Cómo se llama la extensa meseta que ocupa gran parte del centro de la península arábiga?",o:["Meseta de Najd","Meseta tibetana","Meseta de Anatolia","Meseta del Decán"],e:"La meseta de Najd se extiende por el centro de Arabia y ocupa una gran parte de Arabia Saudita."},
+de:{q:"Wie heißt das ausgedehnte Hochland, das einen großen Teil des Zentrums der Arabischen Halbinsel einnimmt?",o:["Nadschd-Plateau","Tibetisches Plateau","Anatolisches Plateau","Dekkan-Plateau"],e:"Das Nadschd-Plateau erstreckt sich über Zentralarabien und nimmt einen großen Teil Saudi-Arabiens ein."},
+tr:{q:"Arap Yarımadası'nın büyük bölümünün merkezini kaplayan geniş platonun adı nedir?",o:["Necid Platosu","Tibet Platosu","Anadolu Platosu","Dekkan Platosu"],e:"Necid Platosu, Arap Yarımadası'nın merkezinde uzanır ve Suudi Arabistan'ın geniş bir bölümünü kapsar."}
+}
+},
+{
+id:"geography-hard-004",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"أي نهر أوروبي يمر عبر فيينا وبراتيسلافا وبودابست وبلغراد؟",o:["نهر الراين","نهر السين","نهر الدانوب","نهر التايمز"],e:"يمر نهر الدانوب عبر عواصم أوروبية عدة، منها فيينا وبراتيسلافا وبودابست وبلغراد."},
+en:{q:"Which European river flows through Vienna, Bratislava, Budapest, and Belgrade?",o:["Rhine River","Seine River","Danube River","Thames River"],e:"The Danube flows through several European capitals, including Vienna, Bratislava, Budapest, and Belgrade."},
+fr:{q:"Quel fleuve européen traverse Vienne, Bratislava, Budapest et Belgrade ?",o:["Rhin","Seine","Danube","Tamise"],e:"Le Danube traverse plusieurs capitales européennes, notamment Vienne, Bratislava, Budapest et Belgrade."},
+es:{q:"¿Qué río europeo atraviesa Viena, Bratislava, Budapest y Belgrado?",o:["Rin","Sena","Danubio","Támesis"],e:"El Danubio atraviesa varias capitales europeas, entre ellas Viena, Bratislava, Budapest y Belgrado."},
+de:{q:"Welcher europäische Fluss fließt durch Wien, Bratislava, Budapest und Belgrad?",o:["Rhein","Seine","Donau","Themse"],e:"Die Donau fließt durch mehrere europäische Hauptstädte, darunter Wien, Bratislava, Budapest und Belgrad."},
+tr:{q:"Viyana, Bratislava, Budapeşte ve Belgrad'dan geçen Avrupa nehri hangisidir?",o:["Ren Nehri","Seine Nehri","Tuna Nehri","Thames Nehri"],e:"Tuna Nehri, Viyana, Bratislava, Budapeşte ve Belgrad dahil birçok Avrupa başkentinden geçer."}
+}
+},
+{
+id:"geography-hard-005",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم التيار البحري الدافئ الذي يؤثر في مناخ غرب أوروبا؟",o:["تيار لابرادور","تيار الخليج","تيار بنغيلا","تيار بيرو"],e:"تيار الخليج تيار محيطي دافئ ينقل المياه الدافئة من المناطق المدارية في الأطلسي نحو شمال الأطلسي، ويسهم في اعتدال مناخ غرب أوروبا."},
+en:{q:"What is the name of the warm ocean current that influences the climate of Western Europe?",o:["Labrador Current","Gulf Stream","Benguela Current","Peru Current"],e:"The Gulf Stream carries warm water from the tropical Atlantic toward the North Atlantic and contributes to the mild climate of Western Europe."},
+fr:{q:"Quel est le nom du courant océanique chaud qui influence le climat de l'Europe occidentale ?",o:["Courant du Labrador","Gulf Stream","Courant de Benguela","Courant du Pérou"],e:"Le Gulf Stream transporte des eaux chaudes de l'Atlantique tropical vers l'Atlantique Nord et contribue à la douceur du climat de l'Europe occidentale."},
+es:{q:"¿Cómo se llama la corriente oceánica cálida que influye en el clima de Europa occidental?",o:["Corriente de Labrador","Corriente del Golfo","Corriente de Benguela","Corriente de Perú"],e:"La corriente del Golfo transporta aguas cálidas desde el Atlántico tropical hacia el Atlántico Norte y contribuye al clima templado de Europa occidental."},
+de:{q:"Wie heißt die warme Meeresströmung, die das Klima Westeuropas beeinflusst?",o:["Labradorstrom","Golfstrom","Benguelastrom","Perustrom"],e:"Der Golfstrom transportiert warmes Wasser aus dem tropischen Atlantik in Richtung Nordatlantik und trägt zum milden Klima Westeuropas bei."},
+tr:{q:"Batı Avrupa'nın iklimini etkileyen sıcak okyanus akıntısının adı nedir?",o:["Labrador Akıntısı","Golf Akıntısı","Benguela Akıntısı","Peru Akıntısı"],e:"Golf Akıntısı, tropikal Atlantik'ten Kuzey Atlantik'e sıcak su taşır ve Batı Avrupa'nın ılıman iklimine katkıda bulunur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-006",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم أكبر جزيرة في العالم إذا لم تُحسب القارات؟",o:["مدغشقر","بورنيو","غرينلاند","غينيا الجديدة"],e:"غرينلاند هي أكبر جزيرة في العالم، وتبلغ مساحتها نحو 2.16 مليون كيلومتر مربع."},
+en:{q:"What is the largest island in the world, excluding continents?",o:["Madagascar","Borneo","Greenland","New Guinea"],e:"Greenland is the world's largest island, covering about 2.16 million square kilometers."},
+fr:{q:"Quelle est la plus grande île du monde, si l'on exclut les continents ?",o:["Madagascar","Bornéo","Groenland","Nouvelle-Guinée"],e:"Le Groenland est la plus grande île du monde, avec une superficie d'environ 2,16 millions de kilomètres carrés."},
+es:{q:"¿Cuál es la isla más grande del mundo, excluyendo los continentes?",o:["Madagascar","Borneo","Groenlandia","Nueva Guinea"],e:"Groenlandia es la isla más grande del mundo, con una superficie aproximada de 2,16 millones de kilómetros cuadrados."},
+de:{q:"Was ist die größte Insel der Welt, wenn Kontinente nicht mitgezählt werden?",o:["Madagaskar","Borneo","Grönland","Neuguinea"],e:"Grönland ist die größte Insel der Welt und hat eine Fläche von etwa 2,16 Millionen Quadratkilometern."},
+tr:{q:"Kıtalar hariç tutulduğunda dünyanın en büyük adası hangisidir?",o:["Madagaskar","Borneo","Grönland","Yeni Gine"],e:"Grönland, yaklaşık 2,16 milyon kilometrekare yüzölçümüyle dünyanın en büyük adasıdır."}
+}
+},
+{
+id:"geography-hard-007",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"أي دولة تمتلك أطول ساحل بحري في العالم؟",o:["كندا","أستراليا","روسيا","إندونيسيا"],e:"تمتلك كندا أطول خط ساحلي في العالم بسبب امتدادها على المحيط الأطلسي والهادئ والمتجمد الشمالي وكثرة جزرها."},
+en:{q:"Which country has the longest coastline in the world?",o:["Canada","Australia","Russia","Indonesia"],e:"Canada has the world's longest coastline because it borders the Atlantic, Pacific, and Arctic Oceans and has many islands."},
+fr:{q:"Quel pays possède le plus long littoral du monde ?",o:["Canada","Australie","Russie","Indonésie"],e:"Le Canada possède le plus long littoral du monde, bordant les océans Atlantique, Pacifique et Arctique, avec de nombreuses îles."},
+es:{q:"¿Qué país tiene la costa más larga del mundo?",o:["Canadá","Australia","Rusia","Indonesia"],e:"Canadá tiene la costa más larga del mundo porque limita con los océanos Atlántico, Pacífico y Ártico y posee numerosas islas."},
+de:{q:"Welches Land hat die längste Küstenlinie der Welt?",o:["Kanada","Australien","Russland","Indonesien"],e:"Kanada hat die längste Küstenlinie der Welt, da es an den Atlantik, den Pazifik und das Nordpolarmeer grenzt und viele Inseln besitzt."},
+tr:{q:"Dünyanın en uzun kıyı şeridine sahip ülkesi hangisidir?",o:["Kanada","Avustralya","Rusya","Endonezya"],e:"Kanada, Atlas, Pasifik ve Arktik okyanuslarına kıyısı ve çok sayıda adası olduğu için dünyanın en uzun kıyı şeridine sahiptir."}
+}
+},
+{
+id:"geography-hard-008",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم الهضبة التي تُعرف بلقب سقف العالم وتقع في وسط آسيا؟",o:["هضبة إيران","هضبة الأناضول","هضبة منغوليا","هضبة التبت"],e:"تقع هضبة التبت في آسيا الوسطى، وتُعرف بسقف العالم بسبب ارتفاعها الكبير."},
+en:{q:"Which plateau is known as the Roof of the World and lies in Asia?",o:["Iranian Plateau","Anatolian Plateau","Mongolian Plateau","Tibetan Plateau"],e:"The Tibetan Plateau lies in Asia and is known as the Roof of the World because of its great elevation."},
+fr:{q:"Quel plateau est surnommé le Toit du monde et se situe en Asie ?",o:["Plateau iranien","Plateau anatolien","Plateau mongol","Plateau tibétain"],e:"Le plateau tibétain se trouve en Asie et est surnommé le Toit du monde en raison de sa grande altitude."},
+es:{q:"¿Qué meseta recibe el nombre de Techo del Mundo y se encuentra en Asia?",o:["Meseta iraní","Meseta de Anatolia","Meseta de Mongolia","Meseta tibetana"],e:"La meseta tibetana se encuentra en Asia y recibe el nombre de Techo del Mundo por su gran altitud."},
+de:{q:"Welches Hochland wird als Dach der Welt bezeichnet und liegt in Asien?",o:["Iranisches Hochland","Anatolisches Hochland","Mongolisches Plateau","Tibetisches Hochland"],e:"Das Tibetische Hochland liegt in Asien und wird wegen seiner großen Höhe als Dach der Welt bezeichnet."},
+tr:{q:"Asya'da bulunan ve Dünyanın Çatısı olarak bilinen plato hangisidir?",o:["İran Platosu","Anadolu Platosu","Moğolistan Platosu","Tibet Platosu"],e:"Tibet Platosu, yüksek rakımı nedeniyle Dünyanın Çatısı olarak bilinir."}
+}
+},
+{
+id:"geography-hard-009",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"أي نهر يشكل جزءاً كبيراً من الحدود الطبيعية بين الولايات المتحدة والمكسيك؟",o:["نهر كولورادو","نهر ريو غراندي","نهر المسيسيبي","نهر كولومبيا"],e:"يشكل نهر ريو غراندي جزءاً طويلاً من الحدود بين الولايات المتحدة والمكسيك."},
+en:{q:"Which river forms a large part of the natural border between the United States and Mexico?",o:["Colorado River","Rio Grande","Mississippi River","Columbia River"],e:"The Rio Grande forms a long section of the border between the United States and Mexico."},
+fr:{q:"Quel fleuve constitue une grande partie de la frontière naturelle entre les États-Unis et le Mexique ?",o:["Colorado","Rio Grande","Mississippi","Columbia"],e:"Le Rio Grande forme une longue partie de la frontière entre les États-Unis et le Mexique."},
+es:{q:"¿Qué río forma gran parte de la frontera natural entre Estados Unidos y México?",o:["Río Colorado","Río Bravo o Río Grande","Río Misisipi","Río Columbia"],e:"El Río Grande, también llamado Río Bravo, forma una extensa parte de la frontera entre Estados Unidos y México."},
+de:{q:"Welcher Fluss bildet einen großen Teil der natürlichen Grenze zwischen den USA und Mexiko?",o:["Colorado River","Rio Grande","Mississippi","Columbia River"],e:"Der Rio Grande bildet einen langen Abschnitt der Grenze zwischen den Vereinigten Staaten und Mexiko."},
+tr:{q:"ABD ile Meksika arasındaki doğal sınırın büyük bölümünü hangi nehir oluşturur?",o:["Colorado Nehri","Rio Grande Nehri","Mississippi Nehri","Columbia Nehri"],e:"Rio Grande Nehri, ABD ile Meksika arasındaki sınırın uzun bir bölümünü oluşturur."}
+}
+},
+{
+id:"geography-hard-010",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم البحر الذي يفصل بين شبه الجزيرة العربية وشمال شرق أفريقيا؟",o:["البحر الأحمر","بحر العرب","البحر المتوسط","بحر قزوين"],e:"يقع البحر الأحمر بين شبه الجزيرة العربية من الشرق وشمال شرق أفريقيا من الغرب."},
+en:{q:"What is the name of the sea separating the Arabian Peninsula from northeastern Africa?",o:["Red Sea","Arabian Sea","Mediterranean Sea","Caspian Sea"],e:"The Red Sea lies between the Arabian Peninsula to the east and northeastern Africa to the west."},
+fr:{q:"Comment s'appelle la mer qui sépare la péninsule Arabique du nord-est de l'Afrique ?",o:["Mer Rouge","Mer d'Arabie","Mer Méditerranée","Mer Caspienne"],e:"La mer Rouge se situe entre la péninsule Arabique à l'est et le nord-est de l'Afrique à l'ouest."},
+es:{q:"¿Cómo se llama el mar que separa la península arábiga del noreste de África?",o:["Mar Rojo","Mar Arábigo","Mar Mediterráneo","Mar Caspio"],e:"El mar Rojo se encuentra entre la península arábiga al este y el noreste de África al oeste."},
+de:{q:"Wie heißt das Meer, das die Arabische Halbinsel von Nordostafrika trennt?",o:["Rotes Meer","Arabisches Meer","Mittelmeer","Kaspisches Meer"],e:"Das Rote Meer liegt zwischen der Arabischen Halbinsel im Osten und Nordostafrika im Westen."},
+tr:{q:"Arap Yarımadası ile Afrika'nın kuzeydoğusunu ayıran denizin adı nedir?",o:["Kızıldeniz","Umman Denizi","Akdeniz","Hazar Denizi"],e:"Kızıldeniz, doğuda Arap Yarımadası ile batıda Afrika'nın kuzeydoğusu arasında yer alır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-011",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"أي دولة أفريقية لا تطل على البحر وتحيط بها جنوب أفريقيا بالكامل؟",o:["ليسوتو","إسواتيني","ليسوتو","بوتسوانا"],e:"ليسوتو دولة حبيسة تحيط بها جنوب أفريقيا من جميع الجهات، وهي من الدول القليلة المحاطة بالكامل بدولة واحدة."},
+en:{q:"Which landlocked African country is completely surrounded by South Africa?",o:["Namibia","Eswatini","Lesotho","Botswana"],e:"Lesotho is a landlocked country entirely surrounded by South Africa."},
+fr:{q:"Quel pays africain enclavé est entièrement entouré par l'Afrique du Sud ?",o:["Namibie","Eswatini","Lesotho","Botswana"],e:"Le Lesotho est un pays enclavé entièrement entouré par l'Afrique du Sud."},
+es:{q:"¿Qué país africano sin litoral está completamente rodeado por Sudáfrica?",o:["Namibia","Esuatini","Lesoto","Botsuana"],e:"Lesoto es un país sin litoral completamente rodeado por Sudáfrica."},
+de:{q:"Welcher Binnenstaat Afrikas ist vollständig von Südafrika umgeben?",o:["Namibia","Eswatini","Lesotho","Botswana"],e:"Lesotho ist ein Binnenstaat, der vollständig von Südafrika umgeben ist."},
+tr:{q:"Afrika'da denize kıyısı olmayan ve tamamen Güney Afrika ile çevrili ülke hangisidir?",o:["Namibya","Esvatini","Lesotho","Botsvana"],e:"Lesotho, tamamen Güney Afrika tarafından çevrelenmiş denize kıyısı olmayan bir ülkedir."}
+}
+},
+{
+id:"geography-hard-012",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم المضيق الذي يربط البحر الأسود ببحر مرمرة؟",o:["مضيق البوسفور","مضيق الدردنيل","مضيق جبل طارق","مضيق ملقا"],e:"يربط مضيق البوسفور البحر الأسود ببحر مرمرة ويمر عبر مدينة إسطنبول."},
+en:{q:"What is the name of the strait connecting the Black Sea to the Sea of Marmara?",o:["Bosphorus Strait","Dardanelles Strait","Strait of Gibraltar","Strait of Malacca"],e:"The Bosphorus connects the Black Sea to the Sea of Marmara and passes through Istanbul."},
+fr:{q:"Comment s'appelle le détroit qui relie la mer Noire à la mer de Marmara ?",o:["Détroit du Bosphore","Détroit des Dardanelles","Détroit de Gibraltar","Détroit de Malacca"],e:"Le Bosphore relie la mer Noire à la mer de Marmara et traverse Istanbul."},
+es:{q:"¿Cómo se llama el estrecho que conecta el mar Negro con el mar de Mármara?",o:["Estrecho del Bósforo","Estrecho de los Dardanelos","Estrecho de Gibraltar","Estrecho de Malaca"],e:"El Bósforo conecta el mar Negro con el mar de Mármara y atraviesa Estambul."},
+de:{q:"Wie heißt die Meerenge, die das Schwarze Meer mit dem Marmarameer verbindet?",o:["Bosporus","Dardanellen","Straße von Gibraltar","Straße von Malakka"],e:"Der Bosporus verbindet das Schwarze Meer mit dem Marmarameer und verläuft durch Istanbul."},
+tr:{q:"Karadeniz'i Marmara Denizi'ne bağlayan boğazın adı nedir?",o:["İstanbul Boğazı","Çanakkale Boğazı","Cebelitarık Boğazı","Malakka Boğazı"],e:"İstanbul Boğazı, Karadeniz'i Marmara Denizi'ne bağlar ve İstanbul şehrinden geçer."}
+}
+},
+{
+id:"geography-hard-013",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم الصحراء التي تمتد عبر أجزاء من منغوليا وشمال الصين؟",o:["الصحراء العربية","صحراء غوبي","صحراء كالاهاري","صحراء أتاكاما"],e:"تمتد صحراء غوبي في جنوب منغوليا وشمال الصين، وهي من أكبر الصحارى في آسيا."},
+en:{q:"What is the name of the desert extending across parts of Mongolia and northern China?",o:["Arabian Desert","Gobi Desert","Kalahari Desert","Atacama Desert"],e:"The Gobi Desert extends across southern Mongolia and northern China and is one of Asia's largest deserts."},
+fr:{q:"Comment s'appelle le désert qui s'étend sur certaines régions de la Mongolie et du nord de la Chine ?",o:["Désert d'Arabie","Désert de Gobi","Désert du Kalahari","Désert d'Atacama"],e:"Le désert de Gobi s'étend dans le sud de la Mongolie et le nord de la Chine. C'est l'un des plus grands déserts d'Asie."},
+es:{q:"¿Cómo se llama el desierto que se extiende por partes de Mongolia y el norte de China?",o:["Desierto Arábigo","Desierto de Gobi","Desierto del Kalahari","Desierto de Atacama"],e:"El desierto de Gobi se extiende por el sur de Mongolia y el norte de China y es uno de los mayores desiertos de Asia."},
+de:{q:"Wie heißt die Wüste, die sich über Teile der Mongolei und Nordchinas erstreckt?",o:["Arabische Wüste","Gobi-Wüste","Kalahari-Wüste","Atacama-Wüste"],e:"Die Gobi-Wüste erstreckt sich über die südliche Mongolei und den Norden Chinas und gehört zu den größten Wüsten Asiens."},
+tr:{q:"Moğolistan'ın bazı bölgeleri ve Çin'in kuzeyine yayılan çölün adı nedir?",o:["Arap Çölü","Gobi Çölü","Kalahari Çölü","Atacama Çölü"],e:"Gobi Çölü, Moğolistan'ın güneyine ve Çin'in kuzeyine yayılır ve Asya'nın en büyük çöllerinden biridir."}
+}
+},
+{
+id:"geography-hard-014",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"أي سلسلة جبلية تُعد الحد الطبيعي التقليدي بين أوروبا وآسيا؟",o:["جبال الألب","جبال الأنديز","جبال الأطلس","جبال الأورال"],e:"تُعد جبال الأورال جزءاً أساسياً من الحد الجغرافي التقليدي الفاصل بين قارتي أوروبا وآسيا."},
+en:{q:"Which mountain range is traditionally considered a natural boundary between Europe and Asia?",o:["Alps","Andes","Atlas Mountains","Ural Mountains"],e:"The Ural Mountains form a major part of the traditional geographical boundary between Europe and Asia."},
+fr:{q:"Quelle chaîne de montagnes est traditionnellement considérée comme une frontière naturelle entre l'Europe et l'Asie ?",o:["Alpes","Andes","Atlas","Oural"],e:"Les monts Oural constituent une partie importante de la frontière géographique traditionnelle entre l'Europe et l'Asie."},
+es:{q:"¿Qué cordillera se considera tradicionalmente una frontera natural entre Europa y Asia?",o:["Alpes","Andes","Montes Atlas","Montes Urales"],e:"Los montes Urales forman una parte importante de la frontera geográfica tradicional entre Europa y Asia."},
+de:{q:"Welches Gebirge gilt traditionell als natürliche Grenze zwischen Europa und Asien?",o:["Alpen","Anden","Atlasgebirge","Uralgebirge"],e:"Das Uralgebirge bildet einen wichtigen Teil der traditionellen geografischen Grenze zwischen Europa und Asien."},
+tr:{q:"Avrupa ile Asya arasında geleneksel doğal sınır kabul edilen dağ sırası hangisidir?",o:["Alpler","And Dağları","Atlas Dağları","Ural Dağları"],e:"Ural Dağları, Avrupa ile Asya arasındaki geleneksel coğrafi sınırın önemli bir bölümünü oluşturur."}
+}
+},
+{
+id:"geography-hard-015",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم البحيرة التي تُعد أعمق بحيرة للمياه العذبة في العالم؟",o:["بحيرة سوبيريور","بحيرة تنجانيقا","بحيرة بايكال","بحيرة فيكتوريا"],e:"تقع بحيرة بايكال في سيبيريا بروسيا، ويبلغ عمقها الأقصى نحو 1642 متراً، مما يجعلها أعمق بحيرة للمياه العذبة في العالم."},
+en:{q:"Which lake is the deepest freshwater lake in the world?",o:["Lake Superior","Lake Tanganyika","Lake Baikal","Lake Victoria"],e:"Lake Baikal in Siberia, Russia, reaches a maximum depth of about 1,642 meters, making it the world's deepest freshwater lake."},
+fr:{q:"Quel lac est le lac d'eau douce le plus profond du monde ?",o:["Lac Supérieur","Lac Tanganyika","Lac Baïkal","Lac Victoria"],e:"Le lac Baïkal, situé en Sibérie en Russie, atteint une profondeur maximale d'environ 1 642 mètres et est le lac d'eau douce le plus profond du monde."},
+es:{q:"¿Qué lago es el más profundo de agua dulce del mundo?",o:["Lago Superior","Lago Tanganica","Lago Baikal","Lago Victoria"],e:"El lago Baikal, situado en Siberia (Rusia), alcanza unos 1.642 metros de profundidad máxima y es el lago de agua dulce más profundo del mundo."},
+de:{q:"Welcher See ist der tiefste Süßwassersee der Welt?",o:["Oberer See","Tanganjikasee","Baikalsee","Victoriasee"],e:"Der Baikalsee in Sibirien erreicht eine maximale Tiefe von etwa 1.642 Metern und ist der tiefste Süßwassersee der Welt."},
+tr:{q:"Dünyanın en derin tatlı su gölü hangisidir?",o:["Superior Gölü","Tanganika Gölü","Baykal Gölü","Victoria Gölü"],e:"Rusya'nın Sibirya bölgesindeki Baykal Gölü yaklaşık 1.642 metre maksimum derinliğe ulaşır ve dünyanın en derin tatlı su gölüdür."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-016",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"أي دولة تمتد أراضيها عبر قارتي أوروبا وآسيا وتقع عاصمتها في الجزء الأوروبي؟",o:["روسيا","تركيا","كازاخستان","أذربيجان"],e:"تركيا دولة عابرة للقارات، ويقع جزء صغير منها في أوروبا والجزء الأكبر في آسيا، وعاصمتها أنقرة في الجانب الآسيوي."},
+en:{q:"Which transcontinental country has its capital located in the Asian part of its territory?",o:["Russia","Turkey","Kazakhstan","Azerbaijan"],e:"Turkey spans Europe and Asia, but Ankara, its capital, is located in the Asian part of the country."},
+fr:{q:"Quel pays transcontinental possède une capitale située dans la partie asiatique de son territoire ?",o:["Russie","Turquie","Kazakhstan","Azerbaïdjan"],e:"La Turquie s'étend sur l'Europe et l'Asie, mais Ankara, sa capitale, se trouve dans la partie asiatique du pays."},
+es:{q:"¿Qué país transcontinental tiene su capital situada en la parte asiática de su territorio?",o:["Rusia","Turquía","Kazajistán","Azerbaiyán"],e:"Turquía se extiende por Europa y Asia, pero Ankara, su capital, está situada en la parte asiática del país."},
+de:{q:"Welches transkontinentale Land hat seine Hauptstadt im asiatischen Teil seines Staatsgebiets?",o:["Russland","Türkei","Kasachstan","Aserbaidschan"],e:"Die Türkei erstreckt sich über Europa und Asien, aber ihre Hauptstadt Ankara liegt im asiatischen Teil des Landes."},
+tr:{q:"Toprakları Avrupa ve Asya'ya yayılan, başkenti Asya bölümünde bulunan ülke hangisidir?",o:["Rusya","Türkiye","Kazakistan","Azerbaycan"],e:"Türkiye Avrupa ve Asya'da topraklara sahiptir; başkenti Ankara ise ülkenin Asya bölümünde yer alır."}
+}
+},
+{
+id:"geography-hard-017",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم النهر الذي يُعد أطول أنهار أوروبا؟",o:["الدانوب","الراين","النيفا","الفولغا"],e:"نهر الفولغا هو أطول نهر في أوروبا، ويجري بالكامل تقريباً داخل روسيا قبل أن يصب في بحر قزوين."},
+en:{q:"What is the longest river in Europe?",o:["Danube","Rhine","Neva","Volga"],e:"The Volga is Europe's longest river. It flows almost entirely within Russia before emptying into the Caspian Sea."},
+fr:{q:"Quel est le plus long fleuve d'Europe ?",o:["Danube","Rhin","Neva","Volga"],e:"La Volga est le plus long fleuve d'Europe. Elle coule presque entièrement en Russie avant de se jeter dans la mer Caspienne."},
+es:{q:"¿Cuál es el río más largo de Europa?",o:["Danubio","Rin","Neva","Volga"],e:"El Volga es el río más largo de Europa. Discurre casi por completo por Rusia antes de desembocar en el mar Caspio."},
+de:{q:"Welcher Fluss ist der längste Europas?",o:["Donau","Rhein","Newa","Wolga"],e:"Die Wolga ist Europas längster Fluss. Sie fließt fast vollständig durch Russland und mündet ins Kaspische Meer."},
+tr:{q:"Avrupa'nın en uzun nehri hangisidir?",o:["Tuna","Ren","Neva","Volga"],e:"Volga, Avrupa'nın en uzun nehridir. Neredeyse tamamen Rusya'dan geçerek Hazar Denizi'ne dökülür."}
+}
+},
+{
+id:"geography-hard-018",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"أي دولة أفريقية تضم بحيرة تشاد ضمن أراضيها؟",o:["تشاد","السنغال","ناميبيا","موزمبيق"],e:"تقع بحيرة تشاد في منطقة الساحل الأفريقي، وتحدها تشاد والنيجر ونيجيريا والكاميرون."},
+en:{q:"Which African country shares its name with Lake Chad and contains part of the lake within its territory?",o:["Chad","Senegal","Namibia","Mozambique"],e:"Lake Chad lies in the Sahel region and is bordered by Chad, Niger, Nigeria, and Cameroon."},
+fr:{q:"Quel pays africain partage son nom avec le lac Tchad et possède une partie du lac sur son territoire ?",o:["Tchad","Sénégal","Namibie","Mozambique"],e:"Le lac Tchad se trouve dans la région du Sahel et borde le Tchad, le Niger, le Nigeria et le Cameroun."},
+es:{q:"¿Qué país africano comparte su nombre con el lago Chad y tiene parte del lago dentro de su territorio?",o:["Chad","Senegal","Namibia","Mozambique"],e:"El lago Chad se encuentra en la región del Sahel y limita con Chad, Níger, Nigeria y Camerún."},
+de:{q:"Welches afrikanische Land teilt seinen Namen mit dem Tschadsee und besitzt einen Teil des Sees in seinem Staatsgebiet?",o:["Tschad","Senegal","Namibia","Mosambik"],e:"Der Tschadsee liegt in der Sahelzone und grenzt an Tschad, Niger, Nigeria und Kamerun."},
+tr:{q:"Çad Gölü ile aynı adı taşıyan ve gölün bir bölümünü topraklarında bulunduran Afrika ülkesi hangisidir?",o:["Çad","Senegal","Namibya","Mozambik"],e:"Çad Gölü, Sahel bölgesinde yer alır ve Çad, Nijer, Nijerya ile Kamerun'a kıyısı vardır."}
+}
+},
+{
+id:"geography-hard-019",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم القناة المائية التي تربط البحر المتوسط بالبحر الأحمر؟",o:["قناة بنما","قناة كورنث","قناة السويس","قناة كيل"],e:"تقع قناة السويس في مصر وتربط البحر المتوسط بالبحر الأحمر، وتُعد ممراً مهماً للتجارة البحرية العالمية."},
+en:{q:"What is the name of the waterway connecting the Mediterranean Sea to the Red Sea?",o:["Panama Canal","Corinth Canal","Suez Canal","Kiel Canal"],e:"The Suez Canal in Egypt connects the Mediterranean Sea to the Red Sea and is a major route for global maritime trade."},
+fr:{q:"Comment s'appelle le canal qui relie la mer Méditerranée à la mer Rouge ?",o:["Canal de Panama","Canal de Corinthe","Canal de Suez","Canal de Kiel"],e:"Le canal de Suez, en Égypte, relie la mer Méditerranée à la mer Rouge et constitue une voie majeure du commerce maritime mondial."},
+es:{q:"¿Cómo se llama el canal que conecta el mar Mediterráneo con el mar Rojo?",o:["Canal de Panamá","Canal de Corinto","Canal de Suez","Canal de Kiel"],e:"El canal de Suez, en Egipto, conecta el mar Mediterráneo con el mar Rojo y es una ruta importante del comercio marítimo mundial."},
+de:{q:"Wie heißt der Kanal, der das Mittelmeer mit dem Roten Meer verbindet?",o:["Panamakanal","Kanal von Korinth","Suezkanal","Nord-Ostsee-Kanal"],e:"Der Suezkanal in Ägypten verbindet das Mittelmeer mit dem Roten Meer und ist eine wichtige Route des Welthandels."},
+tr:{q:"Akdeniz'i Kızıldeniz'e bağlayan su yolunun adı nedir?",o:["Panama Kanalı","Korint Kanalı","Süveyş Kanalı","Kiel Kanalı"],e:"Mısır'daki Süveyş Kanalı, Akdeniz'i Kızıldeniz'e bağlar ve dünya deniz ticareti için önemli bir geçittir."}
+}
+},
+{
+id:"geography-hard-020",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"أي دولة تُعد أكبر دولة غير ساحلية في العالم من حيث المساحة؟",o:["منغوليا","كازاخستان","تشاد","بوليفيا"],e:"كازاخستان هي أكبر دولة حبيسة في العالم من حيث المساحة، إذ لا تمتلك منفذاً مباشراً إلى المحيطات."},
+en:{q:"Which country is the world's largest landlocked country by area?",o:["Mongolia","Kazakhstan","Chad","Bolivia"],e:"Kazakhstan is the world's largest landlocked country by area, with no direct access to the oceans."},
+fr:{q:"Quel pays est le plus grand pays enclavé du monde par sa superficie ?",o:["Mongolie","Kazakhstan","Tchad","Bolivie"],e:"Le Kazakhstan est le plus grand pays enclavé du monde par sa superficie et ne possède aucun accès direct aux océans."},
+es:{q:"¿Qué país es el mayor país sin litoral del mundo por superficie?",o:["Mongolia","Kazajistán","Chad","Bolivia"],e:"Kazajistán es el mayor país sin litoral del mundo por superficie y no tiene acceso directo a los océanos."},
+de:{q:"Welches Land ist flächenmäßig der größte Binnenstaat der Welt?",o:["Mongolei","Kasachstan","Tschad","Bolivien"],e:"Kasachstan ist flächenmäßig der größte Binnenstaat der Welt und hat keinen direkten Zugang zu den Ozeanen."},
+tr:{q:"Yüzölçümü bakımından dünyanın en büyük denize kıyısı olmayan ülkesi hangisidir?",o:["Moğolistan","Kazakistan","Çad","Bolivya"],e:"Kazakistan, yüzölçümü bakımından dünyanın en büyük denize kıyısı olmayan ülkesidir ve okyanuslara doğrudan erişimi yoktur."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-021",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم السلسلة الجبلية التي تمتد على طول الساحل الغربي لأمريكا الجنوبية؟",o:["جبال الروكي","جبال الألب","جبال الهيمالايا","جبال الأنديز"],e:"تمتد جبال الأنديز على طول الجانب الغربي من أمريكا الجنوبية، وهي أطول سلسلة جبلية قارية في العالم."},
+en:{q:"Which mountain range extends along the western coast of South America?",o:["Rocky Mountains","Alps","Himalayas","Andes"],e:"The Andes extend along the western side of South America and are the world's longest continental mountain range."},
+fr:{q:"Quelle chaîne de montagnes s'étend le long de la côte occidentale de l'Amérique du Sud ?",o:["Montagnes Rocheuses","Alpes","Himalaya","Andes"],e:"Les Andes s'étendent le long de la partie occidentale de l'Amérique du Sud et constituent la plus longue chaîne montagneuse continentale du monde."},
+es:{q:"¿Qué cordillera se extiende a lo largo de la costa occidental de América del Sur?",o:["Montañas Rocosas","Alpes","Himalaya","Andes"],e:"Los Andes se extienden por el lado occidental de América del Sur y constituyen la cordillera continental más larga del mundo."},
+de:{q:"Welches Gebirge erstreckt sich entlang der Westküste Südamerikas?",o:["Rocky Mountains","Alpen","Himalaya","Anden"],e:"Die Anden erstrecken sich entlang der Westseite Südamerikas und sind die längste Gebirgskette auf einem Kontinent."},
+tr:{q:"Güney Amerika'nın batı kıyısı boyunca uzanan dağ sırası hangisidir?",o:["Kayalık Dağlar","Alpler","Himalayalar","And Dağları"],e:"And Dağları, Güney Amerika'nın batı tarafı boyunca uzanır ve dünyanın kıtalar üzerindeki en uzun dağ sırasıdır."}
+}
+},
+{
+id:"geography-hard-022",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"أي نهر يمر عبر مدينة بغداد؟",o:["نهر دجلة","نهر الفرات","نهر الأردن","نهر النيل"],e:"تقع بغداد على ضفاف نهر دجلة في العراق، وهو أحد النهرين الرئيسيين في بلاد الرافدين."},
+en:{q:"Which river flows through the city of Baghdad?",o:["Tigris River","Euphrates River","Jordan River","Nile River"],e:"Baghdad lies on the banks of the Tigris River in Iraq, one of the two major rivers of Mesopotamia."},
+fr:{q:"Quel fleuve traverse la ville de Bagdad ?",o:["Tigre","Euphrate","Jourdain","Nil"],e:"Bagdad est située sur les rives du Tigre en Irak, l'un des deux grands fleuves de la Mésopotamie."},
+es:{q:"¿Qué río atraviesa la ciudad de Bagdad?",o:["Río Tigris","Río Éufrates","Río Jordán","Río Nilo"],e:"Bagdad está situada a orillas del río Tigris, en Irak, uno de los dos grandes ríos de Mesopotamia."},
+de:{q:"Welcher Fluss fließt durch die Stadt Bagdad?",o:["Tigris","Euphrat","Jordan","Nil"],e:"Bagdad liegt am Ufer des Tigris im Irak, einem der beiden großen Flüsse Mesopotamiens."},
+tr:{q:"Bağdat şehrinden hangi nehir geçer?",o:["Dicle Nehri","Fırat Nehri","Ürdün Nehri","Nil Nehri"],e:"Bağdat, Mezopotamya'nın iki büyük nehrinden biri olan Dicle Nehri'nin kıyısında yer alır."}
+}
+},
+{
+id:"geography-hard-023",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم الهضبة الواسعة التي تشغل معظم شبه جزيرة الدكن في الهند؟",o:["هضبة التبت","هضبة نجد","هضبة الأناضول","هضبة الدكن"],e:"تقع هضبة الدكن في جنوب الهند وتشغل مساحة واسعة من شبه جزيرة الدكن."},
+en:{q:"What is the name of the extensive plateau occupying much of the Deccan region of India?",o:["Tibetan Plateau","Najd Plateau","Anatolian Plateau","Deccan Plateau"],e:"The Deccan Plateau lies in southern India and covers a large part of the Deccan region."},
+fr:{q:"Comment s'appelle le vaste plateau qui occupe une grande partie de la région du Deccan en Inde ?",o:["Plateau tibétain","Plateau du Najd","Plateau anatolien","Plateau du Deccan"],e:"Le plateau du Deccan se trouve dans le sud de l'Inde et couvre une grande partie de cette région."},
+es:{q:"¿Cómo se llama la extensa meseta que ocupa gran parte de la región del Decán en India?",o:["Meseta tibetana","Meseta de Najd","Meseta de Anatolia","Meseta del Decán"],e:"La meseta del Decán se encuentra en el sur de la India y ocupa una gran parte de esa región."},
+de:{q:"Wie heißt das ausgedehnte Hochland, das einen großen Teil der Dekkan-Region in Indien einnimmt?",o:["Tibetisches Plateau","Nadschd-Plateau","Anatolisches Plateau","Dekkan-Plateau"],e:"Das Dekkan-Plateau liegt im Süden Indiens und nimmt einen großen Teil dieser Region ein."},
+tr:{q:"Hindistan'daki Dekkan bölgesinin büyük bölümünü kaplayan geniş platonun adı nedir?",o:["Tibet Platosu","Necid Platosu","Anadolu Platosu","Dekkan Platosu"],e:"Dekkan Platosu, Hindistan'ın güneyinde bulunur ve Dekkan bölgesinin geniş bir bölümünü kaplar."}
+}
+},
+{
+id:"geography-hard-024",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"أي مضيق يفصل بين جزيرة تسمانيا والبر الرئيسي لأستراليا؟",o:["مضيق توريس","مضيق باس","مضيق ماجلان","مضيق بيرينغ"],e:"يقع مضيق باس بين جزيرة تسمانيا والساحل الجنوبي الشرقي للبر الرئيسي الأسترالي."},
+en:{q:"Which strait separates Tasmania from mainland Australia?",o:["Torres Strait","Bass Strait","Strait of Magellan","Bering Strait"],e:"Bass Strait lies between Tasmania and the southeastern coast of mainland Australia."},
+fr:{q:"Quel détroit sépare la Tasmanie de l'Australie continentale ?",o:["Détroit de Torres","Détroit de Bass","Détroit de Magellan","Détroit de Béring"],e:"Le détroit de Bass se situe entre la Tasmanie et la côte sud-est de l'Australie continentale."},
+es:{q:"¿Qué estrecho separa Tasmania de la Australia continental?",o:["Estrecho de Torres","Estrecho de Bass","Estrecho de Magallanes","Estrecho de Bering"],e:"El estrecho de Bass se encuentra entre Tasmania y la costa sureste de la Australia continental."},
+de:{q:"Welche Meerenge trennt Tasmanien vom australischen Festland?",o:["Torres-Straße","Bass-Straße","Magellanstraße","Beringstraße"],e:"Die Bass-Straße liegt zwischen Tasmanien und der Südostküste des australischen Festlands."},
+tr:{q:"Tasmanya'yı Avustralya ana karasından hangi boğaz ayırır?",o:["Torres Boğazı","Bass Boğazı","Macellan Boğazı","Bering Boğazı"],e:"Bass Boğazı, Tasmanya ile Avustralya ana karasının güneydoğu kıyısı arasında yer alır."}
+}
+},
+{
+id:"geography-hard-025",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم البحر الداخلي الذي يقع بين أوروبا وآسيا وتحده روسيا وكازاخستان وإيران وأذربيجان وتركمانستان؟",o:["البحر الأسود","البحر الأحمر","بحر آرال","بحر قزوين"],e:"بحر قزوين هو أكبر مسطح مائي داخلي مغلق في العالم، وتطل عليه خمس دول هي روسيا وكازاخستان وإيران وأذربيجان وتركمانستان."},
+en:{q:"What is the name of the inland body of water bordered by Russia, Kazakhstan, Iran, Azerbaijan, and Turkmenistan?",o:["Black Sea","Red Sea","Aral Sea","Caspian Sea"],e:"The Caspian Sea is the world's largest enclosed inland body of water and is bordered by five countries: Russia, Kazakhstan, Iran, Azerbaijan, and Turkmenistan."},
+fr:{q:"Comment s'appelle la mer intérieure bordée par la Russie, le Kazakhstan, l'Iran, l'Azerbaïdjan et le Turkménistan ?",o:["Mer Noire","Mer Rouge","Mer d'Aral","Mer Caspienne"],e:"La mer Caspienne est la plus grande étendue d'eau intérieure fermée du monde. Elle est bordée par cinq pays."},
+es:{q:"¿Cómo se llama el mar interior que limita con Rusia, Kazajistán, Irán, Azerbaiyán y Turkmenistán?",o:["Mar Negro","Mar Rojo","Mar de Aral","Mar Caspio"],e:"El mar Caspio es la mayor masa de agua interior cerrada del mundo y limita con cinco países."},
+de:{q:"Wie heißt das Binnenmeer, an das Russland, Kasachstan, Iran, Aserbaidschan und Turkmenistan grenzen?",o:["Schwarzes Meer","Rotes Meer","Aralsee","Kaspisches Meer"],e:"Das Kaspische Meer ist das größte abgeschlossene Binnengewässer der Welt und grenzt an fünf Staaten."},
+tr:{q:"Rusya, Kazakistan, İran, Azerbaycan ve Türkmenistan'ın kıyısında bulunduğu iç denizin adı nedir?",o:["Karadeniz","Kızıldeniz","Aral Gölü","Hazar Denizi"],e:"Hazar Denizi, dünyanın en büyük kapalı iç su kütlesidir ve beş ülkeye kıyısı vardır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-026",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم الممر الجبلي الذي يربط أفغانستان بباكستان عبر جبال هندوكوش؟",o:["ممر خيبر","ممر واخان","ممر بولان","ممر سالانغ"],e:"ممر خيبر يربط منطقة بيشاور في باكستان بشرق أفغانستان عبر جبال سبين غر."},
+en:{q:"What is the name of the historic mountain pass connecting Pakistan with Afghanistan?",o:["Khyber Pass","Wakhan Corridor","Bolan Pass","Salang Pass"],e:"The Khyber Pass connects the Peshawar region of Pakistan with eastern Afghanistan through the Spin Ghar mountains."},
+fr:{q:"Quel est le nom du célèbre col montagneux reliant le Pakistan à l'Afghanistan ?",o:["Col de Khyber","Corridor du Wakhan","Col de Bolan","Col de Salang"],e:"Le col de Khyber relie la région de Peshawar au Pakistan à l'est de l'Afghanistan."},
+es:{q:"¿Cómo se llama el histórico paso montañoso que conecta Pakistán con Afganistán?",o:["Paso de Khyber","Corredor de Wakhan","Paso de Bolan","Paso de Salang"],e:"El paso de Khyber conecta la región de Peshawar, en Pakistán, con el este de Afganistán."},
+de:{q:"Wie heißt der historische Gebirgspass, der Pakistan mit Afghanistan verbindet?",o:["Khyberpass","Wakhan-Korridor","Bolanpass","Salangpass"],e:"Der Khyberpass verbindet die Region Peschawar in Pakistan mit dem Osten Afghanistans."},
+tr:{q:"Pakistan ile Afganistan'ı birbirine bağlayan tarihi dağ geçidinin adı nedir?",o:["Hayber Geçidi","Vahan Koridoru","Bolan Geçidi","Salang Geçidi"],e:"Hayber Geçidi, Pakistan'daki Peşaver bölgesini Afganistan'ın doğusuna bağlar."}
+}
+},
+{
+id:"geography-hard-027",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم النهر الذي يشكل جزءاً من الحدود بين ألمانيا وبولندا؟",o:["نهر الراين","نهر الدانوب","نهر أودر","نهر السين"],e:"يشكل نهر أودر، مع نهر نيسه، جزءاً كبيراً من الحدود الحالية بين ألمانيا وبولندا."},
+en:{q:"Which river forms part of the border between Germany and Poland?",o:["Rhine River","Danube River","Oder River","Seine River"],e:"The Oder River, together with the Neisse River, forms much of the present border between Germany and Poland."},
+fr:{q:"Quel fleuve forme une partie de la frontière entre l'Allemagne et la Pologne ?",o:["Rhin","Danube","Oder","Seine"],e:"L'Oder, avec la Neisse, forme une grande partie de la frontière actuelle entre l'Allemagne et la Pologne."},
+es:{q:"¿Qué río forma parte de la frontera entre Alemania y Polonia?",o:["Rin","Danubio","Óder","Sena"],e:"El río Óder, junto con el Neisse, forma gran parte de la frontera actual entre Alemania y Polonia."},
+de:{q:"Welcher Fluss bildet einen Teil der Grenze zwischen Deutschland und Polen?",o:["Rhein","Donau","Oder","Seine"],e:"Die Oder bildet zusammen mit der Neiße einen großen Teil der heutigen Grenze zwischen Deutschland und Polen."},
+tr:{q:"Almanya ile Polonya arasındaki sınırın bir bölümünü hangi nehir oluşturur?",o:["Ren Nehri","Tuna Nehri","Oder Nehri","Seine Nehri"],e:"Oder Nehri, Neisse Nehri ile birlikte Almanya ile Polonya arasındaki bugünkü sınırın büyük bölümünü oluşturur."}
+}
+},
+{
+id:"geography-hard-028",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"أي مضيق يصل البحر الأسود ببحر مرمرة؟",o:["البوسفور","الدردنيل","هرمز","باب المندب"],e:"مضيق البوسفور يصل البحر الأسود ببحر مرمرة، بينما يصل مضيق الدردنيل بحر مرمرة ببحر إيجة."},
+en:{q:"Which strait connects the Black Sea to the Sea of Marmara?",o:["Bosphorus","Dardanelles","Hormuz","Bab el-Mandeb"],e:"The Bosphorus connects the Black Sea to the Sea of Marmara, while the Dardanelles connects the Sea of Marmara to the Aegean Sea."},
+fr:{q:"Quel détroit relie la mer Noire à la mer de Marmara ?",o:["Bosphore","Dardanelles","Ormuz","Bab el-Mandeb"],e:"Le Bosphore relie la mer Noire à la mer de Marmara, tandis que les Dardanelles relient la mer de Marmara à la mer Égée."},
+es:{q:"¿Qué estrecho conecta el mar Negro con el mar de Mármara?",o:["Bósforo","Dardanelos","Ormuz","Bab el-Mandeb"],e:"El Bósforo conecta el mar Negro con el mar de Mármara, mientras que los Dardanelos conectan este último con el mar Egeo."},
+de:{q:"Welche Meerenge verbindet das Schwarze Meer mit dem Marmarameer?",o:["Bosporus","Dardanellen","Hormus","Bab al-Mandab"],e:"Der Bosporus verbindet das Schwarze Meer mit dem Marmarameer. Die Dardanellen verbinden das Marmarameer mit der Ägäis."},
+tr:{q:"Karadeniz'i Marmara Denizi'ne bağlayan boğaz hangisidir?",o:["İstanbul Boğazı","Çanakkale Boğazı","Hürmüz Boğazı","Babülmendep Boğazı"],e:"İstanbul Boğazı Karadeniz'i Marmara Denizi'ne bağlar; Çanakkale Boğazı ise Marmara Denizi'ni Ege Denizi'ne bağlar."}
+}
+},
+{
+id:"geography-hard-029",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم أخفض نقطة مكشوفة على سطح اليابسة في العالم؟",o:["وادي الموت","بحيرة عسل","منخفض تورفان","شاطئ البحر الميت"],e:"يقع شاطئ البحر الميت على ارتفاع يقارب 430 متراً تحت مستوى سطح البحر، وهو أخفض نقطة مكشوفة على اليابسة."},
+en:{q:"What is the lowest exposed point on Earth's land surface?",o:["Death Valley","Lake Assal","Turpan Depression","Shore of the Dead Sea"],e:"The shore of the Dead Sea lies about 430 meters below sea level and is the lowest exposed point on land."},
+fr:{q:"Quel est le point émergé le plus bas de la surface terrestre ?",o:["Vallée de la Mort","Lac Assal","Dépression de Tourfan","Rivage de la mer Morte"],e:"Le rivage de la mer Morte se situe à environ 430 mètres sous le niveau de la mer et constitue le point émergé le plus bas des terres."},
+es:{q:"¿Cuál es el punto terrestre expuesto más bajo de la superficie de la Tierra?",o:["Valle de la Muerte","Lago Assal","Depresión de Turfán","Orilla del mar Muerto"],e:"La orilla del mar Muerto se encuentra aproximadamente a 430 metros bajo el nivel del mar y es el punto terrestre expuesto más bajo."},
+de:{q:"Was ist der tiefste frei zugängliche Punkt der Landoberfläche der Erde?",o:["Death Valley","Assalsee","Turfan-Senke","Ufer des Toten Meeres"],e:"Das Ufer des Toten Meeres liegt etwa 430 Meter unter dem Meeresspiegel und ist der tiefste frei zugängliche Punkt an Land."},
+tr:{q:"Dünya kara yüzeyinin deniz seviyesinin üzerindeki en alçak noktası neresidir?",o:["Ölüm Vadisi","Assal Gölü","Turfan Çöküntüsü","Ölü Deniz kıyısı"],e:"Ölü Deniz kıyısı deniz seviyesinin yaklaşık 430 metre altındadır ve karadaki en alçak açık noktadır."}
+}
+},
+{
+id:"geography-hard-030",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"أي دولة تمتلك إقليم كالينينغراد المنفصل جغرافياً عن بقية أراضيها؟",o:["بيلاروسيا","روسيا","ليتوانيا","بولندا"],e:"كالينينغراد إقليم روسي يقع على بحر البلطيق بين بولندا وليتوانيا، ومنفصل عن بقية الأراضي الروسية."},
+en:{q:"Which country owns the geographically separated exclave of Kaliningrad?",o:["Belarus","Russia","Lithuania","Poland"],e:"Kaliningrad is a Russian exclave on the Baltic Sea, located between Poland and Lithuania and separated from the rest of Russia."},
+fr:{q:"Quel pays possède l'enclave géographiquement séparée de Kaliningrad ?",o:["Biélorussie","Russie","Lituanie","Pologne"],e:"Kaliningrad est une enclave russe située sur la mer Baltique, entre la Pologne et la Lituanie, séparée du reste de la Russie."},
+es:{q:"¿Qué país posee el exclave geográficamente separado de Kaliningrado?",o:["Bielorrusia","Rusia","Lituania","Polonia"],e:"Kaliningrado es un exclave ruso situado en el mar Báltico, entre Polonia y Lituania, separado del resto de Rusia."},
+de:{q:"Welches Land besitzt die geografisch getrennte Exklave Kaliningrad?",o:["Belarus","Russland","Litauen","Polen"],e:"Kaliningrad ist eine russische Exklave an der Ostsee zwischen Polen und Litauen, die vom übrigen Russland getrennt ist."},
+tr:{q:"Coğrafi olarak ana topraklarından ayrı olan Kaliningrad bölgesine sahip ülke hangisidir?",o:["Belarus","Rusya","Litvanya","Polonya"],e:"Kaliningrad, Baltık Denizi kıyısında Polonya ile Litvanya arasında bulunan ve Rusya'nın geri kalanından ayrı olan bir Rus eksklavıdır."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-031",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم النهر الذي يشكل جزءاً من الحدود بين الولايات المتحدة وكندا ويمر عبر منطقة البحيرات العظمى؟",o:["نهر المسيسيبي","نهر كولورادو","نهر سانت لورانس","نهر الأمازون"],e:"يربط نهر سانت لورانس البحيرات العظمى بالمحيط الأطلسي، ويشكل جزءاً من الحدود بين الولايات المتحدة وكندا."},
+en:{q:"Which river forms part of the border between the United States and Canada and flows through the Great Lakes region?",o:["Mississippi River","Colorado River","St. Lawrence River","Amazon River"],e:"The St. Lawrence River connects the Great Lakes to the Atlantic Ocean and forms part of the US–Canada border."},
+fr:{q:"Quel fleuve forme une partie de la frontière entre les États-Unis et le Canada et traverse la région des Grands Lacs ?",o:["Mississippi","Colorado","Saint-Laurent","Amazone"],e:"Le Saint-Laurent relie les Grands Lacs à l'océan Atlantique et forme une partie de la frontière entre les États-Unis et le Canada."},
+es:{q:"¿Qué río forma parte de la frontera entre Estados Unidos y Canadá y atraviesa la región de los Grandes Lagos?",o:["Misisipi","Colorado","San Lorenzo","Amazonas"],e:"El río San Lorenzo conecta los Grandes Lagos con el océano Atlántico y forma parte de la frontera entre Estados Unidos y Canadá."},
+de:{q:"Welcher Fluss bildet einen Teil der Grenze zwischen den USA und Kanada und fließt durch die Region der Großen Seen?",o:["Mississippi","Colorado","Sankt-Lorenz-Strom","Amazonas"],e:"Der Sankt-Lorenz-Strom verbindet die Großen Seen mit dem Atlantik und bildet einen Teil der Grenze zwischen den USA und Kanada."},
+tr:{q:"ABD ile Kanada arasındaki sınırın bir bölümünü oluşturan ve Büyük Göller bölgesinden geçen nehir hangisidir?",o:["Mississippi Nehri","Colorado Nehri","Saint Lawrence Nehri","Amazon Nehri"],e:"Saint Lawrence Nehri, Büyük Göller'i Atlas Okyanusu'na bağlar ve ABD-Kanada sınırının bir bölümünü oluşturur."}
+}
+},
+{
+id:"geography-hard-032",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم أكبر شبه جزيرة في العالم من حيث المساحة؟",o:["شبه الجزيرة العربية","شبه الجزيرة الإسكندنافية","شبه جزيرة الهند","شبه جزيرة إيبيريا"],e:"شبه الجزيرة العربية هي أكبر شبه جزيرة في العالم، وتبلغ مساحتها نحو 3.2 مليون كيلومتر مربع."},
+en:{q:"What is the largest peninsula in the world by area?",o:["Arabian Peninsula","Scandinavian Peninsula","Indian Peninsula","Iberian Peninsula"],e:"The Arabian Peninsula is the world's largest peninsula, covering about 3.2 million square kilometers."},
+fr:{q:"Quelle est la plus grande péninsule du monde par sa superficie ?",o:["Péninsule Arabique","Péninsule Scandinave","Péninsule indienne","Péninsule Ibérique"],e:"La péninsule Arabique est la plus grande du monde, avec une superficie d'environ 3,2 millions de kilomètres carrés."},
+es:{q:"¿Cuál es la península más grande del mundo por superficie?",o:["Península arábiga","Península escandinava","Península india","Península ibérica"],e:"La península arábiga es la más grande del mundo, con una superficie aproximada de 3,2 millones de kilómetros cuadrados."},
+de:{q:"Welche Halbinsel ist flächenmäßig die größte der Welt?",o:["Arabische Halbinsel","Skandinavische Halbinsel","Indische Halbinsel","Iberische Halbinsel"],e:"Die Arabische Halbinsel ist mit etwa 3,2 Millionen Quadratkilometern die größte Halbinsel der Welt."},
+tr:{q:"Yüzölçümü bakımından dünyanın en büyük yarımadası hangisidir?",o:["Arap Yarımadası","İskandinav Yarımadası","Hindistan Yarımadası","İber Yarımadası"],e:"Arap Yarımadası, yaklaşık 3,2 milyon kilometrekarelik alanıyla dünyanın en büyük yarımadasıdır."}
+}
+},
+{
+id:"geography-hard-033",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"أي نهر يمر عبر العاصمة المصرية القاهرة؟",o:["نهر الكونغو","نهر النيجر","نهر السنغال","نهر النيل"],e:"تقع القاهرة على ضفاف نهر النيل، الذي يشكل شرياناً جغرافياً وحضارياً رئيسياً في مصر."},
+en:{q:"Which river flows through Egypt's capital, Cairo?",o:["Congo River","Niger River","Senegal River","Nile River"],e:"Cairo lies on the banks of the Nile, a major geographical and historical lifeline of Egypt."},
+fr:{q:"Quel fleuve traverse la capitale égyptienne, Le Caire ?",o:["Congo","Niger","Sénégal","Nil"],e:"Le Caire est situé sur les rives du Nil, un axe géographique et historique majeur de l'Égypte."},
+es:{q:"¿Qué río atraviesa la capital de Egipto, El Cairo?",o:["Congo","Níger","Senegal","Nilo"],e:"El Cairo está situado a orillas del Nilo, un eje geográfico e histórico fundamental de Egipto."},
+de:{q:"Welcher Fluss fließt durch die ägyptische Hauptstadt Kairo?",o:["Kongo","Niger","Senegal","Nil"],e:"Kairo liegt am Ufer des Nils, einer wichtigen geografischen und historischen Lebensader Ägyptens."},
+tr:{q:"Mısır'ın başkenti Kahire'den hangi nehir geçer?",o:["Kongo Nehri","Nijer Nehri","Senegal Nehri","Nil Nehri"],e:"Kahire, Mısır'ın önemli coğrafi ve tarihsel yaşam kaynağı olan Nil Nehri'nin kıyısında yer alır."}
+}
+},
+{
+id:"geography-hard-034",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم أكبر بحيرة في أفريقيا من حيث المساحة؟",o:["بحيرة تنجانيقا","بحيرة فيكتوريا","بحيرة ملاوي","بحيرة تشاد"],e:"بحيرة فيكتوريا هي أكبر بحيرة أفريقية من حيث المساحة، وتقع بين تنزانيا وأوغندا وكينيا."},
+en:{q:"What is the largest lake in Africa by surface area?",o:["Lake Tanganyika","Lake Victoria","Lake Malawi","Lake Chad"],e:"Lake Victoria is Africa's largest lake by surface area and is shared by Tanzania, Uganda, and Kenya."},
+fr:{q:"Quel est le plus grand lac d'Afrique en superficie ?",o:["Lac Tanganyika","Lac Victoria","Lac Malawi","Lac Tchad"],e:"Le lac Victoria est le plus grand lac d'Afrique par sa superficie. Il est partagé entre la Tanzanie, l'Ouganda et le Kenya."},
+es:{q:"¿Cuál es el lago más grande de África por superficie?",o:["Lago Tanganica","Lago Victoria","Lago Malaui","Lago Chad"],e:"El lago Victoria es el más grande de África por superficie y se encuentra entre Tanzania, Uganda y Kenia."},
+de:{q:"Welcher See ist flächenmäßig der größte See Afrikas?",o:["Tanganjikasee","Victoriasee","Malawisee","Tschadsee"],e:"Der Victoriasee ist flächenmäßig Afrikas größter See und liegt zwischen Tansania, Uganda und Kenia."},
+tr:{q:"Yüzölçümü bakımından Afrika'nın en büyük gölü hangisidir?",o:["Tanganika Gölü","Victoria Gölü","Malavi Gölü","Çad Gölü"],e:"Victoria Gölü, yüzölçümü bakımından Afrika'nın en büyük gölüdür ve Tanzanya, Uganda ile Kenya arasında yer alır."}
+}
+},
+{
+id:"geography-hard-035",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"أي دولة تقع فيها منطقة باتاغونيا الجغرافية بشكل رئيسي؟",o:["البرازيل","بيرو","الأرجنتين","كولومبيا"],e:"تقع باتاغونيا في جنوب أمريكا الجنوبية، وتمتد عبر الأرجنتين وأجزاء من تشيلي، ويقع معظمها في الأرجنتين."},
+en:{q:"In which country is the geographical region of Patagonia mainly located?",o:["Brazil","Peru","Argentina","Colombia"],e:"Patagonia lies in southern South America, extending across Argentina and parts of Chile, with most of the region in Argentina."},
+fr:{q:"Dans quel pays se trouve principalement la région géographique de la Patagonie ?",o:["Brésil","Pérou","Argentine","Colombie"],e:"La Patagonie se trouve au sud de l'Amérique du Sud. Elle s'étend sur l'Argentine et une partie du Chili, mais la majeure partie est en Argentine."},
+es:{q:"¿En qué país se encuentra principalmente la región geográfica de la Patagonia?",o:["Brasil","Perú","Argentina","Colombia"],e:"La Patagonia se encuentra en el sur de América del Sur y se extiende por Argentina y partes de Chile, aunque la mayor parte está en Argentina."},
+de:{q:"In welchem Land liegt die geografische Region Patagonien hauptsächlich?",o:["Brasilien","Peru","Argentinien","Kolumbien"],e:"Patagonien liegt im Süden Südamerikas und erstreckt sich über Argentinien und Teile Chiles. Der größte Teil liegt in Argentinien."},
+tr:{q:"Patagonya coğrafi bölgesi ağırlıklı olarak hangi ülkede bulunur?",o:["Brezilya","Peru","Arjantin","Kolombiya"],e:"Patagonya, Güney Amerika'nın güneyinde yer alır; Arjantin ve Şili'nin bazı bölümlerine yayılır, ancak büyük kısmı Arjantin'dedir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-036",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم السلسلة الجبلية التي تفصل بين فرنسا وإسبانيا؟",o:["جبال الألب","جبال البرانس","جبال الكاربات","جبال الأبنين"],e:"تمتد جبال البرانس بين فرنسا وإسبانيا، وتشكل حاجزاً طبيعياً بين البلدين."},
+en:{q:"Which mountain range separates France and Spain?",o:["Alps","Pyrenees","Carpathians","Apennines"],e:"The Pyrenees extend between France and Spain and form a natural barrier between the two countries."},
+fr:{q:"Quelle chaîne de montagnes sépare la France et l'Espagne ?",o:["Alpes","Pyrénées","Carpates","Apennins"],e:"Les Pyrénées s'étendent entre la France et l'Espagne et constituent une barrière naturelle entre les deux pays."},
+es:{q:"¿Qué cordillera separa Francia y España?",o:["Alpes","Pirineos","Cárpatos","Apeninos"],e:"Los Pirineos se extienden entre Francia y España y forman una barrera natural entre ambos países."},
+de:{q:"Welches Gebirge trennt Frankreich und Spanien?",o:["Alpen","Pyrenäen","Karpaten","Apenninen"],e:"Die Pyrenäen erstrecken sich zwischen Frankreich und Spanien und bilden eine natürliche Grenze zwischen beiden Ländern."},
+tr:{q:"Fransa ile İspanya'yı hangi dağ sırası ayırır?",o:["Alpler","Pirene Dağları","Karpat Dağları","Apenin Dağları"],e:"Pirene Dağları, Fransa ile İspanya arasında uzanır ve iki ülke arasında doğal bir engel oluşturur."}
+}
+},
+{
+id:"geography-hard-037",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم أكبر خليج في العالم من حيث المساحة؟",o:["خليج المكسيك","خليج البنغال","خليج هدسون","خليج البنغال؟"],e:"خليج البنغال هو أكبر خليج في العالم من حيث المساحة، ويقع شمال شرق المحيط الهندي."},
+en:{q:"What is the largest bay in the world by area?",o:["Gulf of Mexico","Bay of Bengal","Hudson Bay","Persian Gulf"],e:"The Bay of Bengal is the largest bay in the world by area and lies in the northeastern Indian Ocean."},
+fr:{q:"Quelle est la plus grande baie du monde par sa superficie ?",o:["Golfe du Mexique","Baie du Bengale","Baie d'Hudson","Golfe Persique"],e:"Le golfe du Bengale est la plus grande baie du monde par sa superficie. Il se situe dans le nord-est de l'océan Indien."},
+es:{q:"¿Cuál es la bahía más grande del mundo por superficie?",o:["Golfo de México","Bahía de Bengala","Bahía de Hudson","Golfo Pérsico"],e:"La bahía de Bengala es la mayor del mundo por superficie y se encuentra en el noreste del océano Índico."},
+de:{q:"Welche Bucht ist flächenmäßig die größte der Welt?",o:["Golf von Mexiko","Golf von Bengalen","Hudson Bay","Persischer Golf"],e:"Der Golf von Bengalen ist flächenmäßig die größte Bucht der Welt und liegt im nordöstlichen Indischen Ozean."},
+tr:{q:"Yüzölçümü bakımından dünyanın en büyük körfezi hangisidir?",o:["Meksika Körfezi","Bengal Körfezi","Hudson Körfezi","Basra Körfezi"],e:"Bengal Körfezi, yüzölçümü bakımından dünyanın en büyük körfezidir ve Hint Okyanusu'nun kuzeydoğusunda yer alır."}
+}
+},
+{
+id:"geography-hard-038",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"أي دولة يمر عبرها خط الاستواء وخط غرينتش معاً؟",o:["لا توجد دولة يمر بها الخطان معاً","غانا","الغابون","أوغندا"],e:"يتقاطع خط الاستواء مع خط غرينتش في المحيط الأطلسي عند نقطة تقع غرب أفريقيا، ولا تمر نقطة التقاطع بأي دولة."},
+en:{q:"Which country is crossed by both the Equator and the Greenwich meridian?",o:["No country is crossed by both lines","Ghana","Gabon","Uganda"],e:"The Equator and the Greenwich meridian intersect in the Atlantic Ocean, west of Africa, not within any country."},
+fr:{q:"Quel pays est traversé à la fois par l'équateur et le méridien de Greenwich ?",o:["Aucun pays n'est traversé par les deux lignes","Ghana","Gabon","Ouganda"],e:"L'équateur et le méridien de Greenwich se croisent dans l'océan Atlantique, à l'ouest de l'Afrique, et non dans un pays."},
+es:{q:"¿Qué país es atravesado tanto por el ecuador como por el meridiano de Greenwich?",o:["Ningún país es atravesado por ambas líneas","Ghana","Gabón","Uganda"],e:"El ecuador y el meridiano de Greenwich se cruzan en el océano Atlántico, al oeste de África, no dentro de ningún país."},
+de:{q:"Welches Land wird sowohl vom Äquator als auch vom Nullmeridian durchquert?",o:["Kein Land wird von beiden Linien durchquert","Ghana","Gabun","Uganda"],e:"Der Äquator und der Nullmeridian schneiden sich im Atlantischen Ozean westlich von Afrika, nicht innerhalb eines Landes."},
+tr:{q:"Hem Ekvator hem de Greenwich başlangıç meridyeni hangi ülkeden geçer?",o:["Hiçbir ülkeden ikisi birden geçmez","Gana","Gabon","Uganda"],e:"Ekvator ile Greenwich başlangıç meridyeni Afrika'nın batısında, Atlas Okyanusu'nda kesişir; bu kesişim herhangi bir ülkenin içinde değildir."}
+}
+},
+{
+id:"geography-hard-039",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم النهر الذي يشكل شلالات فيكتوريا على الحدود بين زامبيا وزيمبابوي؟",o:["نهر الكونغو","نهر النيجر","نهر الزامبيزي","نهر الأورانج"],e:"يقع شلال فيكتوريا على نهر الزامبيزي، عند الحدود بين زامبيا وزيمبابوي."},
+en:{q:"Which river forms Victoria Falls on the border between Zambia and Zimbabwe?",o:["Congo River","Niger River","Zambezi River","Orange River"],e:"Victoria Falls is located on the Zambezi River at the border between Zambia and Zimbabwe."},
+fr:{q:"Quel fleuve forme les chutes Victoria à la frontière entre la Zambie et le Zimbabwe ?",o:["Congo","Niger","Zambèze","Orange"],e:"Les chutes Victoria se trouvent sur le fleuve Zambèze, à la frontière entre la Zambie et le Zimbabwe."},
+es:{q:"¿Qué río forma las cataratas Victoria en la frontera entre Zambia y Zimbabue?",o:["Congo","Níger","Zambeze","Orange"],e:"Las cataratas Victoria se encuentran en el río Zambeze, en la frontera entre Zambia y Zimbabue."},
+de:{q:"Welcher Fluss bildet die Victoriafälle an der Grenze zwischen Sambia und Simbabwe?",o:["Kongo","Niger","Sambesi","Oranje"],e:"Die Victoriafälle liegen am Sambesi an der Grenze zwischen Sambia und Simbabwe."},
+tr:{q:"Zambiya ile Zimbabve sınırındaki Victoria Şelaleleri hangi nehir üzerindedir?",o:["Kongo Nehri","Nijer Nehri","Zambezi Nehri","Orange Nehri"],e:"Victoria Şelaleleri, Zambiya ile Zimbabve sınırında Zambezi Nehri üzerinde bulunur."}
+}
+},
+{
+id:"geography-hard-040",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم الجزيرة التي تتقاسمها ثلاث دول هي إندونيسيا وماليزيا وبروناي؟",o:["سومطرة","بورنيو","جاوة","سولاويسي"],e:"تتقاسم جزيرة بورنيو ثلاث دول: إندونيسيا وماليزيا وبروناي، وهي من أكبر جزر العالم."},
+en:{q:"Which island is shared by Indonesia, Malaysia, and Brunei?",o:["Sumatra","Borneo","Java","Sulawesi"],e:"Borneo is shared by three countries: Indonesia, Malaysia, and Brunei, and is one of the world's largest islands."},
+fr:{q:"Quelle île est partagée entre l'Indonésie, la Malaisie et le Brunei ?",o:["Sumatra","Bornéo","Java","Sulawesi"],e:"Bornéo est partagée entre trois pays : l'Indonésie, la Malaisie et le Brunei. C'est l'une des plus grandes îles du monde."},
+es:{q:"¿Qué isla comparten Indonesia, Malasia y Brunéi?",o:["Sumatra","Borneo","Java","Célebes"],e:"Borneo está compartida por tres países: Indonesia, Malasia y Brunéi, y es una de las islas más grandes del mundo."},
+de:{q:"Welche Insel teilen sich Indonesien, Malaysia und Brunei?",o:["Sumatra","Borneo","Java","Sulawesi"],e:"Borneo wird von drei Ländern geteilt: Indonesien, Malaysia und Brunei. Sie gehört zu den größten Inseln der Welt."},
+tr:{q:"Endonezya, Malezya ve Brunei'nin paylaştığı ada hangisidir?",o:["Sumatra","Borneo","Cava","Sulawesi"],e:"Borneo Adası üç ülke tarafından paylaşılır: Endonezya, Malezya ve Brunei. Dünyanın en büyük adalarından biridir."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-041",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما الدولة التي تقع بالكامل داخل أراضي جنوب أفريقيا؟",o:["إسواتيني","بوتسوانا","ليسوتو","ناميبيا"],e:"ليسوتو دولة حبيسة تحيط بها أراضي جنوب أفريقيا من جميع الجهات."},
+en:{q:"Which country is entirely surrounded by South Africa?",o:["Eswatini","Botswana","Lesotho","Namibia"],e:"Lesotho is a landlocked country completely surrounded by South Africa."},
+fr:{q:"Quel pays est entièrement enclavé dans l'Afrique du Sud ?",o:["Eswatini","Botswana","Lesotho","Namibie"],e:"Le Lesotho est un pays enclavé entièrement entouré par l'Afrique du Sud."},
+es:{q:"¿Qué país está completamente rodeado por Sudáfrica?",o:["Esuatini","Botsuana","Lesoto","Namibia"],e:"Lesoto es un país sin litoral completamente rodeado por Sudáfrica."},
+de:{q:"Welches Land ist vollständig von Südafrika umgeben?",o:["Eswatini","Botswana","Lesotho","Namibia"],e:"Lesotho ist ein Binnenstaat, der vollständig von Südafrika umgeben ist."},
+tr:{q:"Hangi ülke tamamen Güney Afrika tarafından çevrilidir?",o:["Esvatini","Botsvana","Lesotho","Namibya"],e:"Lesotho, tamamen Güney Afrika tarafından çevrili denize kıyısı olmayan bir ülkedir."}
+}
+},
+{
+id:"geography-hard-042",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم المضيق الذي يفصل جزيرة تسمانيا عن البر الرئيسي لأستراليا؟",o:["مضيق باس","مضيق توريس","مضيق ماجلان","مضيق بيرينغ"],e:"يقع مضيق باس بين جزيرة تسمانيا وجنوب شرق البر الرئيسي لأستراليا."},
+en:{q:"Which strait separates Tasmania from mainland Australia?",o:["Bass Strait","Torres Strait","Strait of Magellan","Bering Strait"],e:"Bass Strait lies between Tasmania and southeastern mainland Australia."},
+fr:{q:"Quel détroit sépare la Tasmanie du continent australien ?",o:["Détroit de Bass","Détroit de Torres","Détroit de Magellan","Détroit de Béring"],e:"Le détroit de Bass se trouve entre la Tasmanie et le sud-est du continent australien."},
+es:{q:"¿Qué estrecho separa Tasmania del territorio continental de Australia?",o:["Estrecho de Bass","Estrecho de Torres","Estrecho de Magallanes","Estrecho de Bering"],e:"El estrecho de Bass se encuentra entre Tasmania y el sureste de Australia continental."},
+de:{q:"Welche Meerenge trennt Tasmanien vom australischen Festland?",o:["Bass-Straße","Torres-Straße","Magellanstraße","Beringstraße"],e:"Die Bass-Straße liegt zwischen Tasmanien und dem Südosten des australischen Festlands."},
+tr:{q:"Tasmanya'yı Avustralya ana karasından hangi boğaz ayırır?",o:["Bass Boğazı","Torres Boğazı","Macellan Boğazı","Bering Boğazı"],e:"Bass Boğazı, Tasmanya ile Avustralya ana karasının güneydoğusu arasında yer alır."}
+}
+},
+{
+id:"geography-hard-043",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"ما اسم الممر البحري الذي يفصل أمريكا الجنوبية عن القارة القطبية الجنوبية؟",o:["مضيق جبل طارق","مضيق بيرينغ","مضيق دريك","مضيق هرمز"],e:"يقع ممر دريك بين رأس هورن في أمريكا الجنوبية وشبه الجزيرة القطبية الجنوبية."},
+en:{q:"Which sea passage separates South America from Antarctica?",o:["Strait of Gibraltar","Bering Strait","Drake Passage","Strait of Hormuz"],e:"The Drake Passage lies between Cape Horn in South America and the Antarctic Peninsula."},
+fr:{q:"Quel passage maritime sépare l'Amérique du Sud de l'Antarctique ?",o:["Détroit de Gibraltar","Détroit de Béring","Passage de Drake","Détroit d'Ormuz"],e:"Le passage de Drake se situe entre le cap Horn en Amérique du Sud et la péninsule Antarctique."},
+es:{q:"¿Qué paso marítimo separa América del Sur de la Antártida?",o:["Estrecho de Gibraltar","Estrecho de Bering","Paso de Drake","Estrecho de Ormuz"],e:"El paso de Drake se encuentra entre el cabo de Hornos, en América del Sur, y la península Antártica."},
+de:{q:"Welche Meerespassage trennt Südamerika von der Antarktis?",o:["Straße von Gibraltar","Beringstraße","Drakepassage","Straße von Hormus"],e:"Die Drakepassage liegt zwischen Kap Hoorn in Südamerika und der Antarktischen Halbinsel."},
+tr:{q:"Güney Amerika'yı Antarktika'dan hangi deniz geçidi ayırır?",o:["Cebelitarık Boğazı","Bering Boğazı","Drake Geçidi","Hürmüz Boğazı"],e:"Drake Geçidi, Güney Amerika'daki Horn Burnu ile Antarktika Yarımadası arasında yer alır."}
+}
+},
+{
+id:"geography-hard-044",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"أي عاصمة تُعد من أعلى العواصم الإدارية ارتفاعاً في العالم وتقع في بوليفيا؟",o:["ليما","لاباز","كيتو","بوغوتا"],e:"تقع لاباز على ارتفاع شاهق في جبال الأنديز، وهي مقر الحكومة في بوليفيا، بينما سوكري هي العاصمة الدستورية."},
+en:{q:"Which administrative capital in Bolivia is among the world's highest capitals?",o:["Lima","La Paz","Quito","Bogotá"],e:"La Paz lies high in the Andes and is Bolivia's seat of government, while Sucre is its constitutional capital."},
+fr:{q:"Quelle capitale administrative de Bolivie compte parmi les plus élevées du monde ?",o:["Lima","La Paz","Quito","Bogotá"],e:"La Paz se trouve à haute altitude dans les Andes et abrite le gouvernement bolivien, tandis que Sucre est la capitale constitutionnelle."},
+es:{q:"¿Qué capital administrativa de Bolivia está entre las más altas del mundo?",o:["Lima","La Paz","Quito","Bogotá"],e:"La Paz se encuentra a gran altitud en los Andes y es la sede del gobierno boliviano, mientras que Sucre es la capital constitucional."},
+de:{q:"Welche Verwaltungshauptstadt Boliviens gehört zu den höchstgelegenen der Welt?",o:["Lima","La Paz","Quito","Bogotá"],e:"La Paz liegt hoch in den Anden und ist Regierungssitz Boliviens, während Sucre die verfassungsmäßige Hauptstadt ist."},
+tr:{q:"Bolivya'nın dünyanın en yüksek başkentleri arasında yer alan idari başkenti hangisidir?",o:["Lima","La Paz","Quito","Bogotá"],e:"La Paz, And Dağları'nda yüksek rakımda bulunur ve Bolivya hükümetinin merkezidir; anayasal başkent ise Sucre'dir."}
+}
+},
+{
+id:"geography-hard-045",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما النهر الكبير الذي يعبر خط الاستواء مرتين؟",o:["نهر النيل","نهر الأمازون","نهر الكونغو","نهر النيجر"],e:"يعبر نهر الكونغو خط الاستواء مرتين بسبب مساره المنحني في وسط أفريقيا."},
+en:{q:"Which major river crosses the Equator twice?",o:["Nile River","Amazon River","Congo River","Niger River"],e:"The Congo River crosses the Equator twice because of its curved course through Central Africa."},
+fr:{q:"Quel grand fleuve traverse deux fois l'équateur ?",o:["Nil","Amazone","Congo","Niger"],e:"Le fleuve Congo traverse deux fois l'équateur en raison de son parcours courbé en Afrique centrale."},
+es:{q:"¿Qué gran río cruza dos veces el ecuador?",o:["Nilo","Amazonas","Congo","Níger"],e:"El río Congo cruza dos veces el ecuador debido a su curso curvo por África central."},
+de:{q:"Welcher große Fluss überquert den Äquator zweimal?",o:["Nil","Amazonas","Kongo","Niger"],e:"Der Kongo überquert den Äquator aufgrund seines gekrümmten Verlaufs durch Zentralafrika zweimal."},
+tr:{q:"Hangi büyük nehir Ekvator çizgisini iki kez geçer?",o:["Nil Nehri","Amazon Nehri","Kongo Nehri","Nijer Nehri"],e:"Kongo Nehri, Orta Afrika'daki kıvrımlı akışı nedeniyle Ekvator çizgisini iki kez geçer."}
+}
+}
+);
+window.TahaddiBank.push(
+{
+id:"geography-hard-046",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم المضيق الذي يصل البحر الأحمر بخليج عدن؟",o:["باب المندب","مضيق هرمز","مضيق ملقا","مضيق جبل طارق"],e:"يقع مضيق باب المندب بين اليمن من جهة، وجيبوتي وإريتريا من جهة أخرى، ويربط البحر الأحمر بخليج عدن."},
+en:{q:"Which strait connects the Red Sea to the Gulf of Aden?",o:["Bab el-Mandeb","Strait of Hormuz","Strait of Malacca","Strait of Gibraltar"],e:"Bab el-Mandeb lies between Yemen and the Horn of Africa and connects the Red Sea with the Gulf of Aden."},
+fr:{q:"Quel détroit relie la mer Rouge au golfe d'Aden ?",o:["Bab el-Mandeb","Détroit d'Ormuz","Détroit de Malacca","Détroit de Gibraltar"],e:"Le détroit de Bab el-Mandeb relie la mer Rouge au golfe d'Aden, entre le Yémen et la Corne de l'Afrique."},
+es:{q:"¿Qué estrecho conecta el mar Rojo con el golfo de Adén?",o:["Bab el-Mandeb","Estrecho de Ormuz","Estrecho de Malaca","Estrecho de Gibraltar"],e:"El estrecho de Bab el-Mandeb conecta el mar Rojo con el golfo de Adén, entre Yemen y el Cuerno de África."},
+de:{q:"Welche Meerenge verbindet das Rote Meer mit dem Golf von Aden?",o:["Bab al-Mandab","Straße von Hormus","Straße von Malakka","Straße von Gibraltar"],e:"Die Meerenge Bab al-Mandab verbindet das Rote Meer mit dem Golf von Aden und liegt zwischen Jemen und dem Horn von Afrika."},
+tr:{q:"Kızıldeniz'i Aden Körfezi'ne bağlayan boğaz hangisidir?",o:["Babülmendep Boğazı","Hürmüz Boğazı","Malakka Boğazı","Cebelitarık Boğazı"],e:"Babülmendep Boğazı, Yemen ile Afrika Boynuzu arasında yer alır ve Kızıldeniz'i Aden Körfezi'ne bağlar."}
+}
+},
+{
+id:"geography-hard-047",c:"جغرافيا",level:"صعب",a:2,
+translations:{
+ar:{q:"ما اسم أعلى شلال في العالم من حيث الارتفاع الكلي للسقوط؟",o:["شلالات فيكتوريا","شلالات نياجارا","شلالات آنجل","شلالات إجوازو"],e:"تقع شلالات آنجل في فنزويلا، ويبلغ ارتفاع سقوطها الكلي نحو 979 متراً."},
+en:{q:"What is the world's highest waterfall by total height?",o:["Victoria Falls","Niagara Falls","Angel Falls","Iguazu Falls"],e:"Angel Falls in Venezuela has a total height of about 979 metres."},
+fr:{q:"Quelle est la plus haute chute d'eau du monde en hauteur totale ?",o:["Chutes Victoria","Chutes du Niagara","Chutes Angel","Chutes d'Iguazú"],e:"Les chutes Angel, au Venezuela, ont une hauteur totale d'environ 979 mètres."},
+es:{q:"¿Cuál es la cascada más alta del mundo por su altura total?",o:["Cataratas Victoria","Cataratas del Niágara","Salto Ángel","Cataratas del Iguazú"],e:"El Salto Ángel, en Venezuela, tiene una altura total de unos 979 metros."},
+de:{q:"Welcher Wasserfall ist gemessen an seiner Gesamthöhe der höchste der Welt?",o:["Victoriafälle","Niagarafälle","Salto Ángel","Iguazú-Wasserfälle"],e:"Der Salto Ángel in Venezuela hat eine Gesamthöhe von etwa 979 Metern."},
+tr:{q:"Toplam düşüş yüksekliğine göre dünyanın en yüksek şelalesi hangisidir?",o:["Victoria Şelaleleri","Niagara Şelaleleri","Angel Şelalesi","Iguazu Şelaleleri"],e:"Venezuela'daki Angel Şelalesi'nin toplam yüksekliği yaklaşık 979 metredir."}
+}
+},
+{
+id:"geography-hard-048",c:"جغرافيا",level:"صعب",a:1,
+translations:{
+ar:{q:"ما اسم أعلى بركان نشط على سطح الأرض؟",o:["جبل كليمنجارو","بركان أوجوس ديل سالادو","جبل إتنا","جبل فيزوف"],e:"يقع بركان أوجوس ديل سالادو في جبال الأنديز على الحدود بين تشيلي والأرجنتين، ويُعد أعلى بركان نشط في العالم."},
+en:{q:"What is the highest active volcano on Earth?",o:["Mount Kilimanjaro","Ojos del Salado","Mount Etna","Mount Vesuvius"],e:"Ojos del Salado lies in the Andes on the Chile–Argentina border and is recognized as the world's highest active volcano."},
+fr:{q:"Quel est le plus haut volcan actif de la planète ?",o:["Kilimandjaro","Ojos del Salado","Etna","Vésuve"],e:"L'Ojos del Salado se trouve dans les Andes, à la frontière entre le Chili et l'Argentine. C'est le plus haut volcan actif du monde."},
+es:{q:"¿Cuál es el volcán activo más alto de la Tierra?",o:["Kilimanjaro","Ojos del Salado","Etna","Vesubio"],e:"El Ojos del Salado está en los Andes, en la frontera entre Chile y Argentina, y es el volcán activo más alto del mundo."},
+de:{q:"Welcher ist der höchste aktive Vulkan der Erde?",o:["Kilimandscharo","Ojos del Salado","Ätna","Vesuv"],e:"Der Ojos del Salado liegt in den Anden an der Grenze zwischen Chile und Argentinien und gilt als höchster aktiver Vulkan der Welt."},
+tr:{q:"Dünyanın en yüksek aktif yanardağı hangisidir?",o:["Kilimanjaro Dağı","Ojos del Salado","Etna Dağı","Vezüv Dağı"],e:"Ojos del Salado, Şili ile Arjantin sınırındaki And Dağları'nda yer alır ve dünyanın en yüksek aktif yanardağı kabul edilir."}
+}
+},
+{
+id:"geography-hard-049",c:"جغرافيا",level:"صعب",a:3,
+translations:{
+ar:{q:"أي بحيرة تقع على الحدود بين بيرو وبوليفيا وتُعد من أعلى البحيرات الكبيرة الصالحة للملاحة في العالم؟",o:["بحيرة بايكال","بحيرة فيكتوريا","بحيرة تشاد","بحيرة تيتيكاكا"],e:"تقع بحيرة تيتيكاكا في جبال الأنديز بين بيرو وبوليفيا، على ارتفاع يقارب 3812 متراً فوق سطح البحر."},
+en:{q:"Which lake lies between Peru and Bolivia and is one of the world's highest large navigable lakes?",o:["Lake Baikal","Lake Victoria","Lake Chad","Lake Titicaca"],e:"Lake Titicaca lies in the Andes between Peru and Bolivia, at an elevation of about 3,812 metres."},
+fr:{q:"Quel lac se trouve entre le Pérou et la Bolivie et compte parmi les grands lacs navigables les plus élevés du monde ?",o:["Lac Baïkal","Lac Victoria","Lac Tchad","Lac Titicaca"],e:"Le lac Titicaca se trouve dans les Andes, entre le Pérou et la Bolivie, à environ 3 812 mètres d'altitude."},
+es:{q:"¿Qué lago está entre Perú y Bolivia y es uno de los grandes lagos navegables más altos del mundo?",o:["Lago Baikal","Lago Victoria","Lago Chad","Lago Titicaca"],e:"El lago Titicaca se encuentra en los Andes, entre Perú y Bolivia, a unos 3.812 metros sobre el nivel del mar."},
+de:{q:"Welcher See liegt zwischen Peru und Bolivien und gehört zu den höchstgelegenen großen schiffbaren Seen der Welt?",o:["Baikalsee","Victoriasee","Tschadsee","Titicacasee"],e:"Der Titicacasee liegt in den Anden zwischen Peru und Bolivien auf etwa 3.812 Metern Höhe."},
+tr:{q:"Peru ile Bolivya arasında bulunan ve dünyanın en yüksek büyük gezilebilir göllerinden biri olan göl hangisidir?",o:["Baykal Gölü","Victoria Gölü","Çad Gölü","Titikaka Gölü"],e:"Titikaka Gölü, And Dağları'nda Peru ile Bolivya arasında, deniz seviyesinden yaklaşık 3.812 metre yüksekte bulunur."}
+}
+},
+{
+id:"geography-hard-050",c:"جغرافيا",level:"صعب",a:0,
+translations:{
+ar:{q:"ما اسم النهر الأوروبي الذي يمر عبر أربع عواصم وطنية هي فيينا وبراتيسلافا وبودابست وبلغراد؟",o:["نهر الدانوب","نهر الراين","نهر السين","نهر التايمز"],e:"يمر نهر الدانوب عبر فيينا وبراتيسلافا وبودابست وبلغراد، ولذلك يُعد من أهم أنهار أوروبا."},
+en:{q:"Which European river flows through four national capitals: Vienna, Bratislava, Budapest, and Belgrade?",o:["Danube River","Rhine River","Seine River","Thames River"],e:"The Danube flows through Vienna, Bratislava, Budapest, and Belgrade, making it one of Europe's most important rivers."},
+fr:{q:"Quel fleuve européen traverse quatre capitales nationales : Vienne, Bratislava, Budapest et Belgrade ?",o:["Danube","Rhin","Seine","Tamise"],e:"Le Danube traverse Vienne, Bratislava, Budapest et Belgrade. C'est l'un des fleuves les plus importants d'Europe."},
+es:{q:"¿Qué río europeo atraviesa cuatro capitales nacionales: Viena, Bratislava, Budapest y Belgrado?",o:["Danubio","Rin","Sena","Támesis"],e:"El Danubio atraviesa Viena, Bratislava, Budapest y Belgrado, y es uno de los ríos más importantes de Europa."},
+de:{q:"Welcher europäische Fluss fließt durch vier nationale Hauptstädte: Wien, Bratislava, Budapest und Belgrad?",o:["Donau","Rhein","Seine","Themse"],e:"Die Donau fließt durch Wien, Bratislava, Budapest und Belgrad und gehört zu den wichtigsten Flüssen Europas."},
+tr:{q:"Viyana, Bratislava, Budapeşte ve Belgrad adlı dört ulusal başkentten geçen Avrupa nehri hangisidir?",o:["Tuna Nehri","Ren Nehri","Sen Nehri","Thames Nehri"],e:"Tuna Nehri Viyana, Bratislava, Budapeşte ve Belgrad'dan geçer ve Avrupa'nın en önemli nehirlerinden biridir."}
+}
+}
+);
