@@ -8326,17 +8326,17 @@ tr:{q:"Almanya ile Polonya arasındaki sınırın bir bölümünü hangi nehir o
 }
 },
 {
-id:"geography-hard-028",c:"جغرافيا",level:"صعب",a:0,
+id:"geography-hard-028",c:"جغرافيا",level:"صعب",a:1,
 translations:{
-ar:{q:"أي مضيق يصل البحر الأسود ببحر مرمرة؟",o:["البوسفور","الدردنيل","هرمز","باب المندب"],e:"مضيق البوسفور يصل البحر الأسود ببحر مرمرة، بينما يصل مضيق الدردنيل بحر مرمرة ببحر إيجة."},
-en:{q:"Which strait connects the Black Sea to the Sea of Marmara?",o:["Bosphorus","Dardanelles","Hormuz","Bab el-Mandeb"],e:"The Bosphorus connects the Black Sea to the Sea of Marmara, while the Dardanelles connects the Sea of Marmara to the Aegean Sea."},
-fr:{q:"Quel détroit relie la mer Noire à la mer de Marmara ?",o:["Bosphore","Dardanelles","Ormuz","Bab el-Mandeb"],e:"Le Bosphore relie la mer Noire à la mer de Marmara, tandis que les Dardanelles relient la mer de Marmara à la mer Égée."},
-es:{q:"¿Qué estrecho conecta el mar Negro con el mar de Mármara?",o:["Bósforo","Dardanelos","Ormuz","Bab el-Mandeb"],e:"El Bósforo conecta el mar Negro con el mar de Mármara, mientras que los Dardanelos conectan este último con el mar Egeo."},
-de:{q:"Welche Meerenge verbindet das Schwarze Meer mit dem Marmarameer?",o:["Bosporus","Dardanellen","Hormus","Bab al-Mandab"],e:"Der Bosporus verbindet das Schwarze Meer mit dem Marmarameer. Die Dardanellen verbinden das Marmarameer mit der Ägäis."},
-tr:{q:"Karadeniz'i Marmara Denizi'ne bağlayan boğaz hangisidir?",o:["İstanbul Boğazı","Çanakkale Boğazı","Hürmüz Boğazı","Babülmendep Boğazı"],e:"İstanbul Boğazı Karadeniz'i Marmara Denizi'ne bağlar; Çanakkale Boğazı ise Marmara Denizi'ni Ege Denizi'ne bağlar."}
+ar:{q:"ما اسم القناة البحرية التي تفصل جزيرة مدغشقر عن الساحل الشرقي لقارة أفريقيا؟",o:["مضيق ملقا","قناة موزمبيق","مضيق هرمز","مضيق جبل طارق"],e:"تقع قناة موزمبيق بين جزيرة مدغشقر وساحل موزمبيق في جنوب شرق أفريقيا."},
+en:{q:"What is the name of the sea channel separating Madagascar from the eastern coast of Africa?",o:["Strait of Malacca","Mozambique Channel","Strait of Hormuz","Strait of Gibraltar"],e:"The Mozambique Channel lies between Madagascar and the coast of Mozambique in southeastern Africa."},
+fr:{q:"Comment s'appelle le bras de mer qui sépare Madagascar de la côte est de l'Afrique ?",o:["Détroit de Malacca","Canal du Mozambique","Détroit d'Ormuz","Détroit de Gibraltar"],e:"Le canal du Mozambique se situe entre Madagascar et la côte du Mozambique, en Afrique du Sud-Est."},
+es:{q:"¿Cómo se llama el canal marítimo que separa Madagascar de la costa oriental de África?",o:["Estrecho de Malaca","Canal de Mozambique","Estrecho de Ormuz","Estrecho de Gibraltar"],e:"El canal de Mozambique se encuentra entre Madagascar y la costa de Mozambique, en el sureste de África."},
+de:{q:"Wie heißt der Meereskanal, der Madagaskar von der Ostküste Afrikas trennt?",o:["Straße von Malakka","Straße von Mosambik","Straße von Hormus","Straße von Gibraltar"],e:"Der Mosambikkanal liegt zwischen Madagaskar und der Küste Mosambiks im Südosten Afrikas."},
+tr:{q:"Madagaskar'ı Afrika'nın doğu kıyısından ayıran deniz kanalının adı nedir?",o:["Malakka Boğazı","Mozambik Kanalı","Hürmüz Boğazı","Cebelitarık Boğazı"],e:"Mozambik Kanalı, Madagaskar ile Afrika'nın güneydoğusundaki Mozambik kıyısı arasında bulunur."}
 }
 },
-{
+{    
 id:"geography-hard-029",c:"جغرافيا",level:"صعب",a:3,
 translations:{
 ar:{q:"ما اسم أخفض نقطة مكشوفة على سطح اليابسة في العالم؟",o:["وادي الموت","بحيرة عسل","منخفض تورفان","شاطئ البحر الميت"],e:"يقع شاطئ البحر الميت على ارتفاع يقارب 430 متراً تحت مستوى سطح البحر، وهو أخفض نقطة مكشوفة على اليابسة."},
@@ -8357,18 +8357,18 @@ es:{q:"¿Qué país posee el exclave geográficamente separado de Kaliningrado?"
 de:{q:"Welches Land besitzt die geografisch getrennte Exklave Kaliningrad?",o:["Belarus","Russland","Litauen","Polen"],e:"Kaliningrad ist eine russische Exklave an der Ostsee zwischen Polen und Litauen, die vom übrigen Russland getrennt ist."},
 tr:{q:"Coğrafi olarak ana topraklarından ayrı olan Kaliningrad bölgesine sahip ülke hangisidir?",o:["Belarus","Rusya","Litvanya","Polonya"],e:"Kaliningrad, Baltık Denizi kıyısında Polonya ile Litvanya arasında bulunan ve Rusya'nın geri kalanından ayrı olan bir Rus eksklavıdır."}
 }
-}
+}  
 );
 window.TahaddiBank.push(
-{
+{ 
 id:"geography-hard-031",c:"جغرافيا",level:"صعب",a:2,
 translations:{
-ar:{q:"ما اسم النهر الذي يشكل جزءاً من الحدود بين الولايات المتحدة وكندا ويمر عبر منطقة البحيرات العظمى؟",o:["نهر المسيسيبي","نهر كولورادو","نهر سانت لورانس","نهر الأمازون"],e:"يربط نهر سانت لورانس البحيرات العظمى بالمحيط الأطلسي، ويشكل جزءاً من الحدود بين الولايات المتحدة وكندا."},
-en:{q:"Which river forms part of the border between the United States and Canada and flows through the Great Lakes region?",o:["Mississippi River","Colorado River","St. Lawrence River","Amazon River"],e:"The St. Lawrence River connects the Great Lakes to the Atlantic Ocean and forms part of the US–Canada border."},
-fr:{q:"Quel fleuve forme une partie de la frontière entre les États-Unis et le Canada et traverse la région des Grands Lacs ?",o:["Mississippi","Colorado","Saint-Laurent","Amazone"],e:"Le Saint-Laurent relie les Grands Lacs à l'océan Atlantique et forme une partie de la frontière entre les États-Unis et le Canada."},
-es:{q:"¿Qué río forma parte de la frontera entre Estados Unidos y Canadá y atraviesa la región de los Grandes Lagos?",o:["Misisipi","Colorado","San Lorenzo","Amazonas"],e:"El río San Lorenzo conecta los Grandes Lagos con el océano Atlántico y forma parte de la frontera entre Estados Unidos y Canadá."},
-de:{q:"Welcher Fluss bildet einen Teil der Grenze zwischen den USA und Kanada und fließt durch die Region der Großen Seen?",o:["Mississippi","Colorado","Sankt-Lorenz-Strom","Amazonas"],e:"Der Sankt-Lorenz-Strom verbindet die Großen Seen mit dem Atlantik und bildet einen Teil der Grenze zwischen den USA und Kanada."},
-tr:{q:"ABD ile Kanada arasındaki sınırın bir bölümünü oluşturan ve Büyük Göller bölgesinden geçen nehir hangisidir?",o:["Mississippi Nehri","Colorado Nehri","Saint Lawrence Nehri","Amazon Nehri"],e:"Saint Lawrence Nehri, Büyük Göller'i Atlas Okyanusu'na bağlar ve ABD-Kanada sınırının bir bölümünü oluşturur."}
+ar:{q:"ما اسم النهر الذي يصرف مياه البحيرات العظمى في أمريكا الشمالية نحو المحيط الأطلسي؟",o:["نهر المسيسيبي","نهر ماكنزي","نهر سانت لورانس","نهر يوكون"],e:"يربط نهر سانت لورانس البحيرات العظمى بالمحيط الأطلسي، ويُعد ممراً مائياً مهماً بين داخل أمريكا الشمالية والمحيط."},
+en:{q:"Which river carries water from the Great Lakes of North America toward the Atlantic Ocean?",o:["Mississippi River","Mackenzie River","Saint Lawrence River","Yukon River"],e:"The Saint Lawrence River connects the Great Lakes to the Atlantic Ocean and is an important waterway between inland North America and the ocean."},
+fr:{q:"Quel fleuve évacue les eaux des Grands Lacs d'Amérique du Nord vers l'océan Atlantique ?",o:["Mississippi","Mackenzie","Fleuve Saint-Laurent","Yukon"],e:"Le fleuve Saint-Laurent relie les Grands Lacs à l'océan Atlantique et constitue une voie navigable importante."},
+es:{q:"¿Qué río lleva las aguas de los Grandes Lagos de América del Norte hacia el océano Atlántico?",o:["Río Misisipi","Río Mackenzie","Río San Lorenzo","Río Yukón"],e:"El río San Lorenzo conecta los Grandes Lagos con el océano Atlántico y constituye una importante vía navegable."},
+de:{q:"Welcher Fluss leitet das Wasser der Großen Seen Nordamerikas in Richtung Atlantik?",o:["Mississippi","Mackenzie","Sankt-Lorenz-Strom","Yukon"],e:"Der Sankt-Lorenz-Strom verbindet die Großen Seen mit dem Atlantik und ist eine wichtige Wasserstraße."},
+tr:{q:"Kuzey Amerika'daki Büyük Göller'in sularını Atlas Okyanusu'na taşıyan nehir hangisidir?",o:["Mississippi Nehri","Mackenzie Nehri","Saint Lawrence Nehri","Yukon Nehri"],e:"Saint Lawrence Nehri, Büyük Göller'i Atlas Okyanusu'na bağlayan önemli bir su yoludur."}
 }
 },
 {
