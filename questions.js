@@ -8135,7 +8135,7 @@ window.TahaddiBank.push(
 {
 id:"geography-hard-011",c:"جغرافيا",level:"صعب",a:2,
 translations:{
-ar:{q:"أي دولة أفريقية لا تطل على البحر وتحيط بها جنوب أفريقيا بالكامل؟",o:["ليسوتو","إسواتيني","ليسوتو","بوتسوانا"],e:"ليسوتو دولة حبيسة تحيط بها جنوب أفريقيا من جميع الجهات، وهي من الدول القليلة المحاطة بالكامل بدولة واحدة."},
+ar:{q:"أي دولة أفريقية لا تطل على البحر وتحيط بها جنوب أفريقيا بالكامل؟",o:["زامبيا","إسواتيني","ليسوتو","بوتسوانا"],e:"ليسوتو دولة حبيسة تحيط بها جنوب أفريقيا من جميع الجهات، وهي من الدول القليلة المحاطة بالكامل بدولة واحدة."},
 en:{q:"Which landlocked African country is completely surrounded by South Africa?",o:["Namibia","Eswatini","Lesotho","Botswana"],e:"Lesotho is a landlocked country entirely surrounded by South Africa."},
 fr:{q:"Quel pays africain enclavé est entièrement entouré par l'Afrique du Sud ?",o:["Namibie","Eswatini","Lesotho","Botswana"],e:"Le Lesotho est un pays enclavé entièrement entouré par l'Afrique du Sud."},
 es:{q:"¿Qué país africano sin litoral está completamente rodeado por Sudáfrica?",o:["Namibia","Esuatini","Lesoto","Botsuana"],e:"Lesoto es un país sin litoral completamente rodeado por Sudáfrica."},
@@ -8190,7 +8190,7 @@ tr:{q:"Dünyanın en derin tatlı su gölü hangisidir?",o:["Superior Gölü","T
 );
 window.TahaddiBank.push(
 {
-id:"geography-hard-016",c:"جغرافيا",level:"صعب",a:1,
+id:"geography-hard-016",c:"جغرافيا",level:"صعب",a:2,
 translations:{
 ar:{q:"أي دولة تمتد أراضيها عبر قارتي أوروبا وآسيا وتقع عاصمتها في الجزء الأوروبي؟",o:["روسيا","تركيا","كازاخستان","أذربيجان"],e:"تركيا دولة عابرة للقارات، ويقع جزء صغير منها في أوروبا والجزء الأكبر في آسيا، وعاصمتها أنقرة في الجانب الآسيوي."},
 en:{q:"Which transcontinental country has its capital located in the Asian part of its territory?",o:["Russia","Turkey","Kazakhstan","Azerbaijan"],e:"Turkey spans Europe and Asia, but Ankara, its capital, is located in the Asian part of the country."},
@@ -8304,9 +8304,9 @@ tr:{q:"Rusya, Kazakistan, İran, Azerbaycan ve Türkmenistan'ın kıyısında bu
 );
 window.TahaddiBank.push(
 {
-id:"geography-hard-026",c:"جغرافيا",level:"صعب",a:1,
+id:"geography-hard-026",c:"جغرافيا",level:"صعب",a:2,
 translations:{
-ar:{q:"ما اسم الممر الجبلي الذي يربط أفغانستان بباكستان عبر جبال هندوكوش؟",o:["ممر خيبر","ممر واخان","ممر بولان","ممر سالانغ"],e:"ممر خيبر يربط منطقة بيشاور في باكستان بشرق أفغانستان عبر جبال سبين غر."},
+ar:{q:"ما اسم الممر الجبلي الذي يربط أفغانستان بباكستان عبر جبال هندوكوش؟",o:["ممر خيبر","ممر واخان","ممر بولان","ممر سالانغ],e:"ممر خيبر يربط منطقة بيشاور في باكستان بشرق أفغانستان عبر جبال سبين غر."},
 en:{q:"What is the name of the historic mountain pass connecting Pakistan with Afghanistan?",o:["Khyber Pass","Wakhan Corridor","Bolan Pass","Salang Pass"],e:"The Khyber Pass connects the Peshawar region of Pakistan with eastern Afghanistan through the Spin Ghar mountains."},
 fr:{q:"Quel est le nom du célèbre col montagneux reliant le Pakistan à l'Afghanistan ?",o:["Col de Khyber","Corridor du Wakhan","Col de Bolan","Col de Salang"],e:"Le col de Khyber relie la région de Peshawar au Pakistan à l'est de l'Afghanistan."},
 es:{q:"¿Cómo se llama el histórico paso montañoso que conecta Pakistán con Afganistán?",o:["Paso de Khyber","Corredor de Wakhan","Paso de Bolan","Paso de Salang"],e:"El paso de Khyber conecta la región de Peshawar, en Pakistán, con el este de Afganistán."},
@@ -8429,9 +8429,9 @@ tr:{q:"Fransa ile İspanya'yı hangi dağ sırası ayırır?",o:["Alpler","Piren
 }
 },
 {
-id:"geography-hard-037",c:"جغرافيا",level:"صعب",a:3,
+id:"geography-hard-037",c:"جغرافيا",level:"صعب",a:1,
 translations:{
-ar:{q:"ما اسم أكبر خليج في العالم من حيث المساحة؟",o:["خليج المكسيك","خليج البنغال","خليج هدسون","خليج البنغال؟"],e:"خليج البنغال هو أكبر خليج في العالم من حيث المساحة، ويقع شمال شرق المحيط الهندي."},
+ar:{q:"ما اسم أكبر خليج في العالم من حيث المساحة؟",o:["خليج المكسيك","خليج البنغال","خليج هدسون","خليج العربي؟"],e:"خليج البنغال هو أكبر خليج في العالم من حيث المساحة، ويقع شمال شرق المحيط الهندي."},
 en:{q:"What is the largest bay in the world by area?",o:["Gulf of Mexico","Bay of Bengal","Hudson Bay","Persian Gulf"],e:"The Bay of Bengal is the largest bay in the world by area and lies in the northeastern Indian Ocean."},
 fr:{q:"Quelle est la plus grande baie du monde par sa superficie ?",o:["Golfe du Mexique","Baie du Bengale","Baie d'Hudson","Golfe Persique"],e:"Le golfe du Bengale est la plus grande baie du monde par sa superficie. Il se situe dans le nord-est de l'océan Indien."},
 es:{q:"¿Cuál es la bahía más grande del mundo por superficie?",o:["Golfo de México","Bahía de Bengala","Bahía de Hudson","Golfo Pérsico"],e:"La bahía de Bengala es la mayor del mundo por superficie y se encuentra en el noreste del océano Índico."},
@@ -8497,7 +8497,7 @@ tr:{q:"Tasmanya'yı Avustralya ana karasından hangi boğaz ayırır?",o:["Bass 
 }
 },
 {
-id:"geography-hard-043",c:"جغرافيا",level:"صعب",a:3,
+id:"geography-hard-043",c:"جغرافيا",level:"صعب",a:2,
 translations:{
 ar:{q:"ما اسم الممر البحري الذي يفصل أمريكا الجنوبية عن القارة القطبية الجنوبية؟",o:["مضيق جبل طارق","مضيق بيرينغ","مضيق دريك","مضيق هرمز"],e:"يقع ممر دريك بين رأس هورن في أمريكا الجنوبية وشبه الجزيرة القطبية الجنوبية."},
 en:{q:"Which sea passage separates South America from Antarctica?",o:["Strait of Gibraltar","Bering Strait","Drake Passage","Strait of Hormuz"],e:"The Drake Passage lies between Cape Horn in South America and the Antarctic Peninsula."},
