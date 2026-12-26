@@ -6903,12 +6903,12 @@ tr:{q:"1918'de dağılmadan önce Habsburg hanedanı hangi imparatorluğu yönet
 {
 id:"history-hard-003",c:"تاريخ وحضارات",level:"صعب",a:1,
 translations:{
-ar:{q:"ما المدينة التي استعادها القائد البيزنطي بليزاريوس من القوط الشرقيين عام 540م؟",o:["روما","رافينا","ميلانو","أثينا"],e:"استعاد بليزاريوس مدينة رافينا من القوط الشرقيين عام 540م."},
-en:{q:"Which city did the Byzantine general Belisarius recapture from the Ostrogoths in 540 CE?",o:["Rome","Ravenna","Milan","Athens"],e:"Belisarius recaptured Ravenna from the Ostrogoths in 540 CE."},
-fr:{q:"Quelle ville le général byzantin Bélisaire a-t-il reprise aux Ostrogoths en 540 ?",o:["Rome","Ravenne","Milan","Athènes"],e:"Bélisaire a repris Ravenne aux Ostrogoths en 540."},
-es:{q:"¿Qué ciudad recuperó el general bizantino Belisario de los ostrogodos en el año 540?",o:["Roma","Rávena","Milán","Atenas"],e:"Belisario recuperó Rávena de los ostrogodos en el año 540."},
-de:{q:"Welche Stadt eroberte der byzantinische General Belisar 540 von den Ostgoten zurück?",o:["Rom","Ravenna","Mailand","Athen"],e:"Belisar eroberte Ravenna 540 von den Ostgoten zurück."},
-tr:{q:"Bizanslı general Belisarius 540 yılında Ostrogotlardan hangi şehri geri aldı?",o:["Roma","Ravenna","Milano","Atina"],e:"Belisarius, Ravenna'yı 540 yılında Ostrogotlardan geri aldı."}
+ar:{q:"ما المدينة التي استعادها القائد البيزنطي بليزاريوس من القوط الشرقيين عام 536م؟",o:["روما","رافينا","ميلانو","أثينا"],e:"استعاد بليزاريوس مدينة رافينا من القوط الشرقيين عام 540م."},
+en:{q:"Which city did the Byzantine general Belisarius recapture from the Ostrogoths in 536 CE?",o:["Rome","Ravenna","Milan","Athens"],e:"Belisarius recaptured Ravenna from the Ostrogoths in 536 CE."},
+fr:{q:"Quelle ville le général byzantin Bélisaire a-t-il reprise aux Ostrogoths en 536 ?",o:["Rome","Ravenne","Milan","Athènes"],e:"Bélisaire a repris Ravenne aux Ostrogoths en 536."},
+es:{q:"¿Qué ciudad recuperó el general bizantino Belisario de los ostrogodos en el año 536?",o:["Roma","Rávena","Milán","Atenas"],e:"Belisario recuperó Rávena de los ostrogodos en el año 536."},
+de:{q:"Welche Stadt eroberte der byzantinische General Belisar 536 von den Ostgoten zurück?",o:["Rom","Ravenna","Mailand","Athen"],e:"Belisar eroberte Ravenna 536 von den Ostgoten zurück."},
+tr:{q:"Bizanslı general Belisarius 536 yılında Ostrogotlardan hangi şehri geri aldı?",o:["Roma","Ravenna","Milano","Atina"],e:"Belisarius, Ravenna'yı 536 yılında Ostrogotlardan geri aldı."}
 }
 },
 {
@@ -7300,25 +7300,25 @@ tr:{q:"1215 yılında Magna Carta'yı mühürleyen İngiltere kralı kimdi?",o:[
 }
 },
 {
-id:"history-hard-038",c:"تاريخ وحضارات",level:"صعب",a:3,
+id:"history-hard-038",c:"تاريخ وحضارات",level:"صعب",a:2,
 translations:{
-ar:{q:"ما اسم المعركة البحرية التي انتصر فيها الأسطول العثماني على الصليبيين عام 1538 في المحيط الهندي؟",o:["معركة ليبانتو","معركة بريفيزا","معركة نافارين","معركة ديو"],e:"انتصرت القوات البرتغالية في معركة ديو البحرية عام 1509، بينما ارتبط انتصار العثمانيين البحري في المحيط الهندي بمعركة بريفيزا عام 1538. لذا فالإجابة الصحيحة هي بريفيزا."},
-en:{q:"Which naval battle in 1538 established Ottoman dominance in the Mediterranean against the Holy League?",o:["Battle of Lepanto","Battle of Navarino","Battle of Diu","Battle of Preveza"],e:"The Ottoman fleet under Hayreddin Barbarossa defeated the Holy League at the Battle of Preveza in 1538."},
-fr:{q:"Quelle bataille navale de 1538 a établi la domination ottomane en Méditerranée face à la Sainte Ligue ?",o:["Bataille de Lépante","Bataille de Navarin","Bataille de Diu","Bataille de Prévéza"],e:"La flotte ottomane de Khayr ad-Din Barberousse a vaincu la Sainte Ligue à la bataille de Prévéza en 1538."},
-es:{q:"¿Qué batalla naval de 1538 consolidó el dominio otomano en el Mediterráneo frente a la Santa Liga?",o:["Batalla de Lepanto","Batalla de Navarino","Batalla de Diu","Batalla de Preveza"],e:"La flota otomana de Jeireddín Barbarroja derrotó a la Santa Liga en la batalla de Preveza en 1538."},
-de:{q:"Welche Seeschlacht von 1538 festigte die osmanische Vorherrschaft im Mittelmeer gegenüber der Heiligen Liga?",o:["Schlacht von Lepanto","Schlacht von Navarino","Schlacht von Diu","Schlacht von Preveza"],e:"Die osmanische Flotte unter Khair ad-Din Barbarossa besiegte die Heilige Liga 1538 in der Schlacht von Preveza."},
-tr:{q:"1538 yılında Osmanlıların Akdeniz'deki üstünlüğünü pekiştiren deniz savaşı hangisiydi?",o:["İnebahtı Deniz Savaşı","Navarin Deniz Savaşı","Diu Deniz Savaşı","Preveze Deniz Savaşı"],e:"Hayreddin Barbaros komutasındaki Osmanlı donanması, 1538 yılında Preveze Deniz Savaşı'nda Kutsal İttifak'ı yendi."}
+ar:{q:"ما المعركة البحرية التي انتصر فيها الأسطول العثماني على التحالف المسيحي عام 1538م في البحر المتوسط؟",o:["معركة ليبانتو","معركة جاليبولي","معركة بريفيزا","معركة نافارين"],e:"انتصر الأسطول العثماني بقيادة خير الدين بربروس في معركة بريفيزا البحرية عام 1538م ضد أسطول التحالف المسيحي."},
+en:{q:"Which naval battle saw the Ottoman fleet defeat the Christian alliance in the Mediterranean in 1538?",o:["Battle of Lepanto","Battle of Gallipoli","Battle of Preveza","Battle of Navarino"],e:"The Ottoman fleet, led by Hayreddin Barbarossa, defeated the Christian alliance at the Battle of Preveza in 1538."},
+fr:{q:"Quelle bataille navale a vu la flotte ottomane vaincre la coalition chrétienne en Méditerranée en 1538 ?",o:["Bataille de Lépante","Bataille de Gallipoli","Bataille de Prévéza","Bataille de Navarin"],e:"La flotte ottomane, dirigée par Barberousse, a vaincu la coalition chrétienne lors de la bataille de Prévéza en 1538."},
+es:{q:"¿En qué batalla naval derrotó la flota otomana a la alianza cristiana en el Mediterráneo en 1538?",o:["Batalla de Lepanto","Batalla de Galípoli","Batalla de Préveza","Batalla de Navarino"],e:"La flota otomana, dirigida por Barbarroja, derrotó a la alianza cristiana en la batalla de Préveza en 1538."},
+de:{q:"In welcher Seeschlacht besiegte die osmanische Flotte 1538 die christliche Allianz im Mittelmeer?",o:["Schlacht von Lepanto","Schlacht von Gallipoli","Schlacht von Preveza","Schlacht von Navarino"],e:"Die osmanische Flotte unter Hayreddin Barbarossa besiegte die christliche Allianz 1538 in der Seeschlacht von Preveza."},
+tr:{q:"Osmanlı donanması 1538 yılında Akdeniz'de hangi deniz savaşında Hristiyan ittifakını yenmiştir?",o:["İnebahtı Deniz Savaşı","Gelibolu Savaşı","Preveze Deniz Savaşı","Navarin Deniz Savaşı"],e:"Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması, 1538 yılında Preveze Deniz Savaşı'nda Hristiyan ittifakını yenmiştir."}
 }
 },
 {
 id:"history-hard-039",c:"تاريخ وحضارات",level:"صعب",a:0,
 translations:{
-ar:{q:"أي سلالة صينية أسست إمبراطورية الصين الموحدة عام 221 قبل الميلاد؟",o:["سلالة تشين","سلالة هان","سلالة تانغ","سلالة مينغ"],e:"وحّد تشين شي هوانغ الصين عام 221 قبل الميلاد وأسس سلالة تشين الإمبراطورية."},
-en:{q:"Which Chinese dynasty established the unified Chinese empire in 221 BCE?",o:["Qin dynasty","Han dynasty","Tang dynasty","Ming dynasty"],e:"Qin Shi Huang unified China in 221 BCE and founded the Qin imperial dynasty."},
-fr:{q:"Quelle dynastie chinoise a fondé l'empire chinois unifié en 221 av. J.-C. ?",o:["Dynastie Qin","Dynastie Han","Dynastie Tang","Dynastie Ming"],e:"Qin Shi Huang a unifié la Chine en 221 av. J.-C. et fondé la dynastie impériale Qin."},
-es:{q:"¿Qué dinastía china estableció el imperio chino unificado en 221 a. C.?",o:["Dinastía Qin","Dinastía Han","Dinastía Tang","Dinastía Ming"],e:"Qin Shi Huang unificó China en 221 a. C. y fundó la dinastía imperial Qin."},
-de:{q:"Welche chinesische Dynastie gründete 221 v. Chr. das vereinte chinesische Kaiserreich?",o:["Qin-Dynastie","Han-Dynastie","Tang-Dynastie","Ming-Dynastie"],e:"Qin Shi Huang vereinte China 221 v. Chr. und gründete die kaiserliche Qin-Dynastie."},
-tr:{q:"MÖ 221 yılında birleşik Çin imparatorluğunu hangi Çin hanedanı kurdu?",o:["Qin Hanedanı","Han Hanedanı","Tang Hanedanı","Ming Hanedanı"],e:"Qin Shi Huang, MÖ 221 yılında Çin'i birleştirerek Qin İmparatorluk Hanedanı'nı kurdu."}
+ar:{q:"ما السلالة الصينية التي أسست أول إمبراطورية صينية موحدة عام 221 قبل الميلاد؟",o:["سلالة تشين","سلالة هان","سلالة تانغ","سلالة مينغ"],e:"أسس تشين شي هوانغ سلالة تشين الإمبراطورية بعد توحيد الممالك الصينية عام 221 قبل الميلاد."},
+en:{q:"Which Chinese dynasty established the first unified Chinese empire in 221 BC?",o:["Qin Dynasty","Han Dynasty","Tang Dynasty","Ming Dynasty"],e:"Qin Shi Huang established the Qin Empire after unifying the Chinese states in 221 BC."},
+fr:{q:"Quelle dynastie chinoise a fondé le premier empire chinois unifié en 221 av. J.-C. ?",o:["Dynastie Qin","Dynastie Han","Dynastie Tang","Dynastie Ming"],e:"Qin Shi Huang fonda l'empire Qin après avoir unifié les États chinois en 221 av. J.-C."},
+es:{q:"¿Qué dinastía china estableció el primer imperio chino unificado en el año 221 a. C.?",o:["Dinastía Qin","Dinastía Han","Dinastía Tang","Dinastía Ming"],e:"Qin Shi Huang estableció el Imperio Qin después de unificar los estados chinos en el año 221 a. C."},
+de:{q:"Welche chinesische Dynastie gründete 221 v. Chr. das erste geeinte chinesische Kaiserreich?",o:["Qin-Dynastie","Han-Dynastie","Tang-Dynastie","Ming-Dynastie"],e:"Qin Shi Huang gründete das Qin-Reich, nachdem er 221 v. Chr. die chinesischen Staaten vereinigt hatte."},
+tr:{q:"MÖ 221 yılında ilk birleşik Çin İmparatorluğu'nu hangi Çin hanedanı kurmuştur?",o:["Qin Hanedanı","Han Hanedanı","Tang Hanedanı","Ming Hanedanı"],e:"Qin Shi Huang, MÖ 221 yılında Çin devletlerini birleştirerek Qin İmparatorluğu'nu kurmuştur."}
 }
 },
 {
@@ -7414,14 +7414,14 @@ tr:{q:"1494 yılında İspanya ile Portekiz arasındaki denizaşırı nüfuz ala
 }
 },
 {
-id:"history-hard-048",c:"تاريخ وحضارات",level:"صعب",a:3,
+id:"history-hard-048",c:"تاريخ وحضارات",level:"صعب",a:1,
 translations:{
-ar:{q:"أي مدينة كانت عاصمة الإمبراطورية الأخمينية في عهد داريوس الأول ومركزاً احتفالياً مهماً؟",o:["بابل","سوسة","إكباتانا","برسبوليس"],e:"كانت برسبوليس مركزاً احتفالياً ملكياً بارزاً في عهد الأخمينيين، وشهدت أعمال بناء واسعة في عهد داريوس الأول."},
-en:{q:"Which city was an important ceremonial capital of the Achaemenid Empire under Darius I?",o:["Babylon","Susa","Ecbatana","Persepolis"],e:"Persepolis was a major royal ceremonial center of the Achaemenids, with extensive construction under Darius I."},
-fr:{q:"Quelle ville était un important centre cérémoniel de l'Empire achéménide sous Darius Ier ?",o:["Babylone","Suse","Ecbatane","Persépolis"],e:"Persépolis était un important centre cérémoniel royal des Achéménides, dont la construction s'est développée sous Darius Ier."},
-es:{q:"¿Qué ciudad fue un importante centro ceremonial del Imperio aqueménida bajo Darío I?",o:["Babilonia","Susa","Ecbatana","Persépolis"],e:"Persépolis fue un importante centro ceremonial real aqueménida, cuya construcción se amplió bajo Darío I."},
-de:{q:"Welche Stadt war unter Dareios I. ein bedeutendes zeremonielles Zentrum des Achämenidenreiches?",o:["Babylon","Susa","Ekbatana","Persepolis"],e:"Persepolis war ein bedeutendes königliches Zeremonialzentrum der Achämeniden, dessen Ausbau unter Dareios I. voranging."},
-tr:{q:"I. Darius döneminde Ahameniş İmparatorluğu'nun önemli tören merkezi olan şehir hangisiydi?",o:["Babil","Susa","Ekbatana","Persepolis"],e:"Persepolis, Ahamenişlerin önemli bir kraliyet tören merkeziydi ve I. Darius döneminde büyük inşa faaliyetleri gördü."}
+ar:{q:"ما الدور التاريخي الأبرز لمدينة برسبوليس في الإمبراطورية الأخمينية؟",o:["كانت عاصمة الإمبراطورية الوحيدة والدائمة","كانت مركزاً ملكياً واحتفالياً مهماً","كانت الميناء التجاري الرئيسي للإمبراطورية","كانت مركزاً عسكرياً للإمبراطورية الرومانية"],e:"كانت برسبوليس مركزاً ملكياً واحتفالياً بارزاً للأخمينيين، إلى جانب مدن ملكية أخرى مثل سوسة وبابل."},
+en:{q:"What was the main historical role of Persepolis in the Achaemenid Empire?",o:["It was the empire's only permanent capital","It was an important royal and ceremonial center","It was the empire's main trading port","It was a military center of the Roman Empire"],e:"Persepolis was a major royal and ceremonial center of the Achaemenids, alongside other royal cities such as Susa and Babylon."},
+fr:{q:"Quel était le rôle historique principal de Persépolis dans l'Empire achéménide ?",o:["Elle était l'unique capitale permanente de l'empire","Elle était un important centre royal et cérémoniel","Elle était le principal port commercial de l'empire","Elle était un centre militaire de l'Empire romain"],e:"Persépolis était un important centre royal et cérémoniel des Achéménides, aux côtés d'autres villes royales comme Suse et Babylone."},
+es:{q:"¿Cuál fue el principal papel histórico de Persépolis en el Imperio aqueménida?",o:["Fue la única capital permanente del imperio","Fue un importante centro real y ceremonial","Fue el principal puerto comercial del imperio","Fue un centro militar del Imperio romano"],e:"Persépolis fue un importante centro real y ceremonial de los aqueménidas, junto con otras ciudades reales como Susa y Babilonia."},
+de:{q:"Welche historische Hauptrolle spielte Persepolis im Achämenidenreich?",o:["Es war die einzige dauerhafte Hauptstadt des Reiches","Es war ein bedeutendes königliches und zeremonielles Zentrum","Es war der wichtigste Handelshafen des Reiches","Es war ein Militärzentrum des Römischen Reiches"],e:"Persepolis war neben anderen Königsstädten wie Susa und Babylon ein bedeutendes königliches und zeremonielles Zentrum der Achämeniden."},
+tr:{q:"Persepolis, Ahameniş İmparatorluğu'nda tarihsel olarak hangi temel role sahipti?",o:["İmparatorluğun tek ve kalıcı başkentiydi","Önemli bir kraliyet ve tören merkeziydi","İmparatorluğun başlıca ticaret limanıydı","Roma İmparatorluğu'nun askerî merkeziydi"],e:"Persepolis, Susa ve Babil gibi diğer kraliyet şehirlerinin yanında Ahamenişlerin önemli bir kraliyet ve tören merkeziydi."}
 }
 },
 {
