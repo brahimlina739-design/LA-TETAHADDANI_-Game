@@ -688,12 +688,12 @@ tr:{q:"Arttıkça azalan şey nedir?",o:["Para","Yaş","Kalan ömür","Boy"],e:"
 {
 id:"riddle-easy-007",c:"ألغاز وذكاء",level:"سهل",a:0,
 translations:{
-ar:{q:"ما الشيء الذي نراه في الليل ثلاث مرات وفي النهار مرة واحدة؟",o:["حرف اللام","حرف النون","حرف الراء","حرف الياء"],e:"حرف اللام يظهر ثلاث مرات في كلمة الليل ومرة في كلمة النهار."},
-en:{q:"Which letter appears three times in 'little' and once in 'day'?",o:["L","T","D","A"],e:"The letter L appears three times in 'little' and once in 'day' is not correct; this riddle is about the Arabic words الليل والنهار."},
-fr:{q:"Quelle lettre apparaît trois fois dans « الليل » et une fois dans « النهار » ?",o:["L","N","R","Y"],e:"Il s'agit de la lettre arabe ل dans les mots الليل et النهار."},
-es:{q:"¿Qué letra aparece tres veces en «الليل» y una vez en «النهار»?",o:["L","N","R","Y"],e:"Se trata de la letra árabe ل en las palabras الليل y النهار."},
-de:{q:"Welcher Buchstabe erscheint dreimal in „الليل“ und einmal in „النهار“?",o:["L","N","R","Y"],e:"Gemeint ist der arabische Buchstabe ل in den Wörtern الليل und النهار."},
-tr:{q:"الليل kelimesinde üç, النهار kelimesinde bir kez bulunan harf hangisidir?",o:["ل","ن","ر","ي"],e:"Cevap, الليل ve النهار kelimelerindeki Arapça ل harfidir."}
+ar:{q:"ما الحرف الذي تراه في كلمة «الليل» ثلاث مرات وفي كلمة «النهار» مرة واحدة؟",o:["حرف اللام (ل)","حرف الياء (ي)","حرف النون (ن)","حرف الراء (ر)"],e:"حرف اللام يظهر ثلاث مرات في كلمة الليل، ومرة واحدة في كلمة النهار."},
+en:{q:"Which Arabic letter appears three times in the word «الليل» and once in «النهار»?",o:["The letter ل (Lam)","The letter ي (Ya)","The letter ن (Nun)","The letter ر (Ra)"],e:"The Arabic letter ل appears three times in الليل and once in النهار."},
+fr:{q:"Quelle lettre arabe apparaît trois fois dans le mot «الليل» et une fois dans «النهار» ?",o:["La lettre ل (Lam)","La lettre ي (Ya)","La lettre ن (Noun)","La lettre ر (Ra)"],e:"La lettre arabe ل apparaît trois fois dans الليل et une fois dans النهار."},
+es:{q:"¿Qué letra árabe aparece tres veces en la palabra «الليل» y una vez en «النهار»?",o:["La letra ل (Lam)","La letra ي (Ya)","La letra ن (Nun)","La letra ر (Ra)"],e:"La letra árabe ل aparece tres veces en الليل y una vez en النهار."},
+de:{q:"Welcher arabische Buchstabe kommt im Wort «الليل» dreimal und in «النهار» einmal vor?",o:["Der Buchstabe ل (Lam)","Der Buchstabe ي (Ya)","Der Buchstabe ن (Nun)","Der Buchstabe ر (Ra)"],e:"Der arabische Buchstabe ل kommt in الليل dreimal und in النهار einmal vor."},
+tr:{q:"«الليل» kelimesinde üç kez ve «النهار» kelimesinde bir kez bulunan Arap harfi hangisidir?",o:["ل harfi (Lam)","ي harfi (Ya)","ن harfi (Nun)","ر harfi (Ra)"],e:"ل harfi الليل kelimesinde üç kez, النهار kelimesinde ise bir kez bulunur."}
 }
 },
 {
@@ -3632,7 +3632,7 @@ window.TahaddiBank.push(
 {
 id:"riddle-medium-021",c:"ألغاز وذكاء",level:"متوسط",a:2,
 translations:{
-ar:{q:"عدد مكوّن من رقمين، مجموع رقميه 9، وإذا عكست الرقمين زاد العدد 27. ما العدد؟",o:["36","45","36","63"],e:"العدد هو 36، وعكسه 63، والفرق بينهما 27. مجموع الرقمين 9."},
+ar:{q:"عدد مكوّن من رقمين، مجموع رقميه 9، وإذا عكست الرقمين زاد العدد 27. ما العدد؟",o:["27","45","36","63"],e:"العدد هو 36، وعكسه 63، والفرق بينهما 27. مجموع الرقمين 9."},
 en:{q:"A two-digit number has digits that add up to 9. Reversing its digits makes it 27 larger. What is the number?",o:["27","45","36","63"],e:"The number is 36. Reversing it gives 63, which is 27 larger. Its digits add up to 9."},
 fr:{q:"Un nombre à deux chiffres a des chiffres dont la somme est 9. En inversant les chiffres, le nombre augmente de 27. Quel est ce nombre ?",o:["27","45","36","63"],e:"Le nombre est 36. Son inverse est 63, soit 27 de plus. La somme des chiffres est 9."},
 es:{q:"Un número de dos cifras tiene dígitos cuya suma es 9. Al invertirlos, el número aumenta en 27. ¿Cuál es el número?",o:["27","45","36","63"],e:"El número es 36. Al invertirlo se obtiene 63, que es 27 más. Sus cifras suman 9."},
@@ -3733,7 +3733,7 @@ tr:{q:"Bir sayı 2'ye bölünüp 7 eklendiğinde sonuç 19 oluyor. Bu sayı kaç
 {
 id:"riddle-medium-030",c:"ألغاز وذكاء",level:"متوسط",a:2,
 translations:{
-ar:{q:"لدى شخص 3 بنات، ولكل بنت أخ واحد مشترك بينهن. كم عدد أولاده؟",o:["6","5","4","3"],e:"لديه ثلاث بنات وأخ واحد مشترك بينهن، أي أربعة أطفال."},
+ar:{q:"لدى شخص 3 بنات، ولكل بنت أخ واحد مشترك بينهن. كم عدد أولاده؟",o:["6","4","5","3"],e:"لديه ثلاث بنات وأخ واحد مشترك بينهن، أي أربعة أطفال."},
 en:{q:"A person has 3 daughters, and each daughter has the same one brother. How many children does the person have?",o:["6","4","5","3"],e:"There are three daughters and one brother shared by all of them, making four children."},
 fr:{q:"Une personne a 3 filles, et chacune a le même frère. Combien d'enfants cette personne a-t-elle ?",o:["6","4","5","3"],e:"Il y a trois filles et un frère commun, soit quatre enfants."},
 es:{q:"Una persona tiene 3 hijas y cada una tiene el mismo hermano. ¿Cuántos hijos tiene en total?",o:["6","4","5","3"],e:"Hay tres hijas y un hermano compartido por todas, en total cuatro hijos."},
@@ -3893,7 +3893,7 @@ tr:{q:"1, 1, 2, 3, 5, 8, ? dizisindeki sonraki sayı nedir?",o:["11","12","15","
 {
 id:"riddle-medium-039",c:"ألغاز وذكاء",level:"متوسط",a:1,
 translations:{
-ar:{q:"في مزرعة دجاج وأرانب، يوجد 10 رؤوس و28 رجلاً. كم أرنباً في المزرعة؟",o:["4","4","6","8"],e:"إذا كان عدد الأرانب 4، فلديها 16 رجلاً، والدجاج 6 وله 12 رجلاً، والمجموع 28. الإجابة 4 أرانب."},
+ar:{q:"في مزرعة دجاج وأرانب، يوجد 10 رؤوس و28 رجلاً. كم أرنباً في المزرعة؟",o:["2","4","6","8"],e:"إذا كان عدد الأرانب 4، فلديها 16 رجلاً، والدجاج 6 وله 12 رجلاً، والمجموع 28. الإجابة 4 أرانب."},
 en:{q:"A farm has chickens and rabbits. There are 10 heads and 28 legs. How many rabbits are there?",o:["2","4","6","8"],e:"Four rabbits have 16 legs, and six chickens have 12 legs. Together they have 28 legs."},
 fr:{q:"Une ferme compte des poules et des lapins. Il y a 10 têtes et 28 pattes. Combien y a-t-il de lapins ?",o:["2","4","6","8"],e:"Quatre lapins ont 16 pattes et six poules en ont 12. Cela fait 28 pattes."},
 es:{q:"En una granja hay gallinas y conejos. Hay 10 cabezas y 28 patas. ¿Cuántos conejos hay?",o:["2","4","6","8"],e:"Cuatro conejos tienen 16 patas y seis gallinas tienen 12. En total son 28 patas."},
@@ -3974,12 +3974,12 @@ window.TahaddiBank.push(
 {
 id:"riddle-medium-046",c:"ألغاز وذكاء",level:"متوسط",a:1,
 translations:{
-ar:{q:"لدى مزارع 17 شجرة، زرعها في 3 صفوف متساوية، بحيث يحتوي كل صف على 6 أشجار. كيف يمكن ذلك؟",o:["مستحيل","بترتيب مثلثي تشترك فيه الأشجار بين الصفوف","بحذف شجرة","بزيادة شجرة"],e:"يمكن ترتيب الأشجار على شكل مثلث، بحيث تشترك بعض الأشجار في أكثر من صف."},
-en:{q:"A farmer has 17 trees and wants 3 rows with 6 trees in each row. How can this be done?",o:["Impossible","By arranging them in a triangle with shared trees between rows","By removing a tree","By adding a tree"],e:"The trees can be arranged in a triangular pattern so that some trees belong to more than one row."},
-fr:{q:"Un agriculteur possède 17 arbres et veut former 3 rangées de 6 arbres chacune. Comment est-ce possible ?",o:["C'est impossible","En les disposant en triangle avec des arbres partagés entre les rangées","En retirant un arbre","En ajoutant un arbre"],e:"On peut disposer les arbres en triangle, de sorte que certains arbres appartiennent à plusieurs rangées."},
-es:{q:"Un agricultor tiene 17 árboles y quiere formar 3 filas de 6 árboles cada una. ¿Cómo puede hacerlo?",o:["Es imposible","Colocándolos en un triángulo con árboles compartidos entre filas","Quitando un árbol","Añadiendo un árbol"],e:"Los árboles pueden colocarse en forma de triángulo, compartiendo algunos entre varias filas."},
-de:{q:"Ein Bauer hat 17 Bäume und möchte 3 Reihen mit jeweils 6 Bäumen bilden. Wie ist das möglich?",o:["Unmöglich","Durch eine Dreiecksanordnung, bei der Bäume zu mehreren Reihen gehören","Indem er einen Baum entfernt","Indem er einen Baum hinzufügt"],e:"Die Bäume können dreieckig angeordnet werden, sodass einige Bäume zu mehreren Reihen gehören."},
-tr:{q:"Bir çiftçinin 17 ağacı var ve her birinde 6 ağaç bulunan 3 sıra oluşturmak istiyor. Bunu nasıl yapabilir?",o:["İmkânsız","Bazı ağaçların birden fazla sırada yer aldığı üçgen düzenle","Bir ağaç çıkararak","Bir ağaç ekleyerek"],e:"Ağaçlar üçgen biçiminde dizilebilir ve bazı ağaçlar birden fazla sırada sayılabilir."}
+ar:{q:"لدى مزارع 17 شجرة، ويريد ترتيبها في 3 صفوف، بحيث يحتوي كل صف على 6 أشجار. كيف يمكن ذلك؟",o:["هذا مستحيل","بجعل شجرة واحدة مشتركة بين صفين، مع بقاء الأشجار الأخرى منفصلة","بحذف شجرة","بإضافة شجرة"],e:"يمكن ذلك إذا اشترك صفان في شجرة واحدة: يصبح لدينا 6 أشجار في الصف الأول، و5 أشجار جديدة في الصف الثاني، و6 أشجار في الصف الثالث، أي 17 شجرة."},
+en:{q:"A farmer has 17 trees and wants to arrange them in 3 rows, with 6 trees in each row. How can this be done?",o:["It is impossible","By sharing one tree between two rows while keeping the other trees separate","By removing a tree","By adding a tree"],e:"Two rows can share one tree: 6 trees in the first row, 5 new trees in the second, and 6 in the third, making 17 trees."},
+fr:{q:"Un agriculteur possède 17 arbres et veut les disposer en 3 rangées de 6 arbres chacune. Comment est-ce possible ?",o:["C'est impossible","En partageant un arbre entre deux rangées, les autres restant distincts","En retirant un arbre","En ajoutant un arbre"],e:"Deux rangées peuvent partager un arbre : 6 arbres dans la première, 5 nouveaux dans la deuxième et 6 dans la troisième, soit 17 arbres."},
+es:{q:"Un agricultor tiene 17 árboles y quiere organizarlos en 3 filas de 6 árboles cada una. ¿Cómo puede hacerlo?",o:["Es imposible","Compartiendo un árbol entre dos filas y manteniendo separados los demás","Quitando un árbol","Añadiendo un árbol"],e:"Dos filas pueden compartir un árbol: 6 árboles en la primera, 5 nuevos en la segunda y 6 en la tercera, sumando 17."},
+de:{q:"Ein Bauer hat 17 Bäume und möchte sie in 3 Reihen mit jeweils 6 Bäumen anordnen. Wie ist das möglich?",o:["Das ist unmöglich","Indem zwei Reihen einen Baum gemeinsam nutzen und die übrigen getrennt bleiben","Indem er einen Baum entfernt","Indem er einen Baum hinzufügt"],e:"Zwei Reihen können einen Baum gemeinsam nutzen: 6 Bäume in der ersten, 5 neue in der zweiten und 6 in der dritten Reihe, insgesamt 17."},
+tr:{q:"Bir çiftçinin 17 ağacı var ve bunları her birinde 6 ağaç bulunan 3 sıraya dizmek istiyor. Bunu nasıl yapabilir?",o:["Bu imkânsızdır","Diğer ağaçlar ayrı kalırken iki sıranın bir ağacı ortak kullanmasıyla","Bir ağaç çıkararak","Bir ağaç ekleyerek"],e:"İki sıra bir ağacı ortak kullanabilir: İlk sırada 6, ikinci sırada 5 yeni ve üçüncü sırada 6 ağaç bulunur. Toplam 17 ağaç eder."}
 }
 },
 {
@@ -6486,7 +6486,7 @@ ar:{q:"ما العدد المكوّن من رقمين، إذا عكست رقمي
 en:{q:"What two-digit number increases by 27 when its digits are reversed, and whose digits add up to 9?",o:["18","45","36","27"],e:"36 has digits that add up to 9. Reversing them gives 63, which is 27 greater."},
 fr:{q:"Quel nombre à deux chiffres augmente de 27 lorsque ses chiffres sont inversés, et dont les chiffres ont une somme de 9 ?",o:["18","45","36","27"],e:"36 a des chiffres dont la somme est 9. En inversant les chiffres, on obtient 63, soit 27 de plus."},
 es:{q:"¿Qué número de dos cifras aumenta en 27 al invertir sus cifras y cuyos dígitos suman 9?",o:["18","45","36","27"],e:"36 tiene cifras cuya suma es 9. Al invertirlas se obtiene 63, que es 27 más."},
-de:{q:"Welche zweistellige Zahl wird um 27 größer, wenn man ihre Ziffern umdreht, und deren Ziffernsumme 9 beträgt?",o:["36","45","36","27"],e:"Bei 36 beträgt die Ziffernsumme 9. Umgedreht ergibt sich 63, also 27 mehr."},
+de:{q:"Welche zweistellige Zahl wird um 27 größer, wenn man ihre Ziffern umdreht, und deren Ziffernsumme 9 beträgt?",o:["18","45","36","27"],e:"Bei 36 beträgt die Ziffernsumme 9. Umgedreht ergibt sich 63, also 27 mehr."},
 tr:{q:"Rakamları ters çevrildiğinde 27 artan ve rakamlarının toplamı 9 olan iki basamaklı sayı hangisidir?",o:["18","45","36","27"],e:"36 sayısının rakamları toplamı 9'dur. Rakamları ters çevrilince 63 olur ve sayı 27 artar."}
 }
 },
