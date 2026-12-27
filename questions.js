@@ -6684,7 +6684,7 @@ tr:{q:"Üç kardeşin yaşları toplamı 36'dır. En büyük kardeş en küçü�
 }
 },
 {
-id:"riddle-hard-034",c:"ألغاز وذكاء",level:"صعب",a:3,
+id:"riddle-hard-034",c:"ألغاز وذكاء",level:"صعب",a:1,
 translations:{
 ar:{q:"في كيس 10 كرات حمراء و10 زرقاء و10 خضراء. كم كرة يجب أن تسحب وأنت مغمض العينين لضمان الحصول على كرتين من اللون نفسه؟",o:["3","4","2","11"],e:"يمكن أن تسحب ثلاث كرات بألوان مختلفة، لكن الكرة الرابعة لا بد أن تطابق لون واحدة من الكرات السابقة."},
 en:{q:"A bag contains 10 red, 10 blue, and 10 green balls. How many must you draw blindfolded to guarantee two balls of the same color?",o:["3","4","2","11"],e:"The first three balls could all be different colors. The fourth must match one of those colors."},
@@ -6787,14 +6787,14 @@ tr:{q:"İki basamaklı bir sayı, rakamları ters çevrildiğinde 27 azalıyor v
 }
 },
 {
-id:"riddle-hard-043",c:"ألغاز وذكاء",level:"صعب",a:3,
+id:"riddle-hard-043",c:"ألغاز وذكاء",level:"صعب",a:2,
 translations:{
-ar:{q:"إذا كان 3 قطط تصطاد 3 فئران في 3 دقائق، فكم قطة تحتاج لاصطياد 100 فأر في 100 دقيقة بالمعدل نفسه؟",o:["3","30","100","3 قطط"],e:"كل قطة تصطاد فأراً واحداً في 3 دقائق. خلال 100 دقيقة تصطاد القطة الواحدة أكثر من 33 فأراً، لذلك تكفي 3 قطط لاصطياد 100 فأر خلال 100 دقيقة."},
-en:{q:"If 3 cats catch 3 mice in 3 minutes, how many cats are needed to catch 100 mice in 100 minutes at the same rate?",o:["3","30","100","3 cats"],e:"Each cat catches one mouse in 3 minutes. In 100 minutes, each cat can catch more than 33 mice, so 3 cats are enough to catch 100 mice."},
-fr:{q:"Si 3 chats attrapent 3 souris en 3 minutes, combien de chats faut-il pour attraper 100 souris en 100 minutes au même rythme ?",o:["3","30","100","3 chats"],e:"Chaque chat attrape une souris en 3 minutes. En 100 minutes, chaque chat peut attraper plus de 33 souris ; 3 chats suffisent donc."},
-es:{q:"Si 3 gatos atrapan 3 ratones en 3 minutos, ¿cuántos gatos se necesitan para atrapar 100 ratones en 100 minutos al mismo ritmo?",o:["3","30","100","3 gatos"],e:"Cada gato atrapa un ratón en 3 minutos. En 100 minutos, cada gato puede atrapar más de 33 ratones; por eso bastan 3 gatos."},
-de:{q:"Wenn 3 Katzen in 3 Minuten 3 Mäuse fangen, wie viele Katzen braucht man, um in 100 Minuten 100 Mäuse zu fangen?",o:["3","30","100","3 Katzen"],e:"Jede Katze fängt in 3 Minuten eine Maus. In 100 Minuten kann jede Katze mehr als 33 Mäuse fangen, daher reichen 3 Katzen aus."},
-tr:{q:"3 kedi 3 dakikada 3 fare yakalıyorsa, aynı hızla 100 dakikada 100 fare yakalamak için kaç kedi gerekir?",o:["3","30","100","3 kedi"],e:"Her kedi 3 dakikada bir fare yakalar. 100 dakikada her kedi 33'ten fazla fare yakalayabilir; bu yüzden 3 kedi yeterlidir."}
+ar:{q:"إذا كانت 3 قطط تصطاد 3 فئران في 3 دقائق، فكم قطة تحتاج لاصطياد 100 فأر في 100 دقيقة بالمعدل نفسه؟",o:["1","2","3","4"],e:"كل قطة تصطاد فأراً واحداً في 3 دقائق. خلال 100 دقيقة تصطاد القطط الثلاث 100 فأر."},
+en:{q:"If 3 cats catch 3 mice in 3 minutes, how many cats are needed to catch 100 mice in 100 minutes at the same rate?",o:["1","2","3","4"],e:"Each cat catches one mouse in 3 minutes. In 100 minutes, three cats catch 100 mice."},
+fr:{q:"Si 3 chats attrapent 3 souris en 3 minutes, combien de chats faut-il pour attraper 100 souris en 100 minutes au même rythme ?",o:["1","2","3","4"],e:"Chaque chat attrape une souris en 3 minutes. En 100 minutes, trois chats attrapent 100 souris."},
+es:{q:"Si 3 gatos atrapan 3 ratones en 3 minutos, ¿cuántos gatos se necesitan para atrapar 100 ratones en 100 minutos al mismo ritmo?",o:["1","2","3","4"],e:"Cada gato atrapa un ratón en 3 minutos. En 100 minutos, tres gatos atrapan 100 ratones."},
+de:{q:"Wenn 3 Katzen in 3 Minuten 3 Mäuse fangen, wie viele Katzen braucht man, um in 100 Minuten 100 Mäuse zu fangen?",o:["1","2","3","4"],e:"Jede Katze fängt in 3 Minuten eine Maus. In 100 Minuten fangen drei Katzen 100 Mäuse."},
+tr:{q:"3 kedi 3 dakikada 3 fare yakalıyorsa, aynı hızla 100 dakikada 100 fare yakalamak için kaç kedi gerekir?",o:["1","2","3","4"],e:"Her kedi 3 dakikada bir fare yakalar. 100 dakikada üç kedi 100 fare yakalar."}
 }
 },
 {
