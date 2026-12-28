@@ -6730,7 +6730,7 @@ tr:{q:"7'ye ve 5'e bölündüğünde her iki durumda da 1 kalanını veren en k�
 }
 },
 {
-id:"riddle-hard-038",c:"ألغاز وذكاء",level:"صعب",a:3,
+id:"riddle-hard-038",c:"ألغاز وذكاء",level:"صعب",a:1,
 translations:{
 ar:{q:"لدى شخص 3 بنات، ولكل بنت أخ واحد مشترك بينهن. كم عدد أبناء هذا الشخص؟",o:["3","4","6","5"],e:"لديه ثلاث بنات وأخ واحد مشترك بينهن، أي أربعة أبناء بالمجموع."},
 en:{q:"A person has 3 daughters, and each daughter has one brother who is shared by all of them. How many children does the person have?",o:["3","4","6","5"],e:"There are three daughters and one brother shared by all of them, making four children."},
